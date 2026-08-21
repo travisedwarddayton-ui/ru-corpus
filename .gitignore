@@ -1,0 +1,12 @@
+# source media stays out of git: large, and this is private personal material
+raw/
+work/video/clip.mp4
+work/video/clip16k.wav
+work/video/slice120.wav
+work/video/frames/
+work/preview/
+work/*_bin.png
+work/*_band.png
+work/hdr/
+out/evidence/
+__pycache__/

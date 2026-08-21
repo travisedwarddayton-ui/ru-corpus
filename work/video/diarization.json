@@ -1,0 +1,6590 @@
+{
+ "method": "median F0 of voiced frames (normalised autocorrelation, 70-320 Hz) + 1-D k-means on log F0",
+ "centre_hz": [
+  126.7,
+  225.8
+ ],
+ "low_f0_cluster": 0,
+ "segments": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.9,
+   "text": "Just because I don't have money that because I spent 15 years next to the BS",
+   "f0": 242.4,
+   "voiced_frames": 153,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 1,
+   "start": 6.38,
+   "end": 9.86,
+   "text": "Do you know that I hate you like every moment after today?",
+   "f0": 242.4,
+   "voiced_frames": 97,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 2,
+   "start": 10.14,
+   "end": 15.26,
+   "text": "I'm going to hate being next to you and losing respect to myself with every day. I stay",
+   "f0": 198.8,
+   "voiced_frames": 112,
+   "voice": "HIGH_F0",
+   "margin": 0.323
+  },
+  {
+   "i": 3,
+   "start": 17.81,
+   "end": 20.31,
+   "text": "Waiting for the moment when I can leave",
+   "f0": 222.2,
+   "voiced_frames": 81,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 4,
+   "start": 20.31,
+   "end": 24.09,
+   "text": "You can go now. No, I can't unfortunately",
+   "f0": 124.0,
+   "voiced_frames": 93,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 5,
+   "start": 25.25,
+   "end": 31.65,
+   "text": "Only because I can't I am NOT leaving not because I don't want to I",
+   "f0": 219.2,
+   "voiced_frames": 128,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 6,
+   "start": 31.9,
+   "end": 35.1,
+   "text": "I still want to get down to the number of how many times you hit me today.",
+   "f0": 110.3,
+   "voiced_frames": 94,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 7,
+   "start": 35.24,
+   "end": 38.02,
+   "text": "It's like, was it just three times or 35 times?",
+   "f0": 122.1,
+   "voiced_frames": 77,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 8,
+   "start": 38.26,
+   "end": 38.58,
+   "text": "I wish it was more.",
+   "f0": 307.8,
+   "voiced_frames": 4,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 9,
+   "start": 38.74,
+   "end": 42.8,
+   "text": "You deserve more, whatever it was.",
+   "f0": 222.2,
+   "voiced_frames": 17,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 10,
+   "start": 43.24,
+   "end": 50.0,
+   "text": "How about spitting in my face?",
+   "f0": 98.2,
+   "voiced_frames": 29,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 11,
+   "start": 50.3,
+   "end": 51.96,
+   "text": "Like, I am done with you.",
+   "f0": 262.3,
+   "voiced_frames": 15,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 12,
+   "start": 52.1,
+   "end": 52.66,
+   "text": "I'm done.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 13,
+   "start": 52.92,
+   "end": 53.9,
+   "text": "I accept.",
+   "f0": 125.0,
+   "voiced_frames": 16,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 14,
+   "start": 54.36,
+   "end": 59.33,
+   "text": "Like, what I see in you, you don't want to even know what I see.",
+   "f0": 246.2,
+   "voiced_frames": 26,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 15,
+   "start": 60.15,
+   "end": 61.81,
+   "text": "I accept the proposal.",
+   "f0": 136.8,
+   "voiced_frames": 33,
+   "voice": "LOW_F0",
+   "margin": 0.425
+  },
+  {
+   "i": 16,
+   "start": 62.49,
+   "end": 63.45,
+   "text": "What else do you want?",
+   "f0": 124.0,
+   "voiced_frames": 20,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 17,
+   "start": 63.95,
+   "end": 64.35,
+   "text": "Money.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 18,
+   "start": 64.85,
+   "end": 67.63,
+   "text": "If I had the money, you will never even hear from me.",
+   "f0": 242.4,
+   "voiced_frames": 99,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 19,
+   "start": 67.65,
+   "end": 67.93,
+   "text": "I'm done.",
+   "f0": 190.5,
+   "voiced_frames": 11,
+   "voice": "HIGH_F0",
+   "margin": 0.238
+  },
+  {
+   "i": 20,
+   "start": 67.99,
+   "end": 69.09,
+   "text": "And that's fine.",
+   "f0": 153.8,
+   "voiced_frames": 41,
+   "voice": "LOW_F0",
+   "margin": 0.19
+  },
+  {
+   "i": 21,
+   "start": 69.27,
+   "end": 70.45,
+   "text": "And we can come to an agreement.",
+   "f0": 140.4,
+   "voiced_frames": 46,
+   "voice": "LOW_F0",
+   "margin": 0.373
+  },
+  {
+   "i": 22,
+   "start": 70.45,
+   "end": 73.91,
+   "text": "You said if that's what you want Travis for thousands not a big",
+   "f0": 246.2,
+   "voiced_frames": 54,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 23,
+   "start": 74.67,
+   "end": 78.15,
+   "text": "Thing to cover and you have the money you do have the money",
+   "f0": 264.5,
+   "voiced_frames": 50,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 24,
+   "start": 79.08,
+   "end": 84.86,
+   "text": "Because you didn't spend any money this month for anything. You have eight thousand dollars",
+   "f0": 258.1,
+   "voiced_frames": 73,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 25,
+   "start": 86.12,
+   "end": 87.88,
+   "text": "It's pretty funny in math you have done",
+   "f0": 112.7,
+   "voiced_frames": 33,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 26,
+   "start": 88.62,
+   "end": 92.5,
+   "text": "It's not true at all. You have you said that we sent a thousand to Turkey",
+   "f0": 110.3,
+   "voiced_frames": 65,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 27,
+   "start": 94.02,
+   "end": 96.36,
+   "text": "One thousand two hundred to the credit card",
+   "f0": 104.6,
+   "voiced_frames": 65,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 28,
+   "start": 100.96,
+   "end": 111.03,
+   "text": "i gave you 500 in cash that you spent driving around no it was 30 a trip so a total of 60.",
+   "f0": 128.0,
+   "voiced_frames": 191,
+   "voice": "LOW_F0",
+   "margin": 0.558
+  },
+  {
+   "i": 29,
+   "start": 112.1,
+   "end": 119.98,
+   "text": "so what's the problem to send me the money that you do have because this money is specifically",
+   "f0": 205.1,
+   "voiced_frames": 119,
+   "voice": "HIGH_F0",
+   "margin": 0.385
+  },
+  {
+   "i": 30,
+   "start": 119.98,
+   "end": 126.4,
+   "text": "allocated towards our basic needs for the next couple of weeks what kind of basic needs driving",
+   "f0": 108.8,
+   "voiced_frames": 143,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 31,
+   "start": 126.4,
+   "end": 131.7,
+   "text": "taxi back and forth no yes exactly that's what i'm going to use it for tomorrow and i actually",
+   "f0": 278.3,
+   "voiced_frames": 136,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 32,
+   "start": 131.7,
+   "end": 136.24,
+   "text": "wanted to buy some clothes that I liked I'm not buying clothes I'm having but I'm",
+   "f0": 188.2,
+   "voiced_frames": 119,
+   "voice": "HIGH_F0",
+   "margin": 0.213
+  },
+  {
+   "i": 33,
+   "start": 136.24,
+   "end": 143.16,
+   "text": "going to buy I accept I accept so why are you telling me these things because",
+   "f0": 122.1,
+   "voiced_frames": 88,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 34,
+   "start": 143.64,
+   "end": 147.58,
+   "text": "you live in your life the way you want it I should do the same I actually feel",
+   "f0": 225.4,
+   "voiced_frames": 80,
+   "voice": "HIGH_F0",
+   "margin": 0.574
+  },
+  {
+   "i": 35,
+   "start": 147.58,
+   "end": 154.66,
+   "text": "very bad for every day I spend next to you thinking about us not about me every",
+   "f0": 210.5,
+   "voiced_frames": 148,
+   "voice": "HIGH_F0",
+   "margin": 0.437
+  },
+  {
+   "i": 36,
+   "start": 155.42,
+   "end": 161.81,
+   "text": "day was a waste of time when I was thinking about us only me and nothing",
+   "f0": 202.5,
+   "voiced_frames": 83,
+   "voice": "HIGH_F0",
+   "margin": 0.36
+  },
+  {
+   "i": 37,
+   "start": 161.81,
+   "end": 167.5,
+   "text": "else exists that's the lesson I'm getting I've accepted your proposal what",
+   "f0": 128.5,
+   "voiced_frames": 46,
+   "voice": "LOW_F0",
+   "margin": 0.55
+  },
+  {
+   "i": 38,
+   "start": 167.5,
+   "end": 171.24,
+   "text": "else would you like for me I want to hear again where's my daughter gonna be",
+   "f0": 188.2,
+   "voiced_frames": 73,
+   "voice": "HIGH_F0",
+   "margin": 0.213
+  },
+  {
+   "i": 39,
+   "start": 171.24,
+   "end": 178.77,
+   "text": "here what's going to happen to Turkey maintain it oh you're gonna stay there",
+   "f0": 219.2,
+   "voiced_frames": 93,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 40,
+   "start": 178.77,
+   "end": 189.38,
+   "text": "and there what school she's you know yours you have the money to pay me",
+   "f0": 150.9,
+   "voiced_frames": 149,
+   "voice": "LOW_F0",
+   "margin": 0.228
+  },
+  {
+   "i": 41,
+   "start": 189.38,
+   "end": 193.94,
+   "text": "four thousand you want to pay $30 in debt thirty thousand in debts for that",
+   "f0": 242.4,
+   "voiced_frames": 126,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 42,
+   "start": 193.94,
+   "end": 198.32,
+   "text": "that you already made at her school it's it's 11 o'clock at night I don't have",
+   "f0": 192.8,
+   "voiced_frames": 80,
+   "voice": "HIGH_F0",
+   "margin": 0.262
+  },
+  {
+   "i": 43,
+   "start": 198.32,
+   "end": 205.56,
+   "text": "these figures in front of me I do I do give me the money give me my money I",
+   "f0": 225.4,
+   "voiced_frames": 76,
+   "voice": "HIGH_F0",
+   "margin": 0.574
+  },
+  {
+   "i": 44,
+   "start": 205.56,
+   "end": 209.48,
+   "text": "will not ask you for more give me the money that you owe me now and tell me",
+   "f0": 231.9,
+   "voiced_frames": 107,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 45,
+   "start": 209.48,
+   "end": 214.19,
+   "text": "how much you're going to send me months and how I can keep in touch with Mila",
+   "f0": 228.6,
+   "voiced_frames": 61,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 46,
+   "start": 214.19,
+   "end": 222.33,
+   "text": "where she will be that's my request you don't know the problem is I don't have",
+   "f0": 127.0,
+   "voiced_frames": 172,
+   "voice": "LOW_F0",
+   "margin": 0.573
+  },
+  {
+   "i": 47,
+   "start": 222.33,
+   "end": 227.23,
+   "text": "that money that you're asking for you don't have anything okay so that's so because that's exactly",
+   "f0": 121.7,
+   "voiced_frames": 108,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 48,
+   "start": 227.23,
+   "end": 233.59,
+   "text": "who you are and what are you worth when you're doing things your way that's what you get that's",
+   "f0": 250.0,
+   "voiced_frames": 148,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 49,
+   "start": 234.89,
+   "end": 242.5,
+   "text": "disaster and then i don't care i don't care again when it's your disaster i don't care",
+   "f0": 258.1,
+   "voiced_frames": 67,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 50,
+   "start": 244.66,
+   "end": 251.24,
+   "text": "i accept just pay my dad you have the money you have the money what for are you keeping it i don't",
+   "f0": 197.5,
+   "voiced_frames": 126,
+   "voice": "HIGH_F0",
+   "margin": 0.31
+  },
+  {
+   "i": 51,
+   "start": 251.24,
+   "end": 256.34,
+   "text": "show me your account where is this eight thousand where's four out of this i just took i just showed",
+   "f0": 219.2,
+   "voiced_frames": 117,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 52,
+   "start": 256.34,
+   "end": 262.78,
+   "text": "do you know we still have four so you started with the allegation that i have eight then i",
+   "f0": 114.3,
+   "voiced_frames": 127,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 53,
+   "start": 262.78,
+   "end": 267.52,
+   "text": "proved you wrong yeah and i said you still have the money to cover because i'm not giving i'm not",
+   "f0": 133.3,
+   "voiced_frames": 167,
+   "voice": "LOW_F0",
+   "margin": 0.476
+  },
+  {
+   "i": 54,
+   "start": 267.52,
+   "end": 272.66,
+   "text": "giving you a hundred percent of my money why are you expecting so much big chunk of money from your",
+   "f0": 173.9,
+   "voiced_frames": 125,
+   "voice": "HIGH_F0",
+   "margin": 0.055
+  },
+  {
+   "i": 55,
+   "start": 272.66,
+   "end": 290.64,
+   "text": "french company use it or you're not sure about that i'm thinking about the same thing you want",
+   "f0": 181.8,
+   "voiced_frames": 67,
+   "voice": "HIGH_F0",
+   "margin": 0.144
+  },
+  {
+   "i": 56,
+   "start": 290.64,
+   "end": 297.88,
+   "text": "to do a competition see how long we can stay up i probably can stay up longer than you you will be",
+   "f0": 105.6,
+   "voiced_frames": 64,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 57,
+   "start": 298.4,
+   "end": 303.74,
+   "text": "where else i just don't know what the end result here is i don't have money to give you",
+   "f0": 113.5,
+   "voiced_frames": 155,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 58,
+   "start": 303.74,
+   "end": 310.9,
+   "text": "what did you do with them i'm gonna pay for groceries what groceries the ones that i'm",
+   "f0": 130.1,
+   "voiced_frames": 193,
+   "voice": "LOW_F0",
+   "margin": 0.525
+  },
+  {
+   "i": 59,
+   "start": 310.9,
+   "end": 317.08,
+   "text": "buying for you i do you understand that i was buying all these months groceries on my credit",
+   "f0": 240.6,
+   "voiced_frames": 166,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 60,
+   "start": 317.08,
+   "end": 322.92,
+   "text": "card because the other one doesn't work i couldn't even spend ten dollars today to deliver this",
+   "f0": 222.2,
+   "voiced_frames": 183,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 61,
+   "start": 322.92,
+   "end": 331.22,
+   "text": "fucking food for you. I paid with my card to buy food for you. Do you want to see what I spent",
+   "f0": 222.2,
+   "voiced_frames": 153,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 62,
+   "start": 331.22,
+   "end": 336.81,
+   "text": "on what I spent this money? That wasn't the agreement today. You're going up on a tangent",
+   "f0": 109.6,
+   "voiced_frames": 114,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 63,
+   "start": 336.81,
+   "end": 341.23,
+   "text": "on something that we didn't agree to today. And then you're holding me accountable as if we had",
+   "f0": 104.6,
+   "voiced_frames": 112,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 64,
+   "start": 341.23,
+   "end": 346.75,
+   "text": "a prearranged agreement. Travis, who knows what could happen today? You didn't even pick up the",
+   "f0": 139.8,
+   "voiced_frames": 172,
+   "voice": "LOW_F0",
+   "margin": 0.381
+  },
+  {
+   "i": 65,
+   "start": 346.75,
+   "end": 353.14,
+   "text": "phone. It was a five second for you to go to restroom saying to your partner that you need",
+   "f0": 219.2,
+   "voiced_frames": 145,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 66,
+   "start": 353.14,
+   "end": 362.98,
+   "text": "to get out and send me 10 bucks to over this credit card so i could take an uber and sorry",
+   "f0": 228.6,
+   "voiced_frames": 145,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 67,
+   "start": 362.98,
+   "end": 368.74,
+   "text": "that suddenly i decide that my husband needs to eat tonight like i don't know do you understand",
+   "f0": 222.2,
+   "voiced_frames": 145,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 68,
+   "start": 368.74,
+   "end": 373.26,
+   "text": "that i'm not in charge of the kitchen today i don't know what's happening there i didn't know",
+   "f0": 250.0,
+   "voiced_frames": 100,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 69,
+   "start": 373.26,
+   "end": 379.68,
+   "text": "in the morning what we may need i didn't fill up my request it wasn't the morning i didn't fill up",
+   "f0": 120.8,
+   "voiced_frames": 206,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 70,
+   "start": 379.68,
+   "end": 388.42,
+   "text": "my request as you can imagine when i do kitchen i take care of those things it wasn't you're you're",
+   "f0": 213.3,
+   "voiced_frames": 146,
+   "voice": "HIGH_F0",
+   "margin": 0.464
+  },
+  {
+   "i": 71,
+   "start": 388.42,
+   "end": 393.54,
+   "text": "changing the agreement midway and you're getting mad at me what would happen tomorrow what would",
+   "f0": 111.1,
+   "voiced_frames": 178,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 72,
+   "start": 393.54,
+   "end": 399.46,
+   "text": "change tomorrow i still need to bring it on myself on my shoulder because again you don't have the",
+   "f0": 231.9,
+   "voiced_frames": 175,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 73,
+   "start": 399.46,
+   "end": 405.26,
+   "text": "money to pick up the car again because you need to sleep at 10 o'clock in the morning you cannot",
+   "f0": 222.2,
+   "voiced_frames": 114,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 74,
+   "start": 405.26,
+   "end": 407.32,
+   "text": "You cannot pay $50 for the tax.",
+   "f0": 195.2,
+   "voiced_frames": 54,
+   "voice": "HIGH_F0",
+   "margin": 0.286
+  },
+  {
+   "i": 75,
+   "start": 407.78,
+   "end": 413.5,
+   "text": "Yeah, you can pay $100 for the taxi, but you cannot pay $50 for the rental car.",
+   "f0": 202.5,
+   "voiced_frames": 143,
+   "voice": "HIGH_F0",
+   "margin": 0.36
+  },
+  {
+   "i": 76,
+   "start": 413.66,
+   "end": 414.28,
+   "text": "You cannot.",
+   "f0": 207.8,
+   "voiced_frames": 19,
+   "voice": "HIGH_F0",
+   "margin": 0.411
+  },
+  {
+   "i": 77,
+   "start": 414.52,
+   "end": 416.1,
+   "text": "I didn't pay $100 for a taxi.",
+   "f0": 111.5,
+   "voiced_frames": 32,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 78,
+   "start": 416.4,
+   "end": 419.42,
+   "text": "I will see tomorrow how much it costs.",
+   "f0": 222.2,
+   "voiced_frames": 65,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 79,
+   "start": 420.42,
+   "end": 424.96,
+   "text": "And I swear you, I'm never going to take a bus anymore.",
+   "f0": 233.6,
+   "voiced_frames": 88,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 80,
+   "start": 425.34,
+   "end": 433.44,
+   "text": "If I have such a proud husband who cannot even care himself to the public transportation, why should I?",
+   "f0": 190.5,
+   "voiced_frames": 173,
+   "voice": "HIGH_F0",
+   "margin": 0.238
+  },
+  {
+   "i": 81,
+   "start": 433.44,
+   "end": 434.34,
+   "text": "I've accepted your",
+   "f0": 128.5,
+   "voiced_frames": 26,
+   "voice": "LOW_F0",
+   "margin": 0.55
+  },
+  {
+   "i": 82,
+   "start": 434.34,
+   "end": 435.02,
+   "text": "I've accepted",
+   "f0": 120.3,
+   "voiced_frames": 15,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 83,
+   "start": 435.02,
+   "end": 436.06,
+   "text": "why should I",
+   "f0": 209.2,
+   "voiced_frames": 40,
+   "voice": "HIGH_F0",
+   "margin": 0.425
+  },
+  {
+   "i": 84,
+   "start": 436.06,
+   "end": 437.16,
+   "text": "I've accepted",
+   "f0": 115.9,
+   "voiced_frames": 11,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 85,
+   "start": 437.16,
+   "end": 438.12,
+   "text": "the initial proposal",
+   "f0": 107.0,
+   "voiced_frames": 26,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 86,
+   "start": 438.12,
+   "end": 439.92,
+   "text": "caring about you",
+   "f0": 262.3,
+   "voiced_frames": 50,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 87,
+   "start": 439.92,
+   "end": 440.66,
+   "text": "about that",
+   "f0": 238.8,
+   "voiced_frames": 25,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 88,
+   "start": 440.66,
+   "end": 441.5,
+   "text": "oh he's working",
+   "f0": 258.1,
+   "voiced_frames": 23,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 89,
+   "start": 441.5,
+   "end": 442.38,
+   "text": "so hard",
+   "f0": 250.0,
+   "voiced_frames": 19,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 90,
+   "start": 442.38,
+   "end": 444.34,
+   "text": "I can be",
+   "f0": 202.5,
+   "voiced_frames": 39,
+   "voice": "HIGH_F0",
+   "margin": 0.36
+  },
+  {
+   "i": 91,
+   "start": 444.34,
+   "end": 445.44,
+   "text": "in public transportation",
+   "f0": 201.3,
+   "voiced_frames": 20,
+   "voice": "HIGH_F0",
+   "margin": 0.348
+  },
+  {
+   "i": 92,
+   "start": 445.44,
+   "end": 446.04,
+   "text": "I can take",
+   "f0": 153.4,
+   "voiced_frames": 10,
+   "voice": "LOW_F0",
+   "margin": 0.196
+  },
+  {
+   "i": 93,
+   "start": 446.04,
+   "end": 446.9,
+   "text": "Mila there",
+   "f0": 222.2,
+   "voiced_frames": 25,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 94,
+   "start": 446.9,
+   "end": 448.02,
+   "text": "I can walk myself",
+   "f0": 236.6,
+   "voiced_frames": 32,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 95,
+   "start": 448.02,
+   "end": 449.26,
+   "text": "for kilometers",
+   "f0": 216.2,
+   "voiced_frames": 39,
+   "voice": "HIGH_F0",
+   "margin": 0.491
+  },
+  {
+   "i": 96,
+   "start": 449.26,
+   "end": 450.72,
+   "text": "pretending like",
+   "f0": 250.0,
+   "voiced_frames": 28,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 97,
+   "start": 450.72,
+   "end": 451.26,
+   "text": "I'm happy",
+   "f0": 213.3,
+   "voiced_frames": 13,
+   "voice": "HIGH_F0",
+   "margin": 0.464
+  },
+  {
+   "i": 98,
+   "start": 451.26,
+   "end": 451.92,
+   "text": "and it's okay",
+   "f0": 183.9,
+   "voiced_frames": 13,
+   "voice": "HIGH_F0",
+   "margin": 0.167
+  },
+  {
+   "i": 99,
+   "start": 451.92,
+   "end": 452.44,
+   "text": "with me",
+   "f0": 246.2,
+   "voiced_frames": 11,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 100,
+   "start": 452.44,
+   "end": 453.28,
+   "text": "sorry I couldn't",
+   "f0": 222.3,
+   "voiced_frames": 20,
+   "voice": "HIGH_F0",
+   "margin": 0.546
+  },
+  {
+   "i": 101,
+   "start": 453.28,
+   "end": 454.08,
+   "text": "do it with this",
+   "f0": 190.5,
+   "voiced_frames": 32,
+   "voice": "HIGH_F0",
+   "margin": 0.238
+  },
+  {
+   "i": 102,
+   "start": 454.08,
+   "end": 455.62,
+   "text": "luggage that I had",
+   "f0": 254.0,
+   "voiced_frames": 19,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 103,
+   "start": 455.62,
+   "end": 456.2,
+   "text": "on me today",
+   "f0": null,
+   "voiced_frames": 2,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 104,
+   "start": 456.29,
+   "end": 457.47,
+   "text": "yours",
+   "f0": 225.4,
+   "voiced_frames": 9,
+   "voice": "HIGH_F0",
+   "margin": 0.574
+  },
+  {
+   "i": 105,
+   "start": 457.47,
+   "end": 458.35,
+   "text": "because you",
+   "f0": 202.8,
+   "voiced_frames": 14,
+   "voice": "HIGH_F0",
+   "margin": 0.363
+  },
+  {
+   "i": 106,
+   "start": 458.35,
+   "end": 459.01,
+   "text": "fucking eating",
+   "f0": 184.0,
+   "voiced_frames": 14,
+   "voice": "HIGH_F0",
+   "margin": 0.168
+  },
+  {
+   "i": 107,
+   "start": 459.01,
+   "end": 459.79,
+   "text": "I don't",
+   "f0": 231.9,
+   "voiced_frames": 13,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 108,
+   "start": 460.41,
+   "end": 461.25,
+   "text": "you're the one",
+   "f0": 177.8,
+   "voiced_frames": 34,
+   "voice": "HIGH_F0",
+   "margin": 0.1
+  },
+  {
+   "i": 109,
+   "start": 461.25,
+   "end": 461.77,
+   "text": "who's eating",
+   "f0": 212.0,
+   "voiced_frames": 10,
+   "voice": "HIGH_F0",
+   "margin": 0.452
+  },
+  {
+   "i": 110,
+   "start": 461.77,
+   "end": 462.45,
+   "text": "in this house",
+   "f0": 181.8,
+   "voiced_frames": 5,
+   "voice": "HIGH_F0",
+   "margin": 0.144
+  },
+  {
+   "i": 111,
+   "start": 462.45,
+   "end": 463.09,
+   "text": "what was the",
+   "f0": 128.0,
+   "voiced_frames": 18,
+   "voice": "LOW_F0",
+   "margin": 0.558
+  },
+  {
+   "i": 112,
+   "start": 463.09,
+   "end": 470.55,
+   "text": "question that i asked you before i left the house i didn't have the plans but i'm not the only one",
+   "f0": 135.6,
+   "voiced_frames": 151,
+   "voice": "LOW_F0",
+   "margin": 0.442
+  },
+  {
+   "i": 113,
+   "start": 470.55,
+   "end": 476.89,
+   "text": "in this house okay so you changed the plans how come you got mad at me you an adult man don't",
+   "f0": 123.1,
+   "voiced_frames": 169,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 114,
+   "start": 476.89,
+   "end": 483.32,
+   "text": "have 10 bucks on your credit card you counted on me on the one who's not working for years",
+   "f0": 227.0,
+   "voiced_frames": 150,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 115,
+   "start": 483.32,
+   "end": 488.88,
+   "text": "yeah you think like she will be okay like i can leave her without anything i can feel like i am",
+   "f0": 181.8,
+   "voiced_frames": 184,
+   "voice": "HIGH_F0",
+   "margin": 0.144
+  },
+  {
+   "i": 116,
+   "start": 488.88,
+   "end": 490.28,
+   "text": "I'm not picking up the phone.",
+   "f0": 240.6,
+   "voiced_frames": 44,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 117,
+   "start": 490.5,
+   "end": 491.24,
+   "text": "I asked you a serious question.",
+   "f0": 115.9,
+   "voiced_frames": 25,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 118,
+   "start": 491.24,
+   "end": 495.26,
+   "text": "It doesn't matter what happens to my daughter at this time, to my wife.",
+   "f0": 228.6,
+   "voiced_frames": 134,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 119,
+   "start": 495.34,
+   "end": 495.88,
+   "text": "Who cares?",
+   "f0": 213.3,
+   "voiced_frames": 11,
+   "voice": "HIGH_F0",
+   "margin": 0.464
+  },
+  {
+   "i": 120,
+   "start": 496.1,
+   "end": 496.94,
+   "text": "Who are they?",
+   "f0": 212.2,
+   "voiced_frames": 28,
+   "voice": "HIGH_F0",
+   "margin": 0.453
+  },
+  {
+   "i": 121,
+   "start": 497.26,
+   "end": 497.48,
+   "text": "Right.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 122,
+   "start": 497.56,
+   "end": 500.66,
+   "text": "Are you interested in answering any questions of mine or you just want to go on yourself?",
+   "f0": 129.0,
+   "voiced_frames": 95,
+   "voice": "LOW_F0",
+   "margin": 0.542
+  },
+  {
+   "i": 123,
+   "start": 500.88,
+   "end": 502.6,
+   "text": "I want you to pay my credit card.",
+   "f0": 264.5,
+   "voiced_frames": 58,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 124,
+   "start": 502.64,
+   "end": 503.4,
+   "text": "It's not going to happen.",
+   "f0": 129.0,
+   "voiced_frames": 31,
+   "voice": "LOW_F0",
+   "margin": 0.542
+  },
+  {
+   "i": 125,
+   "start": 503.4,
+   "end": 505.28,
+   "text": "I am not curious about your answers.",
+   "f0": 202.5,
+   "voiced_frames": 53,
+   "voice": "HIGH_F0",
+   "margin": 0.36
+  },
+  {
+   "i": 126,
+   "start": 505.86,
+   "end": 510.02,
+   "text": "I'm not curious about you, about your life, about your finances.",
+   "f0": 223.8,
+   "voiced_frames": 96,
+   "voice": "HIGH_F0",
+   "margin": 0.56
+  },
+  {
+   "i": 127,
+   "start": 510.68,
+   "end": 513.76,
+   "text": "I'm not asking for much from you.",
+   "f0": 216.2,
+   "voiced_frames": 61,
+   "voice": "HIGH_F0",
+   "margin": 0.491
+  },
+  {
+   "i": 128,
+   "start": 513.86,
+   "end": 516.48,
+   "text": "I want my part, my portion.",
+   "f0": 219.2,
+   "voiced_frames": 70,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 129,
+   "start": 516.8,
+   "end": 518.56,
+   "text": "And you will get it.",
+   "f0": 114.3,
+   "voiced_frames": 44,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 130,
+   "start": 518.56,
+   "end": 524.36,
+   "text": "when i don't want to get 100 bucks per month no it's not my plan that's how you run in your",
+   "f0": 200.0,
+   "voiced_frames": 172,
+   "voice": "HIGH_F0",
+   "margin": 0.335
+  },
+  {
+   "i": 131,
+   "start": 524.36,
+   "end": 531.44,
+   "text": "business that's not how i run in mine my card has to be paid off duh and the louder your screen",
+   "f0": 191.6,
+   "voiced_frames": 134,
+   "voice": "HIGH_F0",
+   "margin": 0.249
+  },
+  {
+   "i": 132,
+   "start": 531.44,
+   "end": 537.36,
+   "text": "the faster it comes so i know you said like you you already give me the answer and i don't like",
+   "f0": 193.9,
+   "voiced_frames": 168,
+   "voice": "HIGH_F0",
+   "margin": 0.273
+  },
+  {
+   "i": 133,
+   "start": 537.36,
+   "end": 543.26,
+   "text": "the answer minimum payment is not the answer for me i don't want to have interest you do have other",
+   "f0": 181.8,
+   "voiced_frames": 160,
+   "voice": "HIGH_F0",
+   "margin": 0.144
+  },
+  {
+   "i": 134,
+   "start": 543.26,
+   "end": 548.54,
+   "text": "tools that you could sue me you can take what else should I do like like if you",
+   "f0": 146.8,
+   "voiced_frames": 125,
+   "voice": "LOW_F0",
+   "margin": 0.284
+  },
+  {
+   "i": 135,
+   "start": 548.54,
+   "end": 553.06,
+   "text": "if you think that there is more there I encourage you to have the money that's",
+   "f0": 130.1,
+   "voiced_frames": 187,
+   "voice": "LOW_F0",
+   "margin": 0.525
+  },
+  {
+   "i": 136,
+   "start": 553.06,
+   "end": 557.86,
+   "text": "why you're not paying for this apartment what kind of like you said you know",
+   "f0": 216.2,
+   "voiced_frames": 133,
+   "voice": "HIGH_F0",
+   "margin": 0.491
+  },
+  {
+   "i": 137,
+   "start": 557.86,
+   "end": 563.2,
+   "text": "you're going to get this money from French company on 15 right yeah so what",
+   "f0": 225.4,
+   "voiced_frames": 48,
+   "voice": "HIGH_F0",
+   "margin": 0.574
+  },
+  {
+   "i": 138,
+   "start": 563.2,
+   "end": 568.06,
+   "text": "for you need three thousand five hundred right now that I'm asking for what for",
+   "f0": 262.3,
+   "voiced_frames": 49,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 139,
+   "start": 568.06,
+   "end": 572.22,
+   "text": "you know there's a difference between what you plan in the future and what",
+   "f0": 105.3,
+   "voiced_frames": 76,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 140,
+   "start": 572.22,
+   "end": 572.52,
+   "text": "what you have.",
+   "f0": null,
+   "voiced_frames": 1,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 141,
+   "start": 573.2,
+   "end": 575.14,
+   "text": "So I'm not giving you all of my money",
+   "f0": 110.3,
+   "voiced_frames": 51,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 142,
+   "start": 575.14,
+   "end": 575.82,
+   "text": "that I have on my account.",
+   "f0": 98.2,
+   "voiced_frames": 11,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 143,
+   "start": 576.02,
+   "end": 579.02,
+   "text": "Of course, because if you suddenly need to use a taxi again,",
+   "f0": 207.8,
+   "voiced_frames": 82,
+   "voice": "HIGH_F0",
+   "margin": 0.411
+  },
+  {
+   "i": 144,
+   "start": 579.08,
+   "end": 580.36,
+   "text": "you would prefer to have it.",
+   "f0": 258.1,
+   "voiced_frames": 31,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 145,
+   "start": 582.48,
+   "end": 582.84,
+   "text": "Yeah.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 146,
+   "start": 582.92,
+   "end": 583.82,
+   "text": "What's wrong with that idea?",
+   "f0": 110.3,
+   "voiced_frames": 24,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 147,
+   "start": 583.86,
+   "end": 584.9,
+   "text": "What's wrong with using a taxi?",
+   "f0": 122.1,
+   "voiced_frames": 33,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 148,
+   "start": 584.9,
+   "end": 585.68,
+   "text": "Nothing, nothing.",
+   "f0": 188.0,
+   "voiced_frames": 4,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 149,
+   "start": 586.22,
+   "end": 588.4,
+   "text": "For you, for me it is wrong.",
+   "f0": 225.4,
+   "voiced_frames": 55,
+   "voice": "HIGH_F0",
+   "margin": 0.574
+  },
+  {
+   "i": 150,
+   "start": 588.48,
+   "end": 590.26,
+   "text": "For me it is wrong to have my hair done.",
+   "f0": 216.2,
+   "voiced_frames": 39,
+   "voice": "HIGH_F0",
+   "margin": 0.491
+  },
+  {
+   "i": 151,
+   "start": 590.4,
+   "end": 592.42,
+   "text": "To me it is wrong to buy water on the beach.",
+   "f0": 207.8,
+   "voiced_frames": 56,
+   "voice": "HIGH_F0",
+   "margin": 0.411
+  },
+  {
+   "i": 152,
+   "start": 592.68,
+   "end": 593.76,
+   "text": "I never said those things.",
+   "f0": 111.5,
+   "voiced_frames": 14,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 153,
+   "start": 593.92,
+   "end": 595.72,
+   "text": "I am saying it to myself because,",
+   "f0": 219.2,
+   "voiced_frames": 32,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 154,
+   "start": 595.8,
+   "end": 598.48,
+   "text": "you know, I don't have that big love to myself",
+   "f0": 154.6,
+   "voiced_frames": 102,
+   "voice": "LOW_F0",
+   "margin": 0.18
+  },
+  {
+   "i": 155,
+   "start": 598.48,
+   "end": 600.38,
+   "text": "as you have for you.",
+   "f0": 207.8,
+   "voiced_frames": 73,
+   "voice": "HIGH_F0",
+   "margin": 0.411
+  },
+  {
+   "i": 156,
+   "start": 600.54,
+   "end": 601.66,
+   "text": "I'm not gonna be held accountable",
+   "f0": 117.6,
+   "voiced_frames": 31,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 157,
+   "start": 601.66,
+   "end": 606.7,
+   "text": "accountable for things that you self talk about because unfortunately I was",
+   "f0": 114.3,
+   "voiced_frames": 78,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 158,
+   "start": 606.7,
+   "end": 612.98,
+   "text": "caring about this family while you were making debts for this family I was",
+   "f0": 213.3,
+   "voiced_frames": 93,
+   "voice": "HIGH_F0",
+   "margin": 0.464
+  },
+  {
+   "i": 159,
+   "start": 612.98,
+   "end": 634.19,
+   "text": "trying to save them and save for the family when I can it's done you have the",
+   "f0": 143.5,
+   "voiced_frames": 90,
+   "voice": "LOW_F0",
+   "margin": 0.329
+  },
+  {
+   "i": 160,
+   "start": 634.19,
+   "end": 640.36,
+   "text": "money don't tell me you don't have the money you do have the money it's not",
+   "f0": 271.2,
+   "voiced_frames": 69,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 161,
+   "start": 640.36,
+   "end": 646.26,
+   "text": "going to happen I want to see that exactly what it was in exactly what I",
+   "f0": 219.2,
+   "voiced_frames": 99,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 162,
+   "start": 646.26,
+   "end": 653.1,
+   "text": "was handling like before your disaster came in front and I wanted to help you",
+   "f0": 222.2,
+   "voiced_frames": 87,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 163,
+   "start": 653.1,
+   "end": 659.8,
+   "text": "and I wanted to save you with this money and to pay me you did what you did to me",
+   "f0": 213.3,
+   "voiced_frames": 99,
+   "voice": "HIGH_F0",
+   "margin": 0.464
+  },
+  {
+   "i": 164,
+   "start": 659.8,
+   "end": 664.4,
+   "text": "left me there's no money you left me miss no connection and you came back as",
+   "f0": 225.4,
+   "voiced_frames": 102,
+   "voice": "HIGH_F0",
+   "margin": 0.574
+  },
+  {
+   "i": 165,
+   "start": 664.4,
+   "end": 671.09,
+   "text": "a jerk talking to me after I left you five hundred dollars in cash you know",
+   "f0": 123.1,
+   "voiced_frames": 96,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 166,
+   "start": 671.09,
+   "end": 676.09,
+   "text": "it's the only thing how I actually got back here so you're accusing me not",
+   "f0": 172.0,
+   "voiced_frames": 125,
+   "voice": "HIGH_F0",
+   "margin": 0.033
+  },
+  {
+   "i": 167,
+   "start": 676.09,
+   "end": 682.19,
+   "text": "not giving you money i was no taxi i was staying there for an hour with the child who left his",
+   "f0": 183.9,
+   "voiced_frames": 225,
+   "voice": "HIGH_F0",
+   "margin": 0.167
+  },
+  {
+   "i": 168,
+   "start": 682.19,
+   "end": 687.61,
+   "text": "house at seven o'clock in the morning we agreed that that wasn't what you're going to do i wasn't",
+   "f0": 128.0,
+   "voiced_frames": 160,
+   "voice": "LOW_F0",
+   "margin": 0.558
+  },
+  {
+   "i": 169,
+   "start": 687.61,
+   "end": 694.01,
+   "text": "going to do that i'm not the only one you invented it i already told you i'm not the only one who",
+   "f0": 142.2,
+   "voiced_frames": 206,
+   "voice": "LOW_F0",
+   "margin": 0.347
+  },
+  {
+   "i": 170,
+   "start": 694.01,
+   "end": 699.59,
+   "text": "lives in the house i will not responsible i gave you five hundred dollars in cash you're going to",
+   "f0": 149.5,
+   "voiced_frames": 212,
+   "voice": "LOW_F0",
+   "margin": 0.247
+  },
+  {
+   "i": 171,
+   "start": 699.59,
+   "end": 707.16,
+   "text": "shit with the food that you eat not me i don't eat it it was all for you it was not planned well",
+   "f0": 216.2,
+   "voiced_frames": 137,
+   "voice": "HIGH_F0",
+   "margin": 0.491
+  },
+  {
+   "i": 172,
+   "start": 707.16,
+   "end": 713.28,
+   "text": "that's not on me give me the money i give you five hundred dollars in cash today that's enough",
+   "f0": 128.0,
+   "voiced_frames": 151,
+   "voice": "LOW_F0",
+   "margin": 0.558
+  },
+  {
+   "i": 173,
+   "start": 713.28,
+   "end": 720.73,
+   "text": "for you today yeah not it's not it's not for me what are you giving for me when was last time",
+   "f0": 225.4,
+   "voiced_frames": 137,
+   "voice": "HIGH_F0",
+   "margin": 0.574
+  },
+  {
+   "i": 174,
+   "start": 720.73,
+   "end": 725.83,
+   "text": "when you gave money for me can you just like remind yourself and me by the way i sent you a",
+   "f0": 200.0,
+   "voiced_frames": 93,
+   "voice": "HIGH_F0",
+   "margin": 0.335
+  },
+  {
+   "i": 175,
+   "start": 725.83,
+   "end": 732.03,
+   "text": "thousand a couple days ago yeah that where where when it and then i sent you 500 let's see where",
+   "f0": 114.3,
+   "voiced_frames": 171,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 176,
+   "start": 732.03,
+   "end": 738.49,
+   "text": "like your thousand dollars went let's see just like so it's 1500 i gave you the thousand dollars",
+   "f0": 111.1,
+   "voiced_frames": 81,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 177,
+   "start": 738.49,
+   "end": 746.14,
+   "text": "went i'm just curious maybe i'll show you i mean we can use it you don't i feel like i am used",
+   "f0": 129.0,
+   "voiced_frames": 17,
+   "voice": "LOW_F0",
+   "margin": 0.542
+  },
+  {
+   "i": 178,
+   "start": 746.14,
+   "end": 755.26,
+   "text": "basically my biggest my biggest mistake wasn't me like itself but again i would better having her",
+   "f0": 238.8,
+   "voiced_frames": 60,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 179,
+   "start": 755.26,
+   "end": 764.02,
+   "text": "from a donor than from you because you don't deserve her you don't deserve us okay your sperm",
+   "f0": 124.0,
+   "voiced_frames": 10,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 180,
+   "start": 764.02,
+   "end": 793.72,
+   "text": "wasn't that unique to have it done by you like i cannot even take her even if i want it i even",
+   "f0": 254.0,
+   "voiced_frames": 66,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 181,
+   "start": 793.72,
+   "end": 799.54,
+   "text": "cannot take her to oregon because again you have no money like you cannot pay four thousand don't",
+   "f0": 254.0,
+   "voiced_frames": 63,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 182,
+   "start": 799.54,
+   "end": 805.8,
+   "text": "push more that's the truth so what's gonna happen yeah and that's why i cannot leave her next to you",
+   "f0": 197.5,
+   "voiced_frames": 144,
+   "voice": "HIGH_F0",
+   "margin": 0.31
+  },
+  {
+   "i": 183,
+   "start": 805.8,
+   "end": 810.72,
+   "text": "because again what she's going to eat where she's going to go that is the end of the world yeah yeah",
+   "f0": 124.0,
+   "voiced_frames": 129,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 184,
+   "start": 810.72,
+   "end": 817.36,
+   "text": "i cannot trust you anything you cannot handle nothing but i i accept your proposal so what to",
+   "f0": 158.4,
+   "voiced_frames": 151,
+   "voice": "LOW_F0",
+   "margin": 0.131
+  },
+  {
+   "i": 185,
+   "start": 817.36,
+   "end": 822.38,
+   "text": "do with her i don't ask you what i should do next to you it's your choice you're making the action",
+   "f0": 188.2,
+   "voiced_frames": 149,
+   "voice": "HIGH_F0",
+   "margin": 0.213
+  },
+  {
+   "i": 186,
+   "start": 822.38,
+   "end": 832.46,
+   "text": "she's our daughter not mine i'm just highly cooperative yeah of course it will be way more",
+   "f0": 206.5,
+   "voiced_frames": 158,
+   "voice": "HIGH_F0",
+   "margin": 0.399
+  },
+  {
+   "i": 187,
+   "start": 832.46,
+   "end": 836.66,
+   "text": "easier for you okay i mean she goes with you take care like you could have do two you can do one",
+   "f0": 246.2,
+   "voiced_frames": 130,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 188,
+   "start": 836.66,
+   "end": 841.58,
+   "text": "one more no it's not going to happen this time it's not going to happen this time she will be",
+   "f0": 207.8,
+   "voiced_frames": 81,
+   "voice": "HIGH_F0",
+   "margin": 0.411
+  },
+  {
+   "i": 189,
+   "start": 841.58,
+   "end": 850.12,
+   "text": "on you Travis not on me okay and I just like again I have a right to know where how how her life just",
+   "f0": 242.4,
+   "voiced_frames": 63,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 190,
+   "start": 850.12,
+   "end": 856.81,
+   "text": "like just like this just like this like what for papa who cannot even remember that she needs to",
+   "f0": 285.7,
+   "voiced_frames": 112,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 191,
+   "start": 856.81,
+   "end": 866.39,
+   "text": "bring her backpack home when was this yeah when was it who cares about when when it's already",
+   "f0": 191.6,
+   "voiced_frames": 188,
+   "voice": "HIGH_F0",
+   "margin": 0.249
+  },
+  {
+   "i": 192,
+   "start": 866.39,
+   "end": 871.57,
+   "text": "already happened exactly it's kind of wondering what exactly is that your calendar somewhere in",
+   "f0": 128.0,
+   "voiced_frames": 111,
+   "voice": "LOW_F0",
+   "margin": 0.558
+  },
+  {
+   "i": 193,
+   "start": 871.57,
+   "end": 876.99,
+   "text": "syria you have that your calendar somewhere you took a record of it no i remember because i just",
+   "f0": 133.3,
+   "voiced_frames": 106,
+   "voice": "LOW_F0",
+   "margin": 0.476
+  },
+  {
+   "i": 194,
+   "start": 876.99,
+   "end": 882.19,
+   "text": "like look today because it's another 70 euros to buy her a backpack because you just lost the",
+   "f0": 214.8,
+   "voiced_frames": 70,
+   "voice": "HIGH_F0",
+   "margin": 0.478
+  },
+  {
+   "i": 195,
+   "start": 882.19,
+   "end": 891.26,
+   "text": "brand new one no but our papa is so rich so why not we can buy one daily and we will again because",
+   "f0": 200.0,
+   "voiced_frames": 121,
+   "voice": "HIGH_F0",
+   "margin": 0.335
+  },
+  {
+   "i": 196,
+   "start": 891.26,
+   "end": 893.34,
+   "text": "because it's your fault, so they have to reimburse.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 197,
+   "start": 894.08,
+   "end": 898.18,
+   "text": "I just, again, good thing that the store was closed.",
+   "f0": 205.2,
+   "voiced_frames": 62,
+   "voice": "HIGH_F0",
+   "margin": 0.386
+  },
+  {
+   "i": 198,
+   "start": 898.42,
+   "end": 901.22,
+   "text": "I just think you have an extremely strong case, I mean.",
+   "f0": 126.0,
+   "voiced_frames": 67,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 199,
+   "start": 901.3,
+   "end": 903.62,
+   "text": "Yeah, unfortunately, like again, fortunately,",
+   "f0": 242.4,
+   "voiced_frames": 40,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 200,
+   "start": 903.7,
+   "end": 905.88,
+   "text": "that this store was closed and I didn't buy it",
+   "f0": 217.7,
+   "voiced_frames": 38,
+   "voice": "HIGH_F0",
+   "margin": 0.505
+  },
+  {
+   "i": 201,
+   "start": 905.88,
+   "end": 908.04,
+   "text": "as my credit card today, because it will be on me.",
+   "f0": 178.8,
+   "voiced_frames": 16,
+   "voice": "HIGH_F0",
+   "margin": 0.111
+  },
+  {
+   "i": 202,
+   "start": 908.18,
+   "end": 911.24,
+   "text": "No, it should be on you, because you're the reason.",
+   "f0": 225.4,
+   "voiced_frames": 57,
+   "voice": "HIGH_F0",
+   "margin": 0.574
+  },
+  {
+   "i": 203,
+   "start": 911.32,
+   "end": 912.84,
+   "text": "You're the one who fucks around.",
+   "f0": 271.2,
+   "voiced_frames": 21,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 204,
+   "start": 913.66,
+   "end": 915.2,
+   "text": "You're the one who's losing stuff.",
+   "f0": 230.3,
+   "voiced_frames": 44,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 205,
+   "start": 915.66,
+   "end": 917.58,
+   "text": "You're the one who cannot pay the debts.",
+   "f0": 228.6,
+   "voiced_frames": 38,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 206,
+   "start": 917.76,
+   "end": 919.24,
+   "text": "You're the one who creates the debts.",
+   "f0": 242.4,
+   "voiced_frames": 23,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 207,
+   "start": 928.28,
+   "end": 937.48,
+   "text": "that's disgusting that's what i feel i accept i don't because it's very sad because i feel",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 208,
+   "start": 937.48,
+   "end": 946.43,
+   "text": "i feel bad for everything i had with you i always feel disgust myself you know and the best thing to",
+   "f0": 130.1,
+   "voiced_frames": 50,
+   "voice": "LOW_F0",
+   "margin": 0.525
+  },
+  {
+   "i": 209,
+   "start": 946.43,
+   "end": 953.13,
+   "text": "do i went solo is to accelerate your departure because i would not want to waste your more more",
+   "f0": 115.9,
+   "voiced_frames": 151,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 210,
+   "start": 953.13,
+   "end": 958.59,
+   "text": "time i mean that'd be a terrible thing i know you're away from the departure for now and all",
+   "f0": 200.0,
+   "voiced_frames": 124,
+   "voice": "HIGH_F0",
+   "margin": 0.335
+  },
+  {
+   "i": 211,
+   "start": 958.59,
+   "end": 966.25,
+   "text": "that's for sure that's for sure again unfortunately but i just like wanted you to understand i'm",
+   "f0": 242.4,
+   "voiced_frames": 72,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 212,
+   "start": 966.25,
+   "end": 971.97,
+   "text": "staying not for you because i cannot trust you nina and i don't have the backup plan to take",
+   "f0": 266.7,
+   "voiced_frames": 15,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 213,
+   "start": 971.97,
+   "end": 977.97,
+   "text": "her with me anywhere you can you can definitely construct it i think you can get the commitment",
+   "f0": 110.3,
+   "voiced_frames": 76,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 214,
+   "start": 977.97,
+   "end": 982.91,
+   "text": "from me no you have to pay the money before i leave i have to have a plan of how i'm going to",
+   "f0": 197.5,
+   "voiced_frames": 105,
+   "voice": "HIGH_F0",
+   "margin": 0.31
+  },
+  {
+   "i": 215,
+   "start": 985.23,
+   "end": 988.35,
+   "text": "Before it's happening, again, you're not the person who I can trust.",
+   "f0": 240.6,
+   "voiced_frames": 10,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 216,
+   "start": 989.33,
+   "end": 991.33,
+   "text": "Definitely, definitely, definitely.",
+   "f0": 117.7,
+   "voiced_frames": 56,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 217,
+   "start": 991.63,
+   "end": 993.49,
+   "text": "I 100% agree with you.",
+   "f0": 132.8,
+   "voiced_frames": 52,
+   "voice": "LOW_F0",
+   "margin": 0.484
+  },
+  {
+   "i": 218,
+   "start": 993.49,
+   "end": 993.95,
+   "text": "She's a child.",
+   "f0": 102.9,
+   "voiced_frames": 14,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 219,
+   "start": 994.17,
+   "end": 995.49,
+   "text": "She's a minor.",
+   "f0": 144.1,
+   "voiced_frames": 35,
+   "voice": "LOW_F0",
+   "margin": 0.321
+  },
+  {
+   "i": 220,
+   "start": 995.93,
+   "end": 1004.76,
+   "text": "100% agree with you and absolutely approve your plan.",
+   "f0": 114.7,
+   "voiced_frames": 76,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 221,
+   "start": 1010.3,
+   "end": 1015.0,
+   "text": "I'm going to feel disgust every moment I spend under the same roof.",
+   "f0": 266.7,
+   "voiced_frames": 13,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 222,
+   "start": 1015.28,
+   "end": 1017.04,
+   "text": "You know, that's only just motivation.",
+   "f0": 128.0,
+   "voiced_frames": 52,
+   "voice": "LOW_F0",
+   "margin": 0.558
+  },
+  {
+   "i": 223,
+   "start": 1017.22,
+   "end": 1020.82,
+   "text": "That's good news because it means that there's a clear direction.",
+   "f0": 116.8,
+   "voiced_frames": 115,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 224,
+   "start": 1020.82,
+   "end": 1027.07,
+   "text": "that give me back my money and again things will go way more faster I promise",
+   "f0": 266.7,
+   "voiced_frames": 103,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 225,
+   "start": 1027.07,
+   "end": 1032.87,
+   "text": "you that yeah I'll have to wait till I get paid but it's okay you know if you",
+   "f0": 132.2,
+   "voiced_frames": 53,
+   "voice": "LOW_F0",
+   "margin": 0.493
+  },
+  {
+   "i": 226,
+   "start": 1032.87,
+   "end": 1043.48,
+   "text": "will pay me this money now and it's not that I'm joking I think you're extremely",
+   "f0": 238.8,
+   "voiced_frames": 48,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 227,
+   "start": 1043.48,
+   "end": 1057.91,
+   "text": "serious when I get paid no I'm not giving you all of my money but you're",
+   "f0": 124.0,
+   "voiced_frames": 134,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 228,
+   "start": 1057.91,
+   "end": 1062.07,
+   "text": "going to be paid soon you know millions everyone is just cannot wait to give you",
+   "f0": 262.3,
+   "voiced_frames": 29,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 229,
+   "start": 1062.07,
+   "end": 1067.23,
+   "text": "money and you're so sure about it so you can spend dollars and dollars on driving",
+   "f0": 186.0,
+   "voiced_frames": 9,
+   "voice": "HIGH_F0",
+   "margin": 0.19
+  },
+  {
+   "i": 230,
+   "start": 1067.23,
+   "end": 1076.63,
+   "text": "taxis now it's like I am the one who cannot spend the penny but you can so",
+   "f0": 185.0,
+   "voiced_frames": 24,
+   "voice": "HIGH_F0",
+   "margin": 0.179
+  },
+  {
+   "i": 231,
+   "start": 1076.63,
+   "end": 1087.72,
+   "text": "therefore you're so sure about your future again let me 100% agree with you",
+   "f0": 152.4,
+   "voiced_frames": 95,
+   "voice": "LOW_F0",
+   "margin": 0.209
+  },
+  {
+   "i": 232,
+   "start": 1087.72,
+   "end": 1092.9,
+   "text": "I am NOT I'm not I am NOT actively obstructing you to do that the money for",
+   "f0": 137.9,
+   "voiced_frames": 149,
+   "voice": "LOW_F0",
+   "margin": 0.409
+  },
+  {
+   "i": 233,
+   "start": 1092.9,
+   "end": 1101.38,
+   "text": "that you have enough money to do you can't do it no no because I don't trust",
+   "f0": 177.8,
+   "voiced_frames": 125,
+   "voice": "HIGH_F0",
+   "margin": 0.1
+  },
+  {
+   "i": 234,
+   "start": 1101.38,
+   "end": 1105.76,
+   "text": "you you're not going to pay me back you first of all that's not true it's true",
+   "f0": 148.1,
+   "voiced_frames": 95,
+   "voice": "LOW_F0",
+   "margin": 0.266
+  },
+  {
+   "i": 235,
+   "start": 1105.76,
+   "end": 1110.6,
+   "text": "no no there's there's a legal leverage no no no you have al you have all the",
+   "f0": 132.2,
+   "voiced_frames": 191,
+   "voice": "LOW_F0",
+   "margin": 0.493
+  },
+  {
+   "i": 236,
+   "start": 1110.6,
+   "end": 1113.86,
+   "text": "legal means to freeze my account no no no it's not true",
+   "f0": 142.2,
+   "voiced_frames": 94,
+   "voice": "LOW_F0",
+   "margin": 0.347
+  },
+  {
+   "i": 237,
+   "start": 1113.86,
+   "end": 1118.9,
+   "text": "freeze account with minus on it you have all the rights in the world as you're",
+   "f0": 172.0,
+   "voiced_frames": 158,
+   "voice": "HIGH_F0",
+   "margin": 0.033
+  },
+  {
+   "i": 238,
+   "start": 1118.9,
+   "end": 1120.0,
+   "text": "You're absolutely not true.",
+   "f0": 149.5,
+   "voiced_frames": 37,
+   "voice": "LOW_F0",
+   "margin": 0.247
+  },
+  {
+   "i": 239,
+   "start": 1120.3,
+   "end": 1123.58,
+   "text": "You know, I have other things to do when I go back home.",
+   "f0": 186.0,
+   "voiced_frames": 113,
+   "voice": "HIGH_F0",
+   "margin": 0.19
+  },
+  {
+   "i": 240,
+   "start": 1123.88,
+   "end": 1128.14,
+   "text": "And you have rights over the two properties in the U.S.",
+   "f0": 132.2,
+   "voiced_frames": 134,
+   "voice": "LOW_F0",
+   "margin": 0.493
+  },
+  {
+   "i": 241,
+   "start": 1128.14,
+   "end": 1130.12,
+   "text": "So, no, you have lots of leverage over me.",
+   "f0": 125.0,
+   "voiced_frames": 50,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 242,
+   "start": 1130.3,
+   "end": 1133.36,
+   "text": "None of these properties can be sold without you or without you.",
+   "f0": 222.2,
+   "voiced_frames": 57,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 243,
+   "start": 1133.52,
+   "end": 1138.39,
+   "text": "I will sign a piece of paper right now saying that I hand over the properties.",
+   "f0": 123.1,
+   "voiced_frames": 136,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 244,
+   "start": 1140.33,
+   "end": 1141.59,
+   "text": "Go get a piece of paper.",
+   "f0": 149.5,
+   "voiced_frames": 52,
+   "voice": "LOW_F0",
+   "margin": 0.247
+  },
+  {
+   "i": 245,
+   "start": 1141.67,
+   "end": 1142.55,
+   "text": "I'll sign it right now.",
+   "f0": 123.1,
+   "voiced_frames": 35,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 246,
+   "start": 1142.57,
+   "end": 1143.83,
+   "text": "You go and you get a piece of paper.",
+   "f0": 250.0,
+   "voiced_frames": 26,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 247,
+   "start": 1143.91,
+   "end": 1145.23,
+   "text": "I don't want to deal with this BS.",
+   "f0": 266.7,
+   "voiced_frames": 19,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 248,
+   "start": 1145.23,
+   "end": 1151.13,
+   "text": "When I will be back home, I will have things to do other than those",
+   "f0": 219.2,
+   "voiced_frames": 115,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 249,
+   "start": 1151.13,
+   "end": 1155.87,
+   "text": "documental stuff. I have a plan for myself and it's not your business to",
+   "f0": 296.3,
+   "voiced_frames": 42,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 250,
+   "start": 1155.87,
+   "end": 1160.29,
+   "text": "know. But I cannot like go to those courts and stuff anymore. I'm done with",
+   "f0": 222.2,
+   "voiced_frames": 67,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 251,
+   "start": 1160.29,
+   "end": 1164.85,
+   "text": "that. Well that's that's the only real mechanism that you have. I told you like you if you",
+   "f0": 132.2,
+   "voiced_frames": 116,
+   "voice": "LOW_F0",
+   "margin": 0.493
+  },
+  {
+   "i": 252,
+   "start": 1164.85,
+   "end": 1168.89,
+   "text": "don't want me around and you know that I don't want to be around, pay me the money.",
+   "f0": 254.0,
+   "voiced_frames": 113,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 253,
+   "start": 1168.99,
+   "end": 1174.48,
+   "text": "Get me tickets. I will be gone. I will be gone. I promise you. It's simply that it",
+   "f0": 152.4,
+   "voiced_frames": 59,
+   "voice": "LOW_F0",
+   "margin": 0.209
+  },
+  {
+   "i": 254,
+   "start": 1174.48,
+   "end": 1182.08,
+   "text": "doesn't exist and the money that i have yes you do have the money so you can survive where you",
+   "f0": 173.9,
+   "voiced_frames": 209,
+   "voice": "HIGH_F0",
+   "margin": 0.055
+  },
+  {
+   "i": 255,
+   "start": 1182.08,
+   "end": 1189.88,
+   "text": "got 60 bucks today to drive around i got i got paid and that's where the money came from yeah",
+   "f0": 120.8,
+   "voiced_frames": 198,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 256,
+   "start": 1189.88,
+   "end": 1195.64,
+   "text": "so you can use the same money where you got paid where you were using money for taxi so you can",
+   "f0": 238.8,
+   "voiced_frames": 196,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 257,
+   "start": 1195.64,
+   "end": 1204.02,
+   "text": "have it for your survival and give me my money so i could get my ticket and leave you can't nothing",
+   "f0": 219.2,
+   "voiced_frames": 160,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 258,
+   "start": 1204.02,
+   "end": 1204.96,
+   "text": "No, I can't.",
+   "f0": 148.2,
+   "voiced_frames": 42,
+   "voice": "LOW_F0",
+   "margin": 0.265
+  },
+  {
+   "i": 259,
+   "start": 1205.0,
+   "end": 1206.32,
+   "text": "No, I can't.",
+   "f0": 131.1,
+   "voiced_frames": 36,
+   "voice": "LOW_F0",
+   "margin": 0.51
+  },
+  {
+   "i": 260,
+   "start": 1206.32,
+   "end": 1208.06,
+   "text": "Because I know you will not pay.",
+   "f0": 220.7,
+   "voiced_frames": 50,
+   "voice": "HIGH_F0",
+   "margin": 0.532
+  },
+  {
+   "i": 261,
+   "start": 1208.12,
+   "end": 1208.88,
+   "text": "I don't trust you.",
+   "f0": 235.5,
+   "voiced_frames": 18,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 262,
+   "start": 1208.88,
+   "end": 1210.78,
+   "text": "I see how you treat people around yourself.",
+   "f0": 195.1,
+   "voiced_frames": 55,
+   "voice": "HIGH_F0",
+   "margin": 0.285
+  },
+  {
+   "i": 263,
+   "start": 1212.06,
+   "end": 1212.98,
+   "text": "Starting with me.",
+   "f0": 219.2,
+   "voiced_frames": 25,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 264,
+   "start": 1214.42,
+   "end": 1216.42,
+   "text": "No, I don't trust you at all.",
+   "f0": 228.6,
+   "voiced_frames": 51,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 265,
+   "start": 1216.62,
+   "end": 1219.76,
+   "text": "I'm not spending a cent from that credit card anymore.",
+   "f0": 223.8,
+   "voiced_frames": 54,
+   "voice": "HIGH_F0",
+   "margin": 0.56
+  },
+  {
+   "i": 266,
+   "start": 1220.08,
+   "end": 1224.4,
+   "text": "Not on Mila, not on myself, not on you, not on anyone.",
+   "f0": 235.3,
+   "voiced_frames": 141,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 267,
+   "start": 1224.46,
+   "end": 1226.2,
+   "text": "Because I know it's going to be my debt.",
+   "f0": 242.4,
+   "voiced_frames": 68,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 268,
+   "start": 1227.4,
+   "end": 1227.88,
+   "text": "Listen.",
+   "f0": null,
+   "voiced_frames": 1,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 269,
+   "start": 1230.2,
+   "end": 1231.26,
+   "text": "Pay it to me.",
+   "f0": 209.9,
+   "voiced_frames": 12,
+   "voice": "HIGH_F0",
+   "margin": 0.432
+  },
+  {
+   "i": 270,
+   "start": 1231.3,
+   "end": 1231.98,
+   "text": "I'll get the ticket.",
+   "f0": 137.9,
+   "voiced_frames": 7,
+   "voice": "LOW_F0",
+   "margin": 0.409
+  },
+  {
+   "i": 271,
+   "start": 1232.3,
+   "end": 1232.96,
+   "text": "Pay it.",
+   "f0": 268.9,
+   "voiced_frames": 6,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 272,
+   "start": 1233.1,
+   "end": 1233.8,
+   "text": "It's impossible.",
+   "f0": 130.1,
+   "voiced_frames": 13,
+   "voice": "LOW_F0",
+   "margin": 0.525
+  },
+  {
+   "i": 273,
+   "start": 1234.68,
+   "end": 1235.46,
+   "text": "You have the money.",
+   "f0": 262.3,
+   "voiced_frames": 5,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 274,
+   "start": 1235.46,
+   "end": 1246.61,
+   "text": "i will i can i will agree to you're not getting three thousand dollars i'm not doing it right now",
+   "f0": 135.6,
+   "voiced_frames": 237,
+   "voice": "LOW_F0",
+   "margin": 0.442
+  },
+  {
+   "i": 275,
+   "start": 1248.27,
+   "end": 1262.98,
+   "text": "so should i sit there and wait for months weeks you don't have the money you're not going to have",
+   "f0": 254.0,
+   "voiced_frames": 107,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 276,
+   "start": 1263.5,
+   "end": 1277.15,
+   "text": "very possible that's the reality darling i don't have to tell you and by the way you remember you",
+   "f0": 116.8,
+   "voiced_frames": 56,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 277,
+   "start": 1277.15,
+   "end": 1285.08,
+   "text": "own my mom too of course i know you will forgive it to yourself again i have lots of debts that",
+   "f0": 232.1,
+   "voiced_frames": 36,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 278,
+   "start": 1285.08,
+   "end": 1287.0,
+   "text": "that you created that are under my,",
+   "f0": 191.6,
+   "voiced_frames": 18,
+   "voice": "HIGH_F0",
+   "margin": 0.249
+  },
+  {
+   "i": 279,
+   "start": 1287.66,
+   "end": 1290.56,
+   "text": "and I'm not you who forgets and moving on.",
+   "f0": 216.2,
+   "voiced_frames": 61,
+   "voice": "HIGH_F0",
+   "margin": 0.491
+  },
+  {
+   "i": 280,
+   "start": 1290.8,
+   "end": 1293.34,
+   "text": "I know who you borrowed and never returned.",
+   "f0": 258.1,
+   "voiced_frames": 21,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 281,
+   "start": 1293.7,
+   "end": 1298.56,
+   "text": "Because it's also going to be my.",
+   "f0": 262.3,
+   "voiced_frames": 11,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 282,
+   "start": 1301.26,
+   "end": 1304.44,
+   "text": "You may leave, darling, and I'm not stopping you.",
+   "f0": 110.3,
+   "voiced_frames": 69,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 283,
+   "start": 1304.52,
+   "end": 1305.76,
+   "text": "I'm just not going to pay for it.",
+   "f0": 113.5,
+   "voiced_frames": 29,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 284,
+   "start": 1306.04,
+   "end": 1308.74,
+   "text": "No, I'm not leaving you with the money.",
+   "f0": 228.6,
+   "voiced_frames": 69,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 285,
+   "start": 1308.84,
+   "end": 1311.32,
+   "text": "No, you have the money on your account.",
+   "f0": 235.3,
+   "voiced_frames": 68,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 286,
+   "start": 1311.6,
+   "end": 1312.34,
+   "text": "Give it to me.",
+   "f0": 149.5,
+   "voiced_frames": 22,
+   "voice": "LOW_F0",
+   "margin": 0.247
+  },
+  {
+   "i": 287,
+   "start": 1312.44,
+   "end": 1312.84,
+   "text": "You're not taking it.",
+   "f0": 136.2,
+   "voiced_frames": 14,
+   "voice": "LOW_F0",
+   "margin": 0.433
+  },
+  {
+   "i": 288,
+   "start": 1312.84,
+   "end": 1315.7,
+   "text": "I spend money on you, on my credit card.",
+   "f0": 235.3,
+   "voiced_frames": 91,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 289,
+   "start": 1315.82,
+   "end": 1316.8,
+   "text": "No, you're not spending it on me.",
+   "f0": 121.2,
+   "voiced_frames": 37,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 290,
+   "start": 1316.8,
+   "end": 1318.96,
+   "text": "You're an adult man who are living",
+   "f0": 216.2,
+   "voiced_frames": 93,
+   "voice": "HIGH_F0",
+   "margin": 0.491
+  },
+  {
+   "i": 291,
+   "start": 1318.96,
+   "end": 1320.88,
+   "text": "using a woman's money.",
+   "f0": 183.9,
+   "voiced_frames": 85,
+   "voice": "HIGH_F0",
+   "margin": 0.167
+  },
+  {
+   "i": 292,
+   "start": 1321.06,
+   "end": 1322.1,
+   "text": "You don't create money.",
+   "f0": 126.0,
+   "voiced_frames": 30,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 293,
+   "start": 1322.26,
+   "end": 1322.92,
+   "text": "I do.",
+   "f0": 113.5,
+   "voiced_frames": 20,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 294,
+   "start": 1323.5,
+   "end": 1324.82,
+   "text": "You're not spending money.",
+   "f0": 131.1,
+   "voiced_frames": 31,
+   "voice": "LOW_F0",
+   "margin": 0.51
+  },
+  {
+   "i": 295,
+   "start": 1324.88,
+   "end": 1325.36,
+   "text": "You're creating debt.",
+   "f0": 127.0,
+   "voiced_frames": 21,
+   "voice": "LOW_F0",
+   "margin": 0.573
+  },
+  {
+   "i": 296,
+   "start": 1325.36,
+   "end": 1327.74,
+   "text": "Who paid for less mortgage?",
+   "f0": 188.3,
+   "voiced_frames": 82,
+   "voice": "HIGH_F0",
+   "margin": 0.214
+  },
+  {
+   "i": 297,
+   "start": 1327.94,
+   "end": 1328.28,
+   "text": "Who did?",
+   "f0": 313.7,
+   "voiced_frames": 3,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 298,
+   "start": 1329.52,
+   "end": 1330.64,
+   "text": "Can you tell me?",
+   "f0": 213.3,
+   "voiced_frames": 25,
+   "voice": "HIGH_F0",
+   "margin": 0.464
+  },
+  {
+   "i": 299,
+   "start": 1333.1,
+   "end": 1334.32,
+   "text": "Maybe you have the mom",
+   "f0": 222.3,
+   "voiced_frames": 36,
+   "voice": "HIGH_F0",
+   "margin": 0.546
+  },
+  {
+   "i": 300,
+   "start": 1334.32,
+   "end": 1335.1,
+   "text": "whom you can borrow",
+   "f0": 191.8,
+   "voiced_frames": 14,
+   "voice": "HIGH_F0",
+   "margin": 0.251
+  },
+  {
+   "i": 301,
+   "start": 1335.1,
+   "end": 1337.36,
+   "text": "suddenly $3,500 from, huh?",
+   "f0": 182.9,
+   "voiced_frames": 8,
+   "voice": "HIGH_F0",
+   "margin": 0.156
+  },
+  {
+   "i": 302,
+   "start": 1337.44,
+   "end": 1338.42,
+   "text": "Why we didn't do that?",
+   "f0": 125.0,
+   "voiced_frames": 36,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 303,
+   "start": 1341.72,
+   "end": 1342.86,
+   "text": "What do you worth?",
+   "f0": 219.2,
+   "voiced_frames": 33,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 304,
+   "start": 1343.0,
+   "end": 1344.66,
+   "text": "What kind of friends do you have?",
+   "f0": 219.2,
+   "voiced_frames": 30,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 305,
+   "start": 1344.72,
+   "end": 1346.36,
+   "text": "What kind of circle you have",
+   "f0": 301.9,
+   "voiced_frames": 34,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 306,
+   "start": 1346.36,
+   "end": 1347.38,
+   "text": "that you can lean on?",
+   "f0": 177.8,
+   "voiced_frames": 5,
+   "voice": "HIGH_F0",
+   "margin": 0.1
+  },
+  {
+   "i": 307,
+   "start": 1347.64,
+   "end": 1349.0,
+   "text": "So think about it",
+   "f0": 193.9,
+   "voiced_frames": 28,
+   "voice": "HIGH_F0",
+   "margin": 0.273
+  },
+  {
+   "i": 308,
+   "start": 1349.0,
+   "end": 1349.68,
+   "text": "because you're opening",
+   "f0": 182.9,
+   "voiced_frames": 4,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 309,
+   "start": 1349.68,
+   "end": 1350.74,
+   "text": "your fucking mouth on me.",
+   "f0": 179.8,
+   "voiced_frames": 5,
+   "voice": "HIGH_F0",
+   "margin": 0.122
+  },
+  {
+   "i": 310,
+   "start": 1352.27,
+   "end": 1352.75,
+   "text": "Yeah.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 311,
+   "start": 1353.09,
+   "end": 1354.43,
+   "text": "Who is it?",
+   "f0": 250.0,
+   "voiced_frames": 39,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 312,
+   "start": 1354.53,
+   "end": 1355.59,
+   "text": "Yeah, start the list.",
+   "f0": 136.2,
+   "voiced_frames": 46,
+   "voice": "LOW_F0",
+   "margin": 0.433
+  },
+  {
+   "i": 313,
+   "start": 1355.83,
+   "end": 1356.83,
+   "text": "Start the list.",
+   "f0": 195.1,
+   "voiced_frames": 24,
+   "voice": "HIGH_F0",
+   "margin": 0.285
+  },
+  {
+   "i": 314,
+   "start": 1357.76,
+   "end": 1358.76,
+   "text": "Thank you for the reminder.",
+   "f0": 118.1,
+   "voiced_frames": 22,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 315,
+   "start": 1358.92,
+   "end": 1363.48,
+   "text": "Not mentioning me and any money from my family, from my kids, my parents.",
+   "f0": 246.2,
+   "voiced_frames": 127,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 316,
+   "start": 1364.5,
+   "end": 1365.42,
+   "text": "Whom do you have?",
+   "f0": 188.2,
+   "voiced_frames": 23,
+   "voice": "HIGH_F0",
+   "margin": 0.213
+  },
+  {
+   "i": 317,
+   "start": 1365.72,
+   "end": 1367.92,
+   "text": "What are you without me?",
+   "f0": 188.2,
+   "voiced_frames": 58,
+   "voice": "HIGH_F0",
+   "margin": 0.213
+  },
+  {
+   "i": 318,
+   "start": 1370.12,
+   "end": 1371.98,
+   "text": "To open your mouth ever.",
+   "f0": 173.9,
+   "voiced_frames": 67,
+   "voice": "HIGH_F0",
+   "margin": 0.055
+  },
+  {
+   "i": 319,
+   "start": 1372.4,
+   "end": 1374.24,
+   "text": "I will be very happy when you're gone.",
+   "f0": 122.1,
+   "voiced_frames": 57,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 320,
+   "start": 1375.15,
+   "end": 1377.89,
+   "text": "Let me leave because that's exactly what I want from you.",
+   "f0": 228.6,
+   "voiced_frames": 38,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 321,
+   "start": 1378.01,
+   "end": 1379.99,
+   "text": "I am not holding you back.",
+   "f0": 129.0,
+   "voiced_frames": 66,
+   "voice": "LOW_F0",
+   "margin": 0.542
+  },
+  {
+   "i": 322,
+   "start": 1380.23,
+   "end": 1381.47,
+   "text": "No, no, no, no, no.",
+   "f0": 203.8,
+   "voiced_frames": 52,
+   "voice": "HIGH_F0",
+   "margin": 0.373
+  },
+  {
+   "i": 323,
+   "start": 1381.63,
+   "end": 1382.23,
+   "text": "I just can't give you all of my money.",
+   "f0": 112.7,
+   "voiced_frames": 27,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 324,
+   "start": 1382.23,
+   "end": 1385.35,
+   "text": "I will not give you that pleasure to use in my money.",
+   "f0": 230.2,
+   "voiced_frames": 130,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 325,
+   "start": 1386.53,
+   "end": 1389.19,
+   "text": "to make me pay for your debts",
+   "f0": 168.4,
+   "voiced_frames": 105,
+   "voice": "LOW_F0",
+   "margin": 0.009
+  },
+  {
+   "i": 326,
+   "start": 1389.19,
+   "end": 1391.41,
+   "text": "I am not paying for your debts",
+   "f0": 225.4,
+   "voiced_frames": 41,
+   "voice": "HIGH_F0",
+   "margin": 0.574
+  },
+  {
+   "i": 327,
+   "start": 1391.41,
+   "end": 1393.35,
+   "text": "you're going to pay it all to me",
+   "f0": 266.7,
+   "voiced_frames": 57,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 328,
+   "start": 1393.35,
+   "end": 1394.21,
+   "text": "before I leave",
+   "f0": null,
+   "voiced_frames": 1,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 329,
+   "start": 1395.35,
+   "end": 1397.03,
+   "text": "it's not going to happen",
+   "f0": 112.7,
+   "voiced_frames": 52,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 330,
+   "start": 1397.89,
+   "end": 1399.39,
+   "text": "I'm not going to cook for you",
+   "f0": 256.1,
+   "voiced_frames": 26,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 331,
+   "start": 1399.39,
+   "end": 1401.31,
+   "text": "I'm not going to buy anything for you",
+   "f0": 254.0,
+   "voiced_frames": 26,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 332,
+   "start": 1401.31,
+   "end": 1403.25,
+   "text": "I'm not going to do anything for you here",
+   "f0": 262.3,
+   "voiced_frames": 38,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 333,
+   "start": 1403.25,
+   "end": 1403.71,
+   "text": "I accept",
+   "f0": 133.9,
+   "voiced_frames": 10,
+   "voice": "LOW_F0",
+   "margin": 0.467
+  },
+  {
+   "i": 334,
+   "start": 1403.71,
+   "end": 1404.87,
+   "text": "no you don't",
+   "f0": 254.0,
+   "voiced_frames": 16,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 335,
+   "start": 1404.87,
+   "end": 1408.65,
+   "text": "you sleep whatever but you don't even get close to my bed",
+   "f0": 231.9,
+   "voiced_frames": 106,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 336,
+   "start": 1409.21,
+   "end": 1410.75,
+   "text": "because you're disgusting",
+   "f0": 124.0,
+   "voiced_frames": 46,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 337,
+   "start": 1411.37,
+   "end": 1412.29,
+   "text": "I accept",
+   "f0": 102.6,
+   "voiced_frames": 10,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 338,
+   "start": 1412.29,
+   "end": 1412.97,
+   "text": "you're disgusting",
+   "f0": 200.0,
+   "voiced_frames": 16,
+   "voice": "HIGH_F0",
+   "margin": 0.335
+  },
+  {
+   "i": 339,
+   "start": 1412.97,
+   "end": 1414.35,
+   "text": "I accept",
+   "f0": 93.6,
+   "voiced_frames": 3,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 340,
+   "start": 1414.35,
+   "end": 1436.03,
+   "text": "you cannot even like make any plans not for today not for tomorrow again how you can have a child",
+   "f0": 273.5,
+   "voiced_frames": 70,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 341,
+   "start": 1436.03,
+   "end": 1442.83,
+   "text": "what school she's going to are you done are you no i'm asking like where you're just gonna go in",
+   "f0": 123.1,
+   "voiced_frames": 146,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 342,
+   "start": 1442.83,
+   "end": 1449.09,
+   "text": "circles like i have plans she's accepted in school in oregon she's accepted in school in turkey do",
+   "f0": 223.8,
+   "voiced_frames": 158,
+   "voice": "HIGH_F0",
+   "margin": 0.56
+  },
+  {
+   "i": 343,
+   "start": 1449.09,
+   "end": 1453.85,
+   "text": "you have contacts what kind of school can she come back to this school with the dad that you",
+   "f0": 214.8,
+   "voiced_frames": 112,
+   "voice": "HIGH_F0",
+   "margin": 0.478
+  },
+  {
+   "i": 344,
+   "start": 1453.85,
+   "end": 1458.55,
+   "text": "created for her, so she will feel embarrassed every day she's there.",
+   "f0": 238.8,
+   "voiced_frames": 65,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 345,
+   "start": 1462.46,
+   "end": 1469.45,
+   "text": "Like everyone is going to look at her. What's your plan is? Adult man, head of",
+   "f0": 230.2,
+   "voiced_frames": 136,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 346,
+   "start": 1469.45,
+   "end": 1476.13,
+   "text": "household, in two weeks she needs to go to school. What school? If it's Turkey,",
+   "f0": 219.2,
+   "voiced_frames": 95,
+   "voice": "HIGH_F0",
+   "margin": 0.518
+  },
+  {
+   "i": 347,
+   "start": 1476.27,
+   "end": 1494.94,
+   "text": "what tickets? Did you have tickets? Thank you for asking that question so simply.",
+   "f0": 178.8,
+   "voiced_frames": 120,
+   "voice": "HIGH_F0",
+   "margin": 0.111
+  },
+  {
+   "i": 348,
+   "start": 1494.94,
+   "end": 1503.24,
+   "text": "it's a very good question what are you worth no it's a fantastic it's not those millions that you",
+   "f0": 118.6,
+   "voiced_frames": 72,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 349,
+   "start": 1503.24,
+   "end": 1511.06,
+   "text": "have like exploding in your head fantasies about absolutely what are you worth like if again if",
+   "f0": 175.8,
+   "voiced_frames": 121,
+   "voice": "HIGH_F0",
+   "margin": 0.077
+  },
+  {
+   "i": 350,
+   "start": 1511.06,
+   "end": 1519.02,
+   "text": "not like surroundings that you have where would you be what kind of couch would you seat what kind",
+   "f0": 179.8,
+   "voiced_frames": 83,
+   "voice": "HIGH_F0",
+   "margin": 0.122
+  },
+  {
+   "i": 351,
+   "start": 1519.02,
+   "end": 1530.12,
+   "text": "of walls would be around you and again what would it be existing tomorrow for you and you know i",
+   "f0": 246.2,
+   "voiced_frames": 63,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 352,
+   "start": 1530.12,
+   "end": 1537.28,
+   "text": "will not care travis maybe a little bit but again mila that's the only reason why we have like why",
+   "f0": 258.1,
+   "voiced_frames": 73,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 353,
+   "start": 1537.28,
+   "end": 1543.94,
+   "text": "i'm here why are we having this conversation why like i care about her i don't care about you you're",
+   "f0": 197.5,
+   "voiced_frames": 94,
+   "voice": "HIGH_F0",
+   "margin": 0.31
+  },
+  {
+   "i": 354,
+   "start": 1543.94,
+   "end": 1552.39,
+   "text": "an adult man you can go and yourself but what to do with her i don't have an answer right now",
+   "f0": 148.1,
+   "voiced_frames": 71,
+   "voice": "LOW_F0",
+   "margin": 0.266
+  },
+  {
+   "i": 355,
+   "start": 1552.39,
+   "end": 1556.07,
+   "text": "so you're like asking your questions over and over again doesn't what do you think is the best",
+   "f0": 111.9,
+   "voiced_frames": 120,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 356,
+   "start": 1556.07,
+   "end": 1561.37,
+   "text": "what i'm not i'm not in a problem solving mood right now so what is the best for her to ask me",
+   "f0": 127.0,
+   "voiced_frames": 154,
+   "voice": "LOW_F0",
+   "margin": 0.573
+  },
+  {
+   "i": 357,
+   "start": 1561.37,
+   "end": 1569.08,
+   "text": "tomorrow what is the best for her in your eyes i need you to believe it's not about you and me",
+   "f0": 252.0,
+   "voiced_frames": 42,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 358,
+   "start": 1569.08,
+   "end": 1576.5,
+   "text": "what is the best for her how you see her best interest where she should leave where she should",
+   "f0": 266.7,
+   "voiced_frames": 40,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 359,
+   "start": 1576.5,
+   "end": 1589.0,
+   "text": "should go to school in two weeks because at least you will be identified with who you really are",
+   "f0": 192.9,
+   "voiced_frames": 48,
+   "voice": "HIGH_F0",
+   "margin": 0.263
+  },
+  {
+   "i": 360,
+   "start": 1589.0,
+   "end": 1598.13,
+   "text": "not with what you pretend to be yeah go on about that i'm really curious about what you think i am",
+   "f0": 105.3,
+   "voiced_frames": 91,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 361,
+   "start": 1598.13,
+   "end": 1607.36,
+   "text": "i know i know that it's not like i i mean i probably will be surprised if you will understand",
+   "f0": 268.9,
+   "voiced_frames": 56,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 362,
+   "start": 1607.36,
+   "end": 1622.12,
+   "text": "what i mean i'll be surprised you need to be way more intelligent i feel that i disappoint myself",
+   "f0": 111.5,
+   "voiced_frames": 16,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 363,
+   "start": 1622.12,
+   "end": 1624.72,
+   "text": "I made a very big mistake that I shouldn't.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 364,
+   "start": 1624.96,
+   "end": 1629.2,
+   "text": "I feel disgust for things that were around us, between us.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 365,
+   "start": 1629.71,
+   "end": 1632.55,
+   "text": "But I will definitely not let it happen again.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 366,
+   "start": 1635.22,
+   "end": 1643.96,
+   "text": "And I will leave if I could be paid the time that I spent with you,",
+   "f0": 250.0,
+   "voiced_frames": 45,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 367,
+   "start": 1644.04,
+   "end": 1646.98,
+   "text": "for my credit card, for the ticket that I need to buy.",
+   "f0": 275.9,
+   "voiced_frames": 17,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 368,
+   "start": 1648.07,
+   "end": 1652.47,
+   "text": "And if you had more money, and of course I will take Mila with me",
+   "f0": 235.3,
+   "voiced_frames": 37,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 369,
+   "start": 1652.47,
+   "end": 1654.8,
+   "text": "to secure her future.",
+   "f0": null,
+   "voiced_frames": 1,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 370,
+   "start": 1655.02,
+   "end": 1662.8,
+   "text": "Just cannot kill myself next to you, even for Mila.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 371,
+   "start": 1664.89,
+   "end": 1665.71,
+   "text": "100%",
+   "f0": 168.5,
+   "voiced_frames": 10,
+   "voice": "LOW_F0",
+   "margin": 0.008
+  },
+  {
+   "i": 372,
+   "start": 1665.71,
+   "end": 1667.15,
+   "text": "you should never kill yourself",
+   "f0": 123.1,
+   "voiced_frames": 35,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 373,
+   "start": 1667.15,
+   "end": 1667.75,
+   "text": "right for anybody",
+   "f0": 96.4,
+   "voiced_frames": 13,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 374,
+   "start": 1667.75,
+   "end": 1671.7,
+   "text": "I am on the same page with you",
+   "f0": 135.6,
+   "voiced_frames": 72,
+   "voice": "LOW_F0",
+   "margin": 0.442
+  },
+  {
+   "i": 375,
+   "start": 1671.7,
+   "end": 1672.66,
+   "text": "just pay the money and leave",
+   "f0": 250.0,
+   "voiced_frames": 5,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 376,
+   "start": 1672.75,
+   "end": 1674.51,
+   "text": "pay the money",
+   "f0": 110.7,
+   "voiced_frames": 4,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 377,
+   "start": 1674.51,
+   "end": 1677.13,
+   "text": "the problem is that you're asking for too much",
+   "f0": 117.2,
+   "voiced_frames": 86,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 378,
+   "start": 1677.13,
+   "end": 1678.37,
+   "text": "no it's not too much",
+   "f0": 262.3,
+   "voiced_frames": 7,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 379,
+   "start": 1678.37,
+   "end": 1679.75,
+   "text": "it's exactly how much you spent",
+   "f0": 225.5,
+   "voiced_frames": 14,
+   "voice": "HIGH_F0",
+   "margin": 0.575
+  },
+  {
+   "i": 380,
+   "start": 1679.75,
+   "end": 1681.45,
+   "text": "it was your expenses",
+   "f0": 220.7,
+   "voiced_frames": 16,
+   "voice": "HIGH_F0",
+   "margin": 0.532
+  },
+  {
+   "i": 381,
+   "start": 1682.68,
+   "end": 1684.66,
+   "text": "that's how much I spent on you",
+   "f0": 242.4,
+   "voiced_frames": 33,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 382,
+   "start": 1684.66,
+   "end": 1686.22,
+   "text": "there is nothing I bought for myself",
+   "f0": 268.9,
+   "voiced_frames": 32,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 383,
+   "start": 1686.22,
+   "end": 1688.82,
+   "text": "it was all on you strictly",
+   "f0": 262.3,
+   "voiced_frames": 19,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 384,
+   "start": 1688.82,
+   "end": 1729.1,
+   "text": "I don't understand",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 385,
+   "start": 1729.1,
+   "end": 1740.82,
+   "text": "at this point I gotta lose respect to myself",
+   "f0": 106.7,
+   "voiced_frames": 14,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 386,
+   "start": 1741.68,
+   "end": 1748.1,
+   "text": "yeah you shouldn't lose respect for yourself so that's definitely a sign i have a child",
+   "f0": 134.5,
+   "voiced_frames": 63,
+   "voice": "LOW_F0",
+   "margin": 0.459
+  },
+  {
+   "i": 387,
+   "start": 1748.1,
+   "end": 1756.45,
+   "text": "i have a child from the wrong man again sounds like a pattern you have yes that's my fault i'm",
+   "f0": 119.4,
+   "voiced_frames": 52,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 388,
+   "start": 1756.45,
+   "end": 1796.1,
+   "text": "going to work on it i still have a time to work on but the thing is done the damage is done i was",
+   "f0": 260.2,
+   "voiced_frames": 10,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 389,
+   "start": 1796.1,
+   "end": 1801.96,
+   "text": "thinking about where she's going to be how she's going to be with the mother with the father how",
+   "f0": 262.3,
+   "voiced_frames": 18,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 390,
+   "start": 1801.96,
+   "end": 1809.16,
+   "text": "to explain her little things. I know you don't think about it. You don't even think how we",
+   "f0": 290.9,
+   "voiced_frames": 62,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 391,
+   "start": 1809.16,
+   "end": 1815.48,
+   "text": "could break up intelligently, nicely. You don't even think about that.",
+   "f0": 258.1,
+   "voiced_frames": 60,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 392,
+   "start": 1816.38,
+   "end": 1828.43,
+   "text": "Babylon style. Yeah, exactly. Like, and again, I would say like it was my imagination, but no,",
+   "f0": 108.1,
+   "voiced_frames": 97,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 393,
+   "start": 1828.47,
+   "end": 1835.6,
+   "text": "I saw men who did it. Yes, it wouldn't be you, I can tell. Not many, but a few.",
+   "f0": 228.6,
+   "voiced_frames": 120,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 394,
+   "start": 1835.6,
+   "end": 1843.76,
+   "text": "you know i know like who did it yeah jim myers actually there's a house for you like he's talking",
+   "f0": 186.0,
+   "voiced_frames": 75,
+   "voice": "HIGH_F0",
+   "margin": 0.19
+  },
+  {
+   "i": 395,
+   "start": 1843.76,
+   "end": 1851.22,
+   "text": "to her he's like coming to visit because he wants her daughter to visit the mom right there the",
+   "f0": 146.6,
+   "voiced_frames": 42,
+   "voice": "LOW_F0",
+   "margin": 0.286
+  },
+  {
+   "i": 396,
+   "start": 1851.22,
+   "end": 1858.08,
+   "text": "crackhead stripper who left him for the guy in arizona and he does it all not for her but for",
+   "f0": 102.6,
+   "voiced_frames": 125,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 397,
+   "start": 1858.08,
+   "end": 1864.55,
+   "text": "his daughter what a great guy and you like again you cannot even pay me the money so how do you",
+   "f0": 187.1,
+   "voiced_frames": 128,
+   "voice": "HIGH_F0",
+   "margin": 0.202
+  },
+  {
+   "i": 398,
+   "start": 1864.55,
+   "end": 1871.05,
+   "text": "think i'm going to look at you after that for sure 100 so what kind of relationship we can keep",
+   "f0": 271.2,
+   "voiced_frames": 89,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 399,
+   "start": 1871.05,
+   "end": 1878.91,
+   "text": "you know that question is solved so we're no it's not we have a door it will be so you have",
+   "f0": 169.4,
+   "voiced_frames": 156,
+   "voice": "HIGH_F0",
+   "margin": 0.003
+  },
+  {
+   "i": 400,
+   "start": 1878.91,
+   "end": 1887.45,
+   "text": "a diagnosis the best thing for you to do is execute it according to the way you feel i have",
+   "f0": 113.5,
+   "voiced_frames": 139,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 401,
+   "start": 1887.45,
+   "end": 1894.13,
+   "text": "a child by the wrong man it takes years it's complicated it's extremely complicated but",
+   "f0": 130.6,
+   "voiced_frames": 98,
+   "voice": "LOW_F0",
+   "margin": 0.517
+  },
+  {
+   "i": 402,
+   "start": 1894.13,
+   "end": 1899.63,
+   "text": "But you should feel confidence and happy that you have a direction.",
+   "f0": 117.2,
+   "voiced_frames": 82,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 403,
+   "start": 1900.09,
+   "end": 1900.65,
+   "text": "I am.",
+   "f0": 222.2,
+   "voiced_frames": 7,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 404,
+   "start": 1901.35,
+   "end": 1905.35,
+   "text": "I'm still not happy that I don't understand what's going to happen with Mila.",
+   "f0": 238.8,
+   "voiced_frames": 38,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 405,
+   "start": 1905.39,
+   "end": 1907.81,
+   "text": "I have direction, but Mila doesn't.",
+   "f0": 191.6,
+   "voiced_frames": 36,
+   "voice": "HIGH_F0",
+   "margin": 0.249
+  },
+  {
+   "i": 406,
+   "start": 1907.99,
+   "end": 1909.83,
+   "text": "I don't have direction for Mila.",
+   "f0": 216.2,
+   "voiced_frames": 35,
+   "voice": "HIGH_F0",
+   "margin": 0.491
+  },
+  {
+   "i": 407,
+   "start": 1909.85,
+   "end": 1910.29,
+   "text": "And guess what?",
+   "f0": 131.1,
+   "voiced_frames": 15,
+   "voice": "LOW_F0",
+   "margin": 0.51
+  },
+  {
+   "i": 408,
+   "start": 1910.33,
+   "end": 1911.27,
+   "text": "We're not going to solve that tonight.",
+   "f0": 115.1,
+   "voiced_frames": 29,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 409,
+   "start": 1913.21,
+   "end": 1914.89,
+   "text": "And we're also not going to solve the money problem tonight.",
+   "f0": 113.5,
+   "voiced_frames": 51,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 410,
+   "start": 1915.86,
+   "end": 1918.56,
+   "text": "So there's two problems that we have to figure out this week.",
+   "f0": 114.3,
+   "voiced_frames": 49,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 411,
+   "start": 1920.34,
+   "end": 1920.7,
+   "text": "Okay?",
+   "f0": null,
+   "voiced_frames": 2,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 412,
+   "start": 1921.16,
+   "end": 1921.52,
+   "text": "Okay.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 413,
+   "start": 1921.6,
+   "end": 1922.72,
+   "text": "What's going to happen this week?",
+   "f0": 238.8,
+   "voiced_frames": 3,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 414,
+   "start": 1922.8,
+   "end": 1924.44,
+   "text": "Will you buy me a ticket this week?",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 415,
+   "start": 1924.5,
+   "end": 1925.28,
+   "text": "I need to get paid this week.",
+   "f0": 118.5,
+   "voiced_frames": 19,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 416,
+   "start": 1925.8,
+   "end": 1928.12,
+   "text": "But you probably will not next week either.",
+   "f0": 252.0,
+   "voiced_frames": 32,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 417,
+   "start": 1928.32,
+   "end": 1934.3,
+   "text": "so or we can just keep talking about it i mean option one exactly because it's still like a",
+   "f0": 135.6,
+   "voiced_frames": 119,
+   "voice": "LOW_F0",
+   "margin": 0.442
+  },
+  {
+   "i": 418,
+   "start": 1934.3,
+   "end": 1943.88,
+   "text": "dream like it's nothing is on the paper so as usual so a credit card is not going to be it's",
+   "f0": 139.1,
+   "voiced_frames": 19,
+   "voice": "LOW_F0",
+   "margin": 0.391
+  },
+  {
+   "i": 419,
+   "start": 1943.88,
+   "end": 1949.52,
+   "text": "not it's not going to be paid right now so not right now not like this month not next month",
+   "f0": 175.8,
+   "voiced_frames": 163,
+   "voice": "HIGH_F0",
+   "margin": 0.077
+  },
+  {
+   "i": 420,
+   "start": 1949.52,
+   "end": 1956.07,
+   "text": "so knowing this i know you knowing this information what are you doing you're just",
+   "f0": 133.3,
+   "voiced_frames": 105,
+   "voice": "LOW_F0",
+   "margin": 0.476
+  },
+  {
+   "i": 421,
+   "start": 1956.07,
+   "end": 1961.59,
+   "text": "wasting your time don't waste your time like what's happening to me like okay okay i'm staying",
+   "f0": 186.0,
+   "voiced_frames": 137,
+   "voice": "HIGH_F0",
+   "margin": 0.19
+  },
+  {
+   "i": 422,
+   "start": 1961.59,
+   "end": 1963.05,
+   "text": "I'm staying because I'm waiting for my money.",
+   "f0": 258.1,
+   "voiced_frames": 62,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 423,
+   "start": 1963.15,
+   "end": 1964.65,
+   "text": "Are we staying here in this house?",
+   "f0": 275.9,
+   "voiced_frames": 35,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 424,
+   "start": 1964.67,
+   "end": 1965.61,
+   "text": "Mila goes to this school?",
+   "f0": 266.7,
+   "voiced_frames": 21,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 425,
+   "start": 1966.46,
+   "end": 1967.86,
+   "text": "I'm not deciding right now.",
+   "f0": 130.1,
+   "voiced_frames": 41,
+   "voice": "LOW_F0",
+   "margin": 0.525
+  },
+  {
+   "i": 426,
+   "start": 1967.94,
+   "end": 1971.72,
+   "text": "We'll talk tomorrow at 4.30 is the next time that I have available for you.",
+   "f0": 117.6,
+   "voiced_frames": 89,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 427,
+   "start": 1971.96,
+   "end": 1974.0,
+   "text": "And at 4.30, we can go over the details.",
+   "f0": 117.3,
+   "voiced_frames": 48,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 428,
+   "start": 1974.38,
+   "end": 1974.8,
+   "text": "Why?",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 429,
+   "start": 1976.24,
+   "end": 1979.92,
+   "text": "Because that's when I have this scheduled.",
+   "f0": 125.0,
+   "voiced_frames": 108,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 430,
+   "start": 1980.84,
+   "end": 1981.54,
+   "text": "Schedule what?",
+   "f0": 238.8,
+   "voiced_frames": 3,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 431,
+   "start": 1981.84,
+   "end": 1982.42,
+   "text": "This conversation.",
+   "f0": 156.1,
+   "voiced_frames": 14,
+   "voice": "LOW_F0",
+   "margin": 0.161
+  },
+  {
+   "i": 432,
+   "start": 1983.12,
+   "end": 1984.18,
+   "text": "Why 4.30?",
+   "f0": 159.2,
+   "voiced_frames": 20,
+   "voice": "LOW_F0",
+   "margin": 0.121
+  },
+  {
+   "i": 433,
+   "start": 1984.34,
+   "end": 1985.88,
+   "text": "Because it's after my work day.",
+   "f0": 127.5,
+   "voiced_frames": 38,
+   "voice": "LOW_F0",
+   "margin": 0.565
+  },
+  {
+   "i": 434,
+   "start": 1985.98,
+   "end": 1988.82,
+   "text": "I need to do my job and my work.",
+   "f0": 124.0,
+   "voiced_frames": 73,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 435,
+   "start": 1989.32,
+   "end": 1991.42,
+   "text": "And we're not going to have it before my job and work.",
+   "f0": 148.2,
+   "voiced_frames": 52,
+   "voice": "LOW_F0",
+   "margin": 0.265
+  },
+  {
+   "i": 436,
+   "start": 1991.66,
+   "end": 1995.86,
+   "text": "we're going to have it after therefore what's going to happen before like 4 30 are you waiting",
+   "f0": 231.9,
+   "voiced_frames": 97,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 437,
+   "start": 1995.86,
+   "end": 2000.96,
+   "text": "for a response from someone i just told you no i don't get the answer in the beginning of the day",
+   "f0": 133.9,
+   "voiced_frames": 100,
+   "voice": "LOW_F0",
+   "margin": 0.467
+  },
+  {
+   "i": 438,
+   "start": 2001.46,
+   "end": 2007.43,
+   "text": "my my focus is on work it's not it's not the beginning of the day we need to talk to the",
+   "f0": 173.9,
+   "voiced_frames": 135,
+   "voice": "HIGH_F0",
+   "margin": 0.055
+  },
+  {
+   "i": 439,
+   "start": 2007.43,
+   "end": 2013.55,
+   "text": "realtor what do you mean 4 30. you were supposed to talk to her today and the world has has",
+   "f0": 197.5,
+   "voiced_frames": 155,
+   "voice": "HIGH_F0",
+   "margin": 0.31
+  },
+  {
+   "i": 440,
+   "start": 2013.55,
+   "end": 2022.07,
+   "text": "imploded did you talk to her no so why specifically to make you angry you know you don't make me angry",
+   "f0": 168.4,
+   "voiced_frames": 149,
+   "voice": "LOW_F0",
+   "margin": 0.009
+  },
+  {
+   "i": 441,
+   "start": 2022.07,
+   "end": 2023.53,
+   "text": "You make yourself looking stupid.",
+   "f0": 250.0,
+   "voiced_frames": 31,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 442,
+   "start": 2023.85,
+   "end": 2025.25,
+   "text": "I'm fine with that.",
+   "f0": 141.6,
+   "voiced_frames": 44,
+   "voice": "LOW_F0",
+   "margin": 0.356
+  },
+  {
+   "i": 443,
+   "start": 2025.49,
+   "end": 2027.81,
+   "text": "Yeah, you know, I know you're fine to be an idiot.",
+   "f0": 213.3,
+   "voiced_frames": 101,
+   "voice": "HIGH_F0",
+   "margin": 0.464
+  },
+  {
+   "i": 444,
+   "start": 2027.89,
+   "end": 2029.57,
+   "text": "I know it's because it's who you are.",
+   "f0": 173.9,
+   "voiced_frames": 77,
+   "voice": "HIGH_F0",
+   "margin": 0.055
+  },
+  {
+   "i": 445,
+   "start": 2029.73,
+   "end": 2033.79,
+   "text": "In doing so, I aggravate the situation.",
+   "f0": 130.1,
+   "voiced_frames": 109,
+   "voice": "LOW_F0",
+   "margin": 0.525
+  },
+  {
+   "i": 446,
+   "start": 2034.13,
+   "end": 2036.45,
+   "text": "And everyone, Travis, looking at you,",
+   "f0": 252.0,
+   "voiced_frames": 70,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 447,
+   "start": 2036.51,
+   "end": 2038.55,
+   "text": "knowing who's the idiot in this couple.",
+   "f0": 210.5,
+   "voiced_frames": 21,
+   "voice": "HIGH_F0",
+   "margin": 0.437
+  },
+  {
+   "i": 448,
+   "start": 2038.79,
+   "end": 2039.63,
+   "text": "Everyone does that.",
+   "f0": 258.1,
+   "voiced_frames": 10,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 449,
+   "start": 2039.63,
+   "end": 2041.99,
+   "text": "And it doesn't change anything in my life.",
+   "f0": 130.1,
+   "voiced_frames": 85,
+   "voice": "LOW_F0",
+   "margin": 0.525
+  },
+  {
+   "i": 450,
+   "start": 2046.76,
+   "end": 2049.14,
+   "text": "Again, if Mila goes to school here,",
+   "f0": 280.7,
+   "voiced_frames": 40,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 451,
+   "start": 2049.26,
+   "end": 2050.36,
+   "text": "what school she goes?",
+   "f0": 280.7,
+   "voiced_frames": 15,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 452,
+   "start": 2050.56,
+   "end": 2051.18,
+   "text": "Talk about it tomorrow.",
+   "f0": 186.0,
+   "voiced_frames": 15,
+   "voice": "HIGH_F0",
+   "margin": 0.19
+  },
+  {
+   "i": 453,
+   "start": 2051.82,
+   "end": 2053.04,
+   "text": "What's going to happen tomorrow?",
+   "f0": 187.1,
+   "voiced_frames": 20,
+   "voice": "HIGH_F0",
+   "margin": 0.202
+  },
+  {
+   "i": 454,
+   "start": 2053.4,
+   "end": 2054.2,
+   "text": "What's going to happen tonight?",
+   "f0": 231.9,
+   "voiced_frames": 27,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 455,
+   "start": 2054.54,
+   "end": 2055.8,
+   "text": "What's going to happen tonight?",
+   "f0": 233.6,
+   "voiced_frames": 36,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 456,
+   "start": 2055.8,
+   "end": 2059.64,
+   "text": "Because nothing's going to happen between today and tomorrow at 4.30.",
+   "f0": 271.2,
+   "voiced_frames": 131,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 457,
+   "start": 2059.84,
+   "end": 2060.0,
+   "text": "Oh.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 458,
+   "start": 2060.7,
+   "end": 2062.88,
+   "text": "Why should I, can't I have the answer?",
+   "f0": 285.7,
+   "voiced_frames": 55,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 459,
+   "start": 2062.92,
+   "end": 2065.7,
+   "text": "Again, maybe, like, you will have, like, a little bit of respect.",
+   "f0": 258.1,
+   "voiced_frames": 86,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 460,
+   "start": 2065.78,
+   "end": 2067.74,
+   "text": "So I could, again, having my plans.",
+   "f0": 246.2,
+   "voiced_frames": 33,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 461,
+   "start": 2068.16,
+   "end": 2071.44,
+   "text": "If she's going to school here, if she's going to school here,",
+   "f0": 242.4,
+   "voiced_frames": 51,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 462,
+   "start": 2071.48,
+   "end": 2073.76,
+   "text": "maybe I can sacrifice my credit card and just leave.",
+   "f0": 244.3,
+   "voiced_frames": 30,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 463,
+   "start": 2075.71,
+   "end": 2076.53,
+   "text": "That's the conditions?",
+   "f0": 140.4,
+   "voiced_frames": 13,
+   "voice": "LOW_F0",
+   "margin": 0.373
+  },
+  {
+   "i": 464,
+   "start": 2076.75,
+   "end": 2077.49,
+   "text": "Of course.",
+   "f0": 155.3,
+   "voiced_frames": 11,
+   "voice": "LOW_F0",
+   "margin": 0.171
+  },
+  {
+   "i": 465,
+   "start": 2077.73,
+   "end": 2079.49,
+   "text": "No, I need to know where's my daughter.",
+   "f0": 240.6,
+   "voiced_frames": 66,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 466,
+   "start": 2079.65,
+   "end": 2086.05,
+   "text": "So my plan A is to communicate with the ASB,",
+   "f0": 124.0,
+   "voiced_frames": 136,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 467,
+   "start": 2086.05,
+   "end": 2092.63,
+   "text": "be set up a payment plan and get her able to finish off the year option two they reject this",
+   "f0": 123.1,
+   "voiced_frames": 115,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 468,
+   "start": 2092.76,
+   "end": 2100.32,
+   "text": "one right here and if all three fail then we have turkey lined up why turkey became to be a number",
+   "f0": 155.3,
+   "voiced_frames": 139,
+   "voice": "LOW_F0",
+   "margin": 0.171
+  },
+  {
+   "i": 469,
+   "start": 2100.32,
+   "end": 2105.36,
+   "text": "three why is it not number four why is it not like what's the priority what's the order",
+   "f0": 142.2,
+   "voiced_frames": 100,
+   "voice": "LOW_F0",
+   "margin": 0.347
+  },
+  {
+   "i": 470,
+   "start": 2105.36,
+   "end": 2112.84,
+   "text": "because it's an option so are you insane",
+   "f0": 178.8,
+   "voiced_frames": 132,
+   "voice": "HIGH_F0",
+   "margin": 0.111
+  },
+  {
+   "i": 471,
+   "start": 2114.76,
+   "end": 2116.44,
+   "text": "Throwing away money there and there?",
+   "f0": 250.0,
+   "voiced_frames": 70,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 472,
+   "start": 2116.8,
+   "end": 2122.9,
+   "text": "Clinically insane because my plans are changing moment to moment, it seems like.",
+   "f0": 129.0,
+   "voiced_frames": 142,
+   "voice": "LOW_F0",
+   "margin": 0.542
+  },
+  {
+   "i": 473,
+   "start": 2123.7,
+   "end": 2125.08,
+   "text": "So there it is.",
+   "f0": 121.7,
+   "voiced_frames": 34,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 474,
+   "start": 2125.28,
+   "end": 2128.6,
+   "text": "Option A is ASB, option B is over here.",
+   "f0": 122.1,
+   "voiced_frames": 67,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 475,
+   "start": 2129.51,
+   "end": 2130.43,
+   "text": "Are you happy now?",
+   "f0": 119.4,
+   "voiced_frames": 15,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 476,
+   "start": 2134.1,
+   "end": 2136.6,
+   "text": "You just said that if you knew then you would buy tickets tonight.",
+   "f0": 118.5,
+   "voiced_frames": 61,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 477,
+   "start": 2136.96,
+   "end": 2137.56,
+   "text": "Well, it is.",
+   "f0": 100.7,
+   "voiced_frames": 4,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 478,
+   "start": 2137.82,
+   "end": 2138.3,
+   "text": "Now you have it.",
+   "f0": 113.5,
+   "voiced_frames": 11,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 479,
+   "start": 2138.3,
+   "end": 2140.58,
+   "text": "It's not, you know, your plans are not your plans.",
+   "f0": 254.0,
+   "voiced_frames": 67,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 480,
+   "start": 2140.78,
+   "end": 2142.06,
+   "text": "They're your fantasy skills.",
+   "f0": 258.1,
+   "voiced_frames": 22,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 481,
+   "start": 2142.36,
+   "end": 2142.8,
+   "text": "Okay.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 482,
+   "start": 2142.8,
+   "end": 2144.76,
+   "text": "Okay, so you see how the funny game goes?",
+   "f0": 125.0,
+   "voiced_frames": 59,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 483,
+   "start": 2144.86,
+   "end": 2147.54,
+   "text": "Like, if I put an answer out, you're just going to...",
+   "f0": 111.9,
+   "voiced_frames": 89,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 484,
+   "start": 2147.54,
+   "end": 2148.52,
+   "text": "Because they're your fantasies, yeah.",
+   "f0": 122.1,
+   "voiced_frames": 9,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 485,
+   "start": 2149.3,
+   "end": 2150.58,
+   "text": "Do you have the contracts?",
+   "f0": 73.1,
+   "voiced_frames": 7,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 486,
+   "start": 2150.84,
+   "end": 2151.92,
+   "text": "Like, do you have, like...",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 487,
+   "start": 2152.9,
+   "end": 2153.56,
+   "text": "We're in Spain.",
+   "f0": 200.0,
+   "voiced_frames": 8,
+   "voice": "HIGH_F0",
+   "margin": 0.335
+  },
+  {
+   "i": 488,
+   "start": 2153.72,
+   "end": 2155.0,
+   "text": "What contracts are you talking about?",
+   "f0": 146.2,
+   "voiced_frames": 22,
+   "voice": "LOW_F0",
+   "margin": 0.292
+  },
+  {
+   "i": 489,
+   "start": 2155.06,
+   "end": 2155.42,
+   "text": "Exactly.",
+   "f0": 258.1,
+   "voiced_frames": 13,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 490,
+   "start": 2155.44,
+   "end": 2157.68,
+   "text": "You already have, like, one awesome deal.",
+   "f0": 254.0,
+   "voiced_frames": 27,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 491,
+   "start": 2165.86,
+   "end": 2167.54,
+   "text": "By the way, since we're talking late at night,",
+   "f0": 115.1,
+   "voiced_frames": 44,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 492,
+   "start": 2167.62,
+   "end": 2168.8,
+   "text": "I have a meeting at 8 o'clock,",
+   "f0": 114.3,
+   "voiced_frames": 41,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 493,
+   "start": 2171.13,
+   "end": 2174.55,
+   "text": "which means it's going to impact the ability to deliver me that tomorrow.",
+   "f0": 106.7,
+   "voiced_frames": 61,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 494,
+   "start": 2174.85,
+   "end": 2176.37,
+   "text": "You can take a taxi, Travis.",
+   "f0": 266.7,
+   "voiced_frames": 14,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 495,
+   "start": 2176.37,
+   "end": 2177.53,
+   "text": "I believe in your abilities.",
+   "f0": 262.3,
+   "voiced_frames": 7,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 496,
+   "start": 2177.89,
+   "end": 2179.07,
+   "text": "It's not going to be me.",
+   "f0": 116.8,
+   "voiced_frames": 15,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 497,
+   "start": 2179.07,
+   "end": 2181.95,
+   "text": "I'm just communicating",
+   "f0": 135.0,
+   "voiced_frames": 36,
+   "voice": "LOW_F0",
+   "margin": 0.451
+  },
+  {
+   "i": 498,
+   "start": 2181.95,
+   "end": 2183.59,
+   "text": "what the power of tomorrow looks like",
+   "f0": 98.2,
+   "voiced_frames": 35,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 499,
+   "start": 2183.59,
+   "end": 2185.82,
+   "text": "again, it's your problem",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 500,
+   "start": 2185.82,
+   "end": 2187.13,
+   "text": "it's your problem",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 501,
+   "start": 2187.13,
+   "end": 2188.75,
+   "text": "you're going to be a single dad very soon",
+   "f0": 254.0,
+   "voiced_frames": 28,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 502,
+   "start": 2188.75,
+   "end": 2189.45,
+   "text": "100%",
+   "f0": 188.3,
+   "voiced_frames": 22,
+   "voice": "HIGH_F0",
+   "margin": 0.214
+  },
+  {
+   "i": 503,
+   "start": 2190.21,
+   "end": 2192.35,
+   "text": "I'm not crying about that",
+   "f0": 171.1,
+   "voiced_frames": 72,
+   "voice": "HIGH_F0",
+   "margin": 0.023
+  },
+  {
+   "i": 504,
+   "start": 2192.35,
+   "end": 2194.33,
+   "text": "I'm simply articulating",
+   "f0": 142.9,
+   "voiced_frames": 61,
+   "voice": "LOW_F0",
+   "margin": 0.337
+  },
+  {
+   "i": 505,
+   "start": 2194.33,
+   "end": 2196.01,
+   "text": "how tomorrow is going to evolve",
+   "f0": 117.2,
+   "voiced_frames": 44,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 506,
+   "start": 2196.99,
+   "end": 2199.79,
+   "text": "so, how it's going to change my money",
+   "f0": 264.5,
+   "voiced_frames": 24,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 507,
+   "start": 2200.98,
+   "end": 2202.22,
+   "text": "no, you can sleep",
+   "f0": 115.6,
+   "voiced_frames": 26,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 508,
+   "start": 2202.22,
+   "end": 2204.32,
+   "text": "you can use your credit card to buy tickets now",
+   "f0": 120.3,
+   "voiced_frames": 46,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 509,
+   "start": 2205.14,
+   "end": 2206.42,
+   "text": "however, whatever satisfies",
+   "f0": 141.6,
+   "voiced_frames": 40,
+   "voice": "LOW_F0",
+   "margin": 0.356
+  },
+  {
+   "i": 510,
+   "start": 2206.42,
+   "end": 2207.6,
+   "text": "listen, I mean",
+   "f0": 130.6,
+   "voiced_frames": 30,
+   "voice": "LOW_F0",
+   "margin": 0.517
+  },
+  {
+   "i": 511,
+   "start": 2207.6,
+   "end": 2208.62,
+   "text": "you need to reflect",
+   "f0": 163.3,
+   "voiced_frames": 22,
+   "voice": "LOW_F0",
+   "margin": 0.07
+  },
+  {
+   "i": 512,
+   "start": 2208.62,
+   "end": 2215.56,
+   "text": "reflect and really execute on what your feelings are my feelings i told you like you're disgusting",
+   "f0": 127.0,
+   "voiced_frames": 77,
+   "voice": "LOW_F0",
+   "margin": 0.573
+  },
+  {
+   "i": 513,
+   "start": 2215.56,
+   "end": 2220.28,
+   "text": "to be you need that's what if you're almost 50 years old you cannot waste any more time",
+   "f0": 148.1,
+   "voiced_frames": 125,
+   "voice": "LOW_F0",
+   "margin": 0.266
+  },
+  {
+   "i": 514,
+   "start": 2220.94,
+   "end": 2229.8,
+   "text": "you need to take care of yourself priority number one do it you cannot waste your any more moments",
+   "f0": 135.6,
+   "voiced_frames": 170,
+   "voice": "LOW_F0",
+   "margin": 0.442
+  },
+  {
+   "i": 515,
+   "start": 2229.8,
+   "end": 2236.62,
+   "text": "i wouldn't pay my debts it's not like i it's my 50 years old i need to start paying a debt for",
+   "f0": 235.3,
+   "voiced_frames": 180,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 516,
+   "start": 2236.62,
+   "end": 2238.7,
+   "text": "for 30 years old boy.",
+   "f0": 242.4,
+   "voiced_frames": 62,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 517,
+   "start": 2239.34,
+   "end": 2240.68,
+   "text": "I'm not starting that.",
+   "f0": 186.0,
+   "voiced_frames": 35,
+   "voice": "HIGH_F0",
+   "margin": 0.19
+  },
+  {
+   "i": 518,
+   "start": 2241.02,
+   "end": 2243.54,
+   "text": "Maladias, and I'm not saying that's the option.",
+   "f0": 116.8,
+   "voiced_frames": 77,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 519,
+   "start": 2243.54,
+   "end": 2244.26,
+   "text": "Paying for your teeth?",
+   "f0": 288.3,
+   "voiced_frames": 26,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 520,
+   "start": 2244.56,
+   "end": 2245.7,
+   "text": "No way, thank you.",
+   "f0": 216.3,
+   "voiced_frames": 32,
+   "voice": "HIGH_F0",
+   "margin": 0.492
+  },
+  {
+   "i": 521,
+   "start": 2248.31,
+   "end": 2250.49,
+   "text": "Never was my plan, never was my dream.",
+   "f0": 250.0,
+   "voiced_frames": 50,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 522,
+   "start": 2250.55,
+   "end": 2251.19,
+   "text": "Pay me back.",
+   "f0": 296.3,
+   "voiced_frames": 17,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 523,
+   "start": 2252.08,
+   "end": 2254.26,
+   "text": "I'm not leaving until you pay it all.",
+   "f0": 238.8,
+   "voiced_frames": 63,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 524,
+   "start": 2254.9,
+   "end": 2259.4,
+   "text": "I guess we're still fucking together.",
+   "f0": 115.1,
+   "voiced_frames": 11,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 525,
+   "start": 2260.3,
+   "end": 2262.2,
+   "text": "No, I'm not fucking with you, that's for sure.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 526,
+   "start": 2262.73,
+   "end": 2263.45,
+   "text": "That's for sure?",
+   "f0": 110.4,
+   "voiced_frames": 6,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 527,
+   "start": 2263.79,
+   "end": 2267.58,
+   "text": "No, I'm absolutely fine not fucking with you.",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 528,
+   "start": 2282.68,
+   "end": 2283.16,
+   "text": "Accepted.",
+   "f0": 159.7,
+   "voiced_frames": 12,
+   "voice": "LOW_F0",
+   "margin": 0.115
+  },
+  {
+   "i": 529,
+   "start": 2283.16,
+   "end": 2285.3,
+   "text": "I've accepted all the terms and conditions.",
+   "f0": 139.1,
+   "voiced_frames": 61,
+   "voice": "LOW_F0",
+   "margin": 0.391
+  },
+  {
+   "i": 530,
+   "start": 2285.5,
+   "end": 2287.14,
+   "text": "The only thing that we have outstanding",
+   "f0": 122.6,
+   "voiced_frames": 48,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 531,
+   "start": 2287.14,
+   "end": 2297.05,
+   "text": "standing as a timeline and it's just beyond my control and since we're in love with contracts",
+   "f0": 111.1,
+   "voiced_frames": 123,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 532,
+   "start": 2298.02,
+   "end": 2307.53,
+   "text": "i would love to sign on there 100 we have a problem with the contract the contract is",
+   "f0": 107.4,
+   "voiced_frames": 66,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 533,
+   "start": 2307.53,
+   "end": 2315.71,
+   "text": "valid for it has to be two one is for us and one is for spain for europe for everything you make",
+   "f0": 177.8,
+   "voiced_frames": 23,
+   "voice": "HIGH_F0",
+   "margin": 0.1
+  },
+  {
+   "i": 534,
+   "start": 2315.71,
+   "end": 2326.53,
+   "text": "in Europe. I already learned that thing. So you have my support, 100% support.",
+   "f0": 123.1,
+   "voiced_frames": 66,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 535,
+   "start": 2335.79,
+   "end": 2341.37,
+   "text": "Go, do it, go. But anything else I would not be able ever to get from you so",
+   "f0": 242.4,
+   "voiced_frames": 85,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 536,
+   "start": 2341.37,
+   "end": 2347.31,
+   "text": "therefore that's why I cannot take Mila because I know that I would not be able",
+   "f0": 248.1,
+   "voiced_frames": 26,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 537,
+   "start": 2347.31,
+   "end": 2358.94,
+   "text": "to get anything from you for her. And again there is a choice I have. I can",
+   "f0": 216.2,
+   "voiced_frames": 39,
+   "voice": "HIGH_F0",
+   "margin": 0.491
+  },
+  {
+   "i": 538,
+   "start": 2358.94,
+   "end": 2362.55,
+   "text": "and like make her live here next to you,",
+   "f0": 213.3,
+   "voiced_frames": 21,
+   "voice": "HIGH_F0",
+   "margin": 0.464
+  },
+  {
+   "i": 539,
+   "start": 2363.23,
+   "end": 2366.73,
+   "text": "asking you for every cent that you will be so nice.",
+   "f0": 210.5,
+   "voiced_frames": 58,
+   "voice": "HIGH_F0",
+   "margin": 0.437
+  },
+  {
+   "i": 540,
+   "start": 2366.79,
+   "end": 2370.75,
+   "text": "Like again, seeing your face every day, serving you around.",
+   "f0": 228.6,
+   "voiced_frames": 70,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 541,
+   "start": 2371.01,
+   "end": 2372.67,
+   "text": "Like I don't want that,",
+   "f0": 225.4,
+   "voiced_frames": 41,
+   "voice": "HIGH_F0",
+   "margin": 0.574
+  },
+  {
+   "i": 542,
+   "start": 2374.77,
+   "end": 2378.17,
+   "text": "but I have a chance to be with Mia and Ed,",
+   "f0": 242.4,
+   "voiced_frames": 21,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 543,
+   "start": 2378.81,
+   "end": 2380.27,
+   "text": "if I will choose that.",
+   "f0": null,
+   "voiced_frames": 2,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 544,
+   "start": 2381.33,
+   "end": 2386.03,
+   "text": "And I would love, and I would prefer to take her with me,",
+   "f0": 254.0,
+   "voiced_frames": 50,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 545,
+   "start": 2386.57,
+   "end": 2388.45,
+   "text": "leave you here, wherever you wanna be,",
+   "f0": 301.9,
+   "voiced_frames": 40,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 546,
+   "start": 2388.45,
+   "end": 2397.77,
+   "text": "here, Turkey, whatever, but I need to have like a very solid expectations that I",
+   "f0": 246.2,
+   "voiced_frames": 29,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 547,
+   "start": 2397.77,
+   "end": 2402.85,
+   "text": "know that every month this and that will be paid and nothing can guarantee that",
+   "f0": 167.4,
+   "voiced_frames": 24,
+   "voice": "LOW_F0",
+   "margin": 0.021
+  },
+  {
+   "i": 548,
+   "start": 2403.63,
+   "end": 2407.11,
+   "text": "unfortunately, yeah, because first of all you have nothing other than debts",
+   "f0": null,
+   "voiced_frames": 2,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 549,
+   "start": 2407.11,
+   "end": 2413.06,
+   "text": "whatever you're going to have in the future nothing can regulate it that",
+   "f0": 235.3,
+   "voiced_frames": 31,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 550,
+   "start": 2413.06,
+   "end": 2418.55,
+   "text": "Nila will receive it on time, because if you lived in the United States it's one",
+   "f0": 108.8,
+   "voiced_frames": 18,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 551,
+   "start": 2418.55,
+   "end": 2424.42,
+   "text": "one thing if we live in the united states and you live here nothing can be regulated i already",
+   "f0": 198.0,
+   "voiced_frames": 16,
+   "voice": "HIGH_F0",
+   "margin": 0.315
+  },
+  {
+   "i": 552,
+   "start": 2424.42,
+   "end": 2432.81,
+   "text": "thought about all of it it's a hard situation which again makes me the one who's going to suffer",
+   "f0": 227.0,
+   "voiced_frames": 28,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 553,
+   "start": 2432.81,
+   "end": 2443.29,
+   "text": "because again it's not my choice to stay here again and look at you i i'm questioning i'm",
+   "f0": 271.2,
+   "voiced_frames": 10,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 554,
+   "start": 2443.29,
+   "end": 2447.95,
+   "text": "questioning my love for you and you know it's not starting with the love thing it's starting",
+   "f0": 254.0,
+   "voiced_frames": 19,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 555,
+   "start": 2447.95,
+   "end": 2453.7,
+   "text": "starting with trust first, then with respect, and then it comes to love.",
+   "f0": 111.1,
+   "voiced_frames": 41,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 556,
+   "start": 2460.61,
+   "end": 2465.65,
+   "text": "And I always said, like, if it will come to the place, if it will come to the place,",
+   "f0": 150.9,
+   "voiced_frames": 79,
+   "voice": "LOW_F0",
+   "margin": 0.228
+  },
+  {
+   "i": 557,
+   "start": 2465.79,
+   "end": 2470.75,
+   "text": "like, I will never stay with you for any reasons, like money, obligations, blah, blah, blah,",
+   "f0": 258.1,
+   "voiced_frames": 25,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 558,
+   "start": 2470.75,
+   "end": 2476.85,
+   "text": "but it's not that simple, because I have no, that's, again, that's the thing where, like,",
+   "f0": 254.0,
+   "voiced_frames": 20,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 559,
+   "start": 2476.85,
+   "end": 2482.23,
+   "text": "again, when it comes to that, I really don't know what to do about it.",
+   "f0": 203.8,
+   "voiced_frames": 30,
+   "voice": "HIGH_F0",
+   "margin": 0.373
+  },
+  {
+   "i": 560,
+   "start": 2484.83,
+   "end": 2491.61,
+   "text": "if i could guarantee her future 100 if again if i could trust you if i could",
+   "f0": 183.9,
+   "voiced_frames": 45,
+   "voice": "HIGH_F0",
+   "margin": 0.167
+  },
+  {
+   "i": 561,
+   "start": 2491.61,
+   "end": 2498.33,
+   "text": "again have respect to what you say to what you do i will take her and i will say okay",
+   "f0": 216.5,
+   "voiced_frames": 8,
+   "voice": "HIGH_F0",
+   "margin": 0.494
+  },
+  {
+   "i": 562,
+   "start": 2498.33,
+   "end": 2504.06,
+   "text": "travis give us the money for like leaving for like again get us the car here because again",
+   "f0": 254.0,
+   "voiced_frames": 37,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 563,
+   "start": 2504.06,
+   "end": 2508.02,
+   "text": "she needs around i have a house for her there i will be running the house she will be having",
+   "f0": 296.3,
+   "voiced_frames": 6,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 564,
+   "start": 2508.02,
+   "end": 2513.12,
+   "text": "like food and place and school and everything we'll be driving her around like she will be",
+   "f0": 242.4,
+   "voiced_frames": 3,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 565,
+   "start": 2513.12,
+   "end": 2519.32,
+   "text": "fine there but i need there there there i have a home i'm searching for home but i have a home",
+   "f0": 246.2,
+   "voiced_frames": 40,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 566,
+   "start": 2519.32,
+   "end": 2527.01,
+   "text": "you don't i have one give me the money to come back there it's remodeled it's beautiful it's nice",
+   "f0": 254.0,
+   "voiced_frames": 68,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 567,
+   "start": 2527.75,
+   "end": 2535.13,
+   "text": "that's what i said a year ago now you're giving the money i'll go i had it darlin you have it",
+   "f0": 132.8,
+   "voiced_frames": 116,
+   "voice": "LOW_F0",
+   "margin": 0.484
+  },
+  {
+   "i": 568,
+   "start": 2535.71,
+   "end": 2542.09,
+   "text": "i'm not giving you all of my money so that you can go run away buy me a ticket it's 1 600.",
+   "f0": 115.1,
+   "voiced_frames": 123,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 569,
+   "start": 2542.09,
+   "end": 2553.89,
+   "text": "and schedule a financial plan for covering that credit card listen it's extremely tempting",
+   "f0": 126.5,
+   "voiced_frames": 42,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 570,
+   "start": 2555.58,
+   "end": 2561.41,
+   "text": "but i'm not going to do it until i get me it's just to be the prudent why why it's so",
+   "f0": 111.1,
+   "voiced_frames": 68,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 571,
+   "start": 2561.41,
+   "end": 2571.86,
+   "text": "attempting it's saturday i'm so gone this place saw my tears my disappointed my cry",
+   "f0": 231.9,
+   "voiced_frames": 49,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 572,
+   "start": 2571.86,
+   "end": 2578.63,
+   "text": "i don't want it i'm not holding you back i'm just like give me a ticket i don't want to stay here",
+   "f0": 150.9,
+   "voiced_frames": 163,
+   "voice": "LOW_F0",
+   "margin": 0.228
+  },
+  {
+   "i": 573,
+   "start": 2578.63,
+   "end": 2580.23,
+   "text": "You can buy the ticket.",
+   "f0": 120.3,
+   "voiced_frames": 53,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 574,
+   "start": 2580.35,
+   "end": 2581.17,
+   "text": "Buy me the ticket.",
+   "f0": 231.9,
+   "voiced_frames": 25,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 575,
+   "start": 2581.23,
+   "end": 2583.37,
+   "text": "No, let me use your credit cards.",
+   "f0": 235.3,
+   "voiced_frames": 45,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 576,
+   "start": 2583.39,
+   "end": 2586.11,
+   "text": "Right, you want me to use my cash that I have.",
+   "f0": 113.9,
+   "voiced_frames": 80,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 577,
+   "start": 2586.35,
+   "end": 2587.99,
+   "text": "Yes, your cash or your credit cards.",
+   "f0": 231.9,
+   "voiced_frames": 37,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 578,
+   "start": 2588.25,
+   "end": 2588.87,
+   "text": "Give it to me.",
+   "f0": 227.0,
+   "voiced_frames": 8,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 579,
+   "start": 2588.97,
+   "end": 2589.41,
+   "text": "Too bad.",
+   "f0": 100.6,
+   "voiced_frames": 8,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 580,
+   "start": 2589.59,
+   "end": 2590.39,
+   "text": "You have more credit cards.",
+   "f0": 148.1,
+   "voiced_frames": 33,
+   "voice": "LOW_F0",
+   "margin": 0.266
+  },
+  {
+   "i": 581,
+   "start": 2590.39,
+   "end": 2590.95,
+   "text": "It's just not going to happen.",
+   "f0": 144.8,
+   "voiced_frames": 22,
+   "voice": "LOW_F0",
+   "margin": 0.311
+  },
+  {
+   "i": 582,
+   "start": 2591.07,
+   "end": 2593.69,
+   "text": "Oh, Travis, we have points.",
+   "f0": 222.2,
+   "voiced_frames": 11,
+   "voice": "HIGH_F0",
+   "margin": 0.545
+  },
+  {
+   "i": 583,
+   "start": 2594.31,
+   "end": 2595.19,
+   "text": "Use those points.",
+   "f0": null,
+   "voiced_frames": 1,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 584,
+   "start": 2595.45,
+   "end": 2595.99,
+   "text": "Use the points.",
+   "f0": 173.9,
+   "voiced_frames": 11,
+   "voice": "HIGH_F0",
+   "margin": 0.055
+  },
+  {
+   "i": 585,
+   "start": 2596.23,
+   "end": 2596.89,
+   "text": "Use those points.",
+   "f0": 258.1,
+   "voiced_frames": 3,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 586,
+   "start": 2596.99,
+   "end": 2597.81,
+   "text": "Use those points.",
+   "f0": 155.3,
+   "voiced_frames": 30,
+   "voice": "LOW_F0",
+   "margin": 0.171
+  },
+  {
+   "i": 587,
+   "start": 2598.19,
+   "end": 2599.13,
+   "text": "I don't know how to use it.",
+   "f0": 275.9,
+   "voiced_frames": 9,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 588,
+   "start": 2599.84,
+   "end": 2600.5,
+   "text": "Figure it out.",
+   "f0": 137.3,
+   "voiced_frames": 14,
+   "voice": "LOW_F0",
+   "margin": 0.417
+  },
+  {
+   "i": 589,
+   "start": 2600.6,
+   "end": 2601.18,
+   "text": "Use it for me.",
+   "f0": 283.4,
+   "voiced_frames": 10,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 590,
+   "start": 2601.28,
+   "end": 2603.66,
+   "text": "I cannot even give a call from my phone.",
+   "f0": 198.8,
+   "voiced_frames": 68,
+   "voice": "HIGH_F0",
+   "margin": 0.323
+  },
+  {
+   "i": 591,
+   "start": 2603.92,
+   "end": 2604.62,
+   "text": "Figure it out.",
+   "f0": 135.6,
+   "voiced_frames": 12,
+   "voice": "LOW_F0",
+   "margin": 0.442
+  },
+  {
+   "i": 592,
+   "start": 2605.56,
+   "end": 2606.3,
+   "text": "Buy me ticket.",
+   "f0": 296.3,
+   "voiced_frames": 11,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 593,
+   "start": 2606.3,
+   "end": 2615.73,
+   "text": "it i'm telling you like those points can be used go do it figure it out go i don't have like i",
+   "f0": 186.0,
+   "voiced_frames": 150,
+   "voice": "HIGH_F0",
+   "margin": 0.19
+  },
+  {
+   "i": 594,
+   "start": 2615.73,
+   "end": 2620.41,
+   "text": "cannot call even 1-800 i think you can figure it out you have chat gpt you have the internet",
+   "f0": 153.8,
+   "voiced_frames": 121,
+   "voice": "LOW_F0",
+   "margin": 0.19
+  },
+  {
+   "i": 595,
+   "start": 2620.41,
+   "end": 2626.71,
+   "text": "you have like a straight phone from that your phone where you can call and get it let's let's",
+   "f0": 183.9,
+   "voiced_frames": 53,
+   "voice": "HIGH_F0",
+   "margin": 0.167
+  },
+  {
+   "i": 596,
+   "start": 2626.71,
+   "end": 2632.49,
+   "text": "do it together on your line i'm not doing that why you can you have the rights no i don't have",
+   "f0": 141.0,
+   "voiced_frames": 158,
+   "voice": "LOW_F0",
+   "margin": 0.364
+  },
+  {
+   "i": 597,
+   "start": 2632.49,
+   "end": 2634.13,
+   "text": "I have one 800 number from this.",
+   "f0": 275.9,
+   "voiced_frames": 34,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 598,
+   "start": 2634.33,
+   "end": 2638.29,
+   "text": "You have chat GPT, you have internet, just like I do.",
+   "f0": 124.0,
+   "voiced_frames": 141,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 599,
+   "start": 2638.43,
+   "end": 2639.53,
+   "text": "What GPT does?",
+   "f0": 131.1,
+   "voiced_frames": 13,
+   "voice": "LOW_F0",
+   "margin": 0.51
+  },
+  {
+   "i": 600,
+   "start": 2639.55,
+   "end": 2641.91,
+   "text": "You're powerful, independent, strong woman.",
+   "f0": 135.6,
+   "voiced_frames": 72,
+   "voice": "LOW_F0",
+   "margin": 0.442
+  },
+  {
+   "i": 601,
+   "start": 2641.91,
+   "end": 2642.53,
+   "text": "I am not.",
+   "f0": 131.7,
+   "voiced_frames": 28,
+   "voice": "LOW_F0",
+   "margin": 0.501
+  },
+  {
+   "i": 602,
+   "start": 2642.67,
+   "end": 2644.25,
+   "text": "Thanks to you, I am not.",
+   "f0": 280.7,
+   "voiced_frames": 45,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 603,
+   "start": 2644.41,
+   "end": 2646.87,
+   "text": "I waste my 15 years with you.",
+   "f0": 179.8,
+   "voiced_frames": 61,
+   "voice": "HIGH_F0",
+   "margin": 0.122
+  },
+  {
+   "i": 604,
+   "start": 2646.99,
+   "end": 2647.33,
+   "text": "Yes.",
+   "f0": null,
+   "voiced_frames": 2,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 605,
+   "start": 2647.77,
+   "end": 2648.75,
+   "text": "So I am not.",
+   "f0": 266.7,
+   "voiced_frames": 25,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 606,
+   "start": 2648.91,
+   "end": 2649.33,
+   "text": "I am not.",
+   "f0": 271.3,
+   "voiced_frames": 14,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 607,
+   "start": 2649.77,
+   "end": 2650.57,
+   "text": "You can do it.",
+   "f0": 207.8,
+   "voiced_frames": 11,
+   "voice": "HIGH_F0",
+   "margin": 0.411
+  },
+  {
+   "i": 608,
+   "start": 2650.63,
+   "end": 2650.93,
+   "text": "You can.",
+   "f0": 155.4,
+   "voiced_frames": 6,
+   "voice": "LOW_F0",
+   "margin": 0.17
+  },
+  {
+   "i": 609,
+   "start": 2651.41,
+   "end": 2653.95,
+   "text": "Sorry, why you can't use those points?",
+   "f0": 179.8,
+   "voiced_frames": 83,
+   "voice": "HIGH_F0",
+   "margin": 0.122
+  },
+  {
+   "i": 610,
+   "start": 2654.09,
+   "end": 2654.35,
+   "text": "Why?",
+   "f0": null,
+   "voiced_frames": 0,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 611,
+   "start": 2654.49,
+   "end": 2654.91,
+   "text": "You can.",
+   "f0": 137.8,
+   "voiced_frames": 8,
+   "voice": "LOW_F0",
+   "margin": 0.41
+  },
+  {
+   "i": 612,
+   "start": 2655.31,
+   "end": 2656.27,
+   "text": "Why you can't?",
+   "f0": 273.5,
+   "voiced_frames": 20,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 613,
+   "start": 2656.29,
+   "end": 2657.11,
+   "text": "Let's do it together.",
+   "f0": 262.3,
+   "voiced_frames": 19,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 614,
+   "start": 2657.41,
+   "end": 2658.81,
+   "text": "I don't want to participate in it.",
+   "f0": 148.1,
+   "voiced_frames": 32,
+   "voice": "LOW_F0",
+   "margin": 0.266
+  },
+  {
+   "i": 615,
+   "start": 2658.95,
+   "end": 2659.17,
+   "text": "Why?",
+   "f0": 246.4,
+   "voiced_frames": 4,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 616,
+   "start": 2659.41,
+   "end": 2661.59,
+   "text": "You want me to leave as much as I wanted to leave.",
+   "f0": 254.0,
+   "voiced_frames": 51,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 617,
+   "start": 2661.63,
+   "end": 2662.23,
+   "text": "Let's do that.",
+   "f0": 225.4,
+   "voiced_frames": 17,
+   "voice": "HIGH_F0",
+   "margin": 0.574
+  },
+  {
+   "i": 618,
+   "start": 2662.49,
+   "end": 2663.51,
+   "text": "Help me with it.",
+   "f0": 264.5,
+   "voiced_frames": 16,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 619,
+   "start": 2663.63,
+   "end": 2667.35,
+   "text": "So how I can trust you if you cannot even do this for me?",
+   "f0": 250.0,
+   "voiced_frames": 75,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 620,
+   "start": 2667.45,
+   "end": 2669.99,
+   "text": "And you say, like, oh, in the future I will pay you.",
+   "f0": 238.8,
+   "voiced_frames": 79,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 621,
+   "start": 2670.07,
+   "end": 2671.05,
+   "text": "We will schedule.",
+   "f0": 195.1,
+   "voiced_frames": 16,
+   "voice": "HIGH_F0",
+   "margin": 0.285
+  },
+  {
+   "i": 622,
+   "start": 2671.29,
+   "end": 2672.69,
+   "text": "How I should trust that trust?",
+   "f0": 188.2,
+   "voiced_frames": 13,
+   "voice": "HIGH_F0",
+   "margin": 0.213
+  },
+  {
+   "i": 623,
+   "start": 2673.28,
+   "end": 2674.94,
+   "text": "It doesn't require my input.",
+   "f0": 117.6,
+   "voiced_frames": 41,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 624,
+   "start": 2675.4,
+   "end": 2676.06,
+   "text": "It does.",
+   "f0": 228.6,
+   "voiced_frames": 3,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 625,
+   "start": 2676.32,
+   "end": 2677.16,
+   "text": "It does not.",
+   "f0": 126.0,
+   "voiced_frames": 25,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 626,
+   "start": 2677.24,
+   "end": 2677.4,
+   "text": "It's your card.",
+   "f0": 212.1,
+   "voiced_frames": 4,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 627,
+   "start": 2678.08,
+   "end": 2681.68,
+   "text": "It's your phone that is connected to 100 number.",
+   "f0": 135.6,
+   "voiced_frames": 130,
+   "voice": "LOW_F0",
+   "margin": 0.442
+  },
+  {
+   "i": 628,
+   "start": 2681.96,
+   "end": 2683.72,
+   "text": "It doesn't make any sense.",
+   "f0": 148.1,
+   "voiced_frames": 47,
+   "voice": "LOW_F0",
+   "margin": 0.266
+  },
+  {
+   "i": 629,
+   "start": 2683.82,
+   "end": 2685.76,
+   "text": "You talk about a phone that's connected to the 1-800 number.",
+   "f0": 133.3,
+   "voiced_frames": 56,
+   "voice": "LOW_F0",
+   "margin": 0.476
+  },
+  {
+   "i": 630,
+   "start": 2686.04,
+   "end": 2688.5,
+   "text": "Because I cannot call to 1-800 number.",
+   "f0": 170.2,
+   "voiced_frames": 75,
+   "voice": "HIGH_F0",
+   "margin": 0.012
+  },
+  {
+   "i": 631,
+   "start": 2688.5,
+   "end": 2689.08,
+   "text": "You can, actually.",
+   "f0": 231.9,
+   "voiced_frames": 17,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 632,
+   "start": 2689.08,
+   "end": 2689.8,
+   "text": "No, I can't.",
+   "f0": 125.5,
+   "voiced_frames": 24,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 633,
+   "start": 2689.8,
+   "end": 2690.38,
+   "text": "You can.",
+   "f0": 143.1,
+   "voiced_frames": 4,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 634,
+   "start": 2690.46,
+   "end": 2691.2,
+   "text": "No, I can't.",
+   "f0": 133.3,
+   "voiced_frames": 15,
+   "voice": "LOW_F0",
+   "margin": 0.476
+  },
+  {
+   "i": 635,
+   "start": 2691.2,
+   "end": 2700.38,
+   "text": "exit code 00 then 1 800 and let's give a call and see if we can and chat gpt will say the same thing",
+   "f0": 129.0,
+   "voiced_frames": 219,
+   "voice": "LOW_F0",
+   "margin": 0.542
+  },
+  {
+   "i": 636,
+   "start": 2701.0,
+   "end": 2706.7,
+   "text": "go do it go do it i'm not like you don't want me to leave don't you so then let's give a call",
+   "f0": 227.0,
+   "voiced_frames": 134,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 637,
+   "start": 2706.7,
+   "end": 2715.48,
+   "text": "let's give a call now really say let's give a call i want to make it done call i'm not stopping you",
+   "f0": 161.6,
+   "voiced_frames": 137,
+   "voice": "LOW_F0",
+   "margin": 0.091
+  },
+  {
+   "i": 638,
+   "start": 2715.48,
+   "end": 2716.86,
+   "text": "I just don't want to participate in that.",
+   "f0": 136.2,
+   "voiced_frames": 36,
+   "voice": "LOW_F0",
+   "margin": 0.433
+  },
+  {
+   "i": 639,
+   "start": 2717.2,
+   "end": 2717.62,
+   "text": "Why?",
+   "f0": null,
+   "voiced_frames": 2,
+   "voice": "UNMEASURED",
+   "margin": 0.0
+  },
+  {
+   "i": 640,
+   "start": 2719.59,
+   "end": 2720.29,
+   "text": "It's your decision.",
+   "f0": 135.6,
+   "voiced_frames": 7,
+   "voice": "LOW_F0",
+   "margin": 0.442
+  },
+  {
+   "i": 641,
+   "start": 2720.39,
+   "end": 2721.63,
+   "text": "Again, we have a daughter.",
+   "f0": 135.0,
+   "voiced_frames": 28,
+   "voice": "LOW_F0",
+   "margin": 0.451
+  },
+  {
+   "i": 642,
+   "start": 2721.93,
+   "end": 2722.81,
+   "text": "It's your decision.",
+   "f0": 117.2,
+   "voiced_frames": 18,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 643,
+   "start": 2722.95,
+   "end": 2725.27,
+   "text": "You said to some degree we have to communicate.",
+   "f0": 254.0,
+   "voiced_frames": 41,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 644,
+   "start": 2726.86,
+   "end": 2728.3,
+   "text": "We have to, unfortunately.",
+   "f0": 115.1,
+   "voiced_frames": 14,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 645,
+   "start": 2728.98,
+   "end": 2730.92,
+   "text": "It doesn't mean that I have to be on the same call as you.",
+   "f0": 111.9,
+   "voiced_frames": 70,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 646,
+   "start": 2731.0,
+   "end": 2731.54,
+   "text": "You are capable.",
+   "f0": 128.0,
+   "voiced_frames": 19,
+   "voice": "LOW_F0",
+   "margin": 0.558
+  },
+  {
+   "i": 647,
+   "start": 2735.36,
+   "end": 2737.06,
+   "text": "Why you don't want to use those points?",
+   "f0": 266.7,
+   "voiced_frames": 25,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 648,
+   "start": 2737.24,
+   "end": 2738.12,
+   "text": "I do want to use the points.",
+   "f0": 125.0,
+   "voiced_frames": 30,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 649,
+   "start": 2738.12,
+   "end": 2738.84,
+   "text": "So let's do it.",
+   "f0": 137.4,
+   "voiced_frames": 22,
+   "voice": "LOW_F0",
+   "margin": 0.416
+  },
+  {
+   "i": 650,
+   "start": 2738.86,
+   "end": 2739.7,
+   "text": "Then do it.",
+   "f0": 126.0,
+   "voiced_frames": 25,
+   "voice": "LOW_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 651,
+   "start": 2739.92,
+   "end": 2740.62,
+   "text": "Do it.",
+   "f0": 135.0,
+   "voiced_frames": 14,
+   "voice": "LOW_F0",
+   "margin": 0.451
+  },
+  {
+   "i": 652,
+   "start": 2740.74,
+   "end": 2741.48,
+   "text": "Go do it.",
+   "f0": 142.2,
+   "voiced_frames": 24,
+   "voice": "LOW_F0",
+   "margin": 0.347
+  },
+  {
+   "i": 653,
+   "start": 2741.5,
+   "end": 2742.24,
+   "text": "Go do it.",
+   "f0": 153.9,
+   "voiced_frames": 28,
+   "voice": "LOW_F0",
+   "margin": 0.189
+  },
+  {
+   "i": 654,
+   "start": 2742.34,
+   "end": 2742.96,
+   "text": "Go do it.",
+   "f0": 147.5,
+   "voiced_frames": 10,
+   "voice": "LOW_F0",
+   "margin": 0.274
+  },
+  {
+   "i": 655,
+   "start": 2742.96,
+   "end": 2743.98,
+   "text": "Go to credit card.",
+   "f0": 213.3,
+   "voiced_frames": 26,
+   "voice": "HIGH_F0",
+   "margin": 0.464
+  },
+  {
+   "i": 656,
+   "start": 2744.1,
+   "end": 2747.92,
+   "text": "Okay, how about if you will simply transfer those points to credit card",
+   "f0": 262.3,
+   "voiced_frames": 79,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  },
+  {
+   "i": 657,
+   "start": 2747.92,
+   "end": 2749.46,
+   "text": "and I will use that credit card.",
+   "f0": 254.0,
+   "voiced_frames": 8,
+   "voice": "HIGH_F0",
+   "margin": 0.578
+  }
+ ]
+}

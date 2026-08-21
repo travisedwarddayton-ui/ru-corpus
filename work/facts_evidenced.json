@@ -1,0 +1,648 @@
+{
+ "case": "Domestic dispute record — recording of 21 Aug 2026 conversation plus Messenger threads",
+ "facts": [
+  {
+   "id": "F01",
+   "topic": "Parties",
+   "claim": "The recording captures two speakers, separated by fundamental frequency into a 127 Hz voice and a 226 Hz voice. The 226 Hz speaker addresses the other as \"Travis\" seven times; the 127 Hz speaker never does.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 70.5,
+     "quote": "You said if that's what you want Travis, four thousand is not a big thing to cover",
+     "image": "out/evidence/F01_0_t75.png",
+     "caption_frame_t": 75.5,
+     "caption_match": 0.97
+    },
+    {
+     "type": "video",
+     "t": 2034.1,
+     "quote": "And everyone, Travis, looking at you, knowing who's the idiot in this couple.",
+     "image": "out/evidence/F01_1_t2042.png",
+     "caption_frame_t": 2042.1,
+     "caption_match": 0.9
+    }
+   ],
+   "basis": "F0 measurement + direct address"
+  },
+  {
+   "id": "F02",
+   "topic": "Parties",
+   "claim": "The 226 Hz speaker is the mother of the couple's daughter Mila and refers to her as \"our daughter\".",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 822.0,
+     "quote": "she's our daughter not mine",
+     "image": "out/evidence/F02_0_t842.png",
+     "caption_frame_t": 842.0,
+     "caption_match": 0.93
+    },
+    {
+     "type": "video",
+     "t": 1649.0,
+     "quote": "and of course I will take Mila with me to secure her future",
+     "image": "out/evidence/F02_1_t1654.png",
+     "caption_frame_t": 1654.0,
+     "caption_match": 0.97
+    }
+   ],
+   "basis": "transcript"
+  },
+  {
+   "id": "F03",
+   "topic": "Phone ownership",
+   "claim": "The screenshots are of a Messenger account whose owner both correspondents address as \"Ира\" (Ira); her messages are the accent-coloured right-hand bubbles.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 58,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F03_0_IMG_8071.png",
+     "source_file": "IMG_8071.PNG",
+     "crop_box": [
+      0,
+      548,
+      1320,
+      1700
+     ],
+     "text": "Ира!!! Нельзя так себя доводить!",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    },
+    {
+     "type": "msg_olena",
+     "seq": 2,
+     "image": "out/evidence/F03_1_IMG_8038.png",
+     "source_file": "IMG_8038.PNG",
+     "crop_box": [
+      0,
+      2056,
+      1320,
+      2422
+     ],
+     "text": "Ира, спуститься к Миле, быстрее",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Olena Kryuchenko"
+    }
+   ],
+   "basis": "in-thread address + bubble colour map"
+  },
+  {
+   "id": "F04",
+   "topic": "Violence",
+   "claim": "On the recording the 127 Hz speaker (Travis) states he was struck multiple times that day and spat at.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 31.4,
+     "quote": "I still want to get down to the number of how many times you hit me today. It's like, was it just three times or 35 times?",
+     "image": "out/evidence/F04_0_t36.png",
+     "caption_frame_t": 36.4,
+     "caption_match": 0.95
+    },
+    {
+     "type": "video",
+     "t": 43.2,
+     "quote": "How about spitting in my face?",
+     "image": "out/evidence/F04_1_t54.png",
+     "caption_frame_t": 54.2,
+     "caption_match": 0.76
+    }
+   ],
+   "basis": "F0 96–110 Hz across the passage, turn confidence 0.90 and 1.00"
+  },
+  {
+   "id": "F05",
+   "topic": "Violence",
+   "claim": "The 226 Hz speaker (Ira) does not deny it and answers that he deserved more. This line is in the audio only: the recording's own on screen caption skips it.",
+   "evidence": [
+    {
+     "type": "pitch",
+     "note": "pitch plot, 41.5 s to 42.9 s, measured 210 to 270 Hz",
+     "image": "out/evidence/F04_pitch.png"
+    }
+   ],
+   "basis": "Whisper transcript plus F0 measurement of 210 to 270 Hz, which is the 226 Hz speaker's range. Turn confidence 0.67. The captioning application printed no text for this window, so the line rests on the audio alone and should be confirmed by listening to 41.5 s to 42.9 s."
+  },
+  {
+   "id": "F06",
+   "topic": "Violence",
+   "claim": "Two days later Katerina Verguelis asks Ira, in writing, what she hit him with and whether he has bruises.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 9,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F06_0_IMG_8065.png",
+     "source_file": "IMG_8065.PNG",
+     "crop_box": [
+      0,
+      1319,
+      1320,
+      1791
+     ],
+     "text": "Чето я не вижу на нем синяков, что ты там ему залепила?",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F07",
+   "topic": "Violence",
+   "claim": "Katerina states that he is afraid of Ira, then adds \"or afraid of the camera\".",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 11,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F07_0_IMG_8065.png",
+     "source_file": "IMG_8065.PNG",
+     "crop_box": [
+      0,
+      1319,
+      1320,
+      1791
+     ],
+     "text": "Он тебя боится кстати.",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    },
+    {
+     "type": "msg",
+     "seq": 13,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F07_1_IMG_8065.png",
+     "source_file": "IMG_8065.PNG",
+     "crop_box": [
+      0,
+      1983,
+      1320,
+      2148
+     ],
+     "text": "Ну или камеры боится",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F08",
+   "topic": "Money",
+   "claim": "Ira demands payment. The figures visible in the recording's own caption are $3,500, a ticket at $1,600, and a refusal of $3,000.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 552.0,
+     "quote": "what for you need three thousand five hundred right now that I'm asking for",
+     "image": "out/evidence/F08_0_t569.png",
+     "caption_frame_t": 569.0,
+     "caption_match": 0.53
+    },
+    {
+     "type": "video",
+     "t": 2540.0,
+     "quote": "buy me a ticket it's 1,600 and schedule a financial plan for covering that credit card",
+     "image": "out/evidence/F08_1_t2554.png",
+     "caption_frame_t": 2554.0,
+     "caption_match": 0.9
+    },
+    {
+     "type": "video",
+     "t": 1240.0,
+     "quote": "You're not getting $3,000. You're paying me back the money I spent.",
+     "image": "out/evidence/F08_2_t1245.png",
+     "caption_frame_t": 1245.0,
+     "caption_match": 0.92
+    }
+   ],
+   "basis": "all three figures appear in the on screen caption as well as in the audio transcript"
+  },
+  {
+   "id": "F08b",
+   "topic": "Money",
+   "claim": "A fourth figure, four thousand dollars, is transcribed from the audio at two points but is NOT corroborated by the recording's own caption, which renders the same phrase three different ways. It should be confirmed by listening before being relied on.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 70.5,
+     "quote": "You said if that's what you want Travis, four thousand is not a big thing to cover",
+     "image": "out/evidence/F08b_0_t75.png",
+     "caption_frame_t": 75.5,
+     "caption_match": 0.97
+    }
+   ],
+   "basis": "Whisper transcribes 'four thousand' at 70.5 s and again at 795.9 s. The captioning application prints 'for thousands' at 81 s, 'for sales' at 194 s and 'for cells' at 801 s for the same phrase. Neither rendering by the application is meaningful English, and the audio reading fits the surrounding figures, but the corroboration that every other figure in this dossier has is missing here."
+  },
+  {
+   "id": "F09",
+   "topic": "Money",
+   "claim": "Ira asserts he holds $8,000; he disputes it and itemises $1,000 sent to Turkey, $1,200 to a credit card and $500 in cash.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 76.4,
+     "quote": "you have the money you do have the money ... You have eight thousand dollars",
+     "image": "out/evidence/F09_0_t81.png",
+     "caption_frame_t": 81.4,
+     "caption_match": 0.93
+    },
+    {
+     "type": "video",
+     "t": 86.1,
+     "quote": "you said that we sent a thousand to Turkey, one thousand two hundred to the credit card, I gave you 500 in cash",
+     "image": "out/evidence/F09_1_t97.png",
+     "caption_frame_t": 97.1,
+     "caption_match": 0.76
+    }
+   ],
+   "basis": "transcript"
+  },
+  {
+   "id": "F09b",
+   "topic": "Money",
+   "claim": "He states he sent $1,000 a couple of days before the recording and $500 in cash on the day of it.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 725.0,
+     "quote": "I sent you $1,000 a couple of days ago. And then I sent you $500 in cash",
+     "image": "out/evidence/F09b_0_t733.png",
+     "caption_frame_t": 733.0,
+     "caption_match": 0.94
+    },
+    {
+     "type": "video",
+     "t": 695.0,
+     "quote": "I gave you $500 in cash",
+     "image": "out/evidence/F09b_1_t715.png",
+     "caption_frame_t": 715.0,
+     "caption_match": 0.95
+    }
+   ],
+   "basis": "both figures appear in the on screen caption"
+  },
+  {
+   "id": "F10",
+   "topic": "Money",
+   "claim": "He refuses to transfer the sums demanded and points her to legal remedies.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 541.0,
+     "quote": "you do have other tools that you could sue me",
+     "image": "out/evidence/F10_0_t549.png",
+     "caption_frame_t": 549.0,
+     "caption_match": 0.9
+    },
+    {
+     "type": "video",
+     "t": 1104.0,
+     "quote": "you have all the legal means to freeze my account",
+     "image": "out/evidence/F10_1_t1115.png",
+     "caption_frame_t": 1115.0,
+     "caption_match": 0.93
+    },
+    {
+     "type": "video",
+     "t": 1395.0,
+     "quote": "it's not going to happen",
+     "image": "out/evidence/F10_2_t1400.png",
+     "caption_frame_t": 1400.0,
+     "caption_match": 1.0
+    }
+   ],
+   "basis": "transcript"
+  },
+  {
+   "id": "F11",
+   "topic": "Money",
+   "claim": "He states the money is expected from a French company on the 15th.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 552.0,
+     "quote": "you said you know you're going to get this money from French company on 15, right",
+     "image": "out/evidence/F11_0_t566.png",
+     "caption_frame_t": 566.0,
+     "caption_match": 0.95
+    }
+   ],
+   "basis": "transcript"
+  },
+  {
+   "id": "F12",
+   "topic": "Property",
+   "claim": "Two properties in the United States are discussed; he offers to sign them over on the spot.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 1123.0,
+     "quote": "you have rights over the two properties in the U.S.",
+     "image": "out/evidence/F12_0_t1134.png",
+     "caption_frame_t": 1134.0,
+     "caption_match": 0.98
+    },
+    {
+     "type": "video",
+     "t": 1134.0,
+     "quote": "I will sign a piece of paper right now saying that I hand over the properties",
+     "image": "out/evidence/F12_1_t1139.png",
+     "caption_frame_t": 1139.0,
+     "caption_match": 0.95
+    }
+   ],
+   "basis": "transcript"
+  },
+  {
+   "id": "F13a",
+   "topic": "Child",
+   "claim": "A debt of thirty thousand dollars already incurred at the daughter's school is put to him, against an offer of thirty dollars.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 192.0,
+     "quote": "you want to pay $30 and that's 30,000 in debts for that you already made at her school",
+     "image": "out/evidence/F13a_0_t197.png",
+     "caption_frame_t": 197.0,
+     "caption_match": 0.97
+    }
+   ],
+   "basis": "on screen caption at 194 s"
+  },
+  {
+   "id": "F13",
+   "topic": "Child",
+   "claim": "The daughter Mila has school places in Oregon and in Turkey; his stated plan is a payment plan with the current school, with Turkey as the third option.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 1444.0,
+     "quote": "she's accepted in school in Oregon, she's accepted in school in Turkey",
+     "image": "out/evidence/F13_0_t1449.png",
+     "caption_frame_t": 1449.0,
+     "caption_match": 0.93
+    },
+    {
+     "type": "video",
+     "t": 2080.0,
+     "quote": "my plan A is to communicate with the ASB, set up a payment plan and get her able to finish off the year ... and if all three fail then we have Turkey lined up",
+     "image": "out/evidence/F13_1_t2088.png",
+     "caption_frame_t": 2088.0,
+     "caption_match": 0.88
+    }
+   ],
+   "basis": "transcript"
+  },
+  {
+   "id": "F14",
+   "topic": "Child",
+   "claim": "In the Messenger thread Ira says she would take the child but has neither money nor work, and no car to drive her to school.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 18,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F14_0_IMG_8066.png",
+     "source_file": "IMG_8066.PNG",
+     "crop_box": [
+      0,
+      599,
+      1320,
+      1256
+     ],
+     "text": "Я только не знаю что с малой... я бы её щабраль но ц меня нет ни денег ни работы",
+     "side": "outgoing",
+     "side_basis": "bubble-colour map",
+     "speaker": "Ira (phone owner)"
+    },
+    {
+     "type": "msg",
+     "seq": 24,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F14_1_IMG_8066.png",
+     "source_file": "IMG_8066.PNG",
+     "crop_box": [
+      0,
+      1523,
+      1320,
+      2114
+     ],
+     "text": "Машины даже нет её в школу возить",
+     "side": "outgoing",
+     "side_basis": "bubble-colour map",
+     "speaker": "Ira (phone owner)"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F15",
+   "topic": "Child",
+   "claim": "Katerina advises Ira to take the child and not let him near her.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 21,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F15_0_IMG_8066.png",
+     "source_file": "IMG_8066.PNG",
+     "crop_box": [
+      0,
+      1016,
+      1320,
+      1717
+     ],
+     "text": "Думаешь он с ней справится без тебя? Нее, ты что, забирай себе, и к нему не подпускай ее",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F16",
+   "topic": "Legal",
+   "claim": "Katerina advises both to travel to the United States and formalise divorce and child support there, and states the position as \"no child support, no Mila\".",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 44,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F16_0_IMG_8070.png",
+     "source_file": "IMG_8070.PNG",
+     "crop_box": [
+      0,
+      345,
+      1320,
+      691
+     ],
+     "text": "Тогда едьте оба в штаты и оформите там развод и алименты. Чегойто ты должна одна уезжать а он будет молодец огурец в барселоне?",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    },
+    {
+     "type": "msg",
+     "seq": 34,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F16_1_IMG_8069.png",
+     "source_file": "IMG_8069.PNG",
+     "crop_box": [
+      0,
+      345,
+      1320,
+      553
+     ],
+     "text": "Так что оч просто- нет алиментов- нет миы",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F17",
+   "topic": "Legal",
+   "claim": "Ira replies that support cannot be enforced from another country and that she does not count on it.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 29,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F17_0_IMG_8067.png",
+     "source_file": "IMG_8067.PNG",
+     "crop_box": [
+      0,
+      345,
+      1320,
+      673
+     ],
+     "text": "Из другой страны\nневозможно взыскать",
+     "side": "outgoing",
+     "side_basis": "bubble-colour map",
+     "speaker": "Ira (phone owner)"
+    },
+    {
+     "type": "msg",
+     "seq": 30,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F17_1_IMG_8067.png",
+     "source_file": "IMG_8067.PNG",
+     "crop_box": [
+      0,
+      345,
+      1320,
+      673
+     ],
+     "text": "Я даже не надеюсь на это",
+     "side": "outgoing",
+     "side_basis": "bubble-colour map",
+     "speaker": "Ira (phone owner)"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F18",
+   "topic": "Departure",
+   "claim": "Ira states she forced the credit card to be paid in order to buy herself a ticket, and will buy it for that Saturday.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 7,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F18_0_IMG_8064.png",
+     "source_file": "IMG_8064.PNG",
+     "crop_box": [
+      0,
+      438,
+      1320,
+      921
+     ],
+     "text": "Заставила поинстами заплатить кредитку чтоб на жти деньги купить себе билет. как только они появятся ба кредитке сразу куплю",
+     "side": "outgoing",
+     "side_basis": "bubble-colour map",
+     "speaker": "Ira (phone owner)"
+    },
+    {
+     "type": "msg",
+     "seq": 8,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F18_1_IMG_8064.png",
+     "source_file": "IMG_8064.PNG",
+     "crop_box": [
+      0,
+      438,
+      1320,
+      921
+     ],
+     "text": "На эту субботу",
+     "side": "outgoing",
+     "side_basis": "bubble-colour map",
+     "speaker": "Ira (phone owner)"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F19",
+   "topic": "Departure",
+   "claim": "On the recording Ira states she is staying only until she is paid, and that he will shortly be a single father.",
+   "evidence": [
+    {
+     "type": "video",
+     "t": 2244.0,
+     "quote": "Pay me back. I'm not leaving until you pay it all.",
+     "image": "out/evidence/F19_0_t2267.png",
+     "caption_frame_t": 2267.0,
+     "caption_match": 0.97
+    },
+    {
+     "type": "video",
+     "t": 2187.0,
+     "quote": "you're going to be a single dad very soon",
+     "image": "out/evidence/F19_1_t2195.png",
+     "caption_frame_t": 2195.0,
+     "caption_match": 0.94
+    }
+   ],
+   "basis": "transcript"
+  },
+  {
+   "id": "F20",
+   "topic": "Forwarding",
+   "claim": "Ira forwards Travis's English-language messages into the Katerina thread, where they are mocked.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 791,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F20_0_IMG_8178.png",
+     "source_file": "IMG_8178.PNG",
+     "crop_box": [
+      0,
+      566,
+      1320,
+      1351
+     ],
+     "text": "Ох как запел то",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot showing the forwarded message card"
+  }
+ ]
+}

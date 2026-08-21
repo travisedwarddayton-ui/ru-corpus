@@ -1,0 +1,8 @@
+=== PRE-SWAP STATE ===
+22698 MiB, 1386 MiB
+  :8000 -> "id":"qwen3-30b"
+  :8001 -> down
+  :8002 -> down
+pid, used_gpu_memory [MiB]
+2680435, 608 MiB
+2681350, 21980 MiB

@@ -1,0 +1,30 @@
+model loaded in 2.4s
+detected lang=en p=0.81 duration=2750s
+  seg    0  t=    4.9s  elapsed=   6.7s  rt=0.73x
+  seg   25  t=   87.9s  elapsed=  24.0s  rt=3.67x
+  seg   50  t=  251.2s  elapsed=  60.9s  rt=4.13x
+  seg   75  t=  413.5s  elapsed= 106.1s  rt=3.90x
+  seg  100  t=  453.3s  elapsed= 116.8s  rt=3.88x
+  seg  125  t=  505.3s  elapsed= 134.6s  rt=3.75x
+  seg  150  t=  590.3s  elapsed= 160.7s  rt=3.67x
+  seg  175  t=  732.0s  elapsed= 198.4s  rt=3.69x
+  seg  200  t=  905.9s  elapsed= 238.0s  rt=3.81x
+  seg  225  t= 1032.9s  elapsed= 268.5s  rt=3.85x
+  seg  250  t= 1160.3s  elapsed= 304.0s  rt=3.82x
+  seg  275  t= 1263.0s  elapsed= 330.8s  rt=3.82x
+  seg  300  t= 1335.1s  elapsed= 354.4s  rt=3.77x
+  seg  325  t= 1389.2s  elapsed= 375.5s  rt=3.70x
+  seg  350  t= 1519.0s  elapsed= 399.1s  rt=3.81x
+  seg  375  t= 1672.7s  elapsed= 441.5s  rt=3.79x
+  seg  400  t= 1887.5s  elapsed= 472.2s  rt=4.00x
+  seg  425  t= 1967.9s  elapsed= 504.9s  rt=3.90x
+  seg  450  t= 2049.1s  elapsed= 525.6s  rt=3.90x
+  seg  475  t= 2130.4s  elapsed= 552.1s  rt=3.86x
+  seg  500  t= 2187.1s  elapsed= 573.2s  rt=3.82x
+  seg  525  t= 2262.2s  elapsed= 592.0s  rt=3.82x
+  seg  550  t= 2418.6s  elapsed= 621.1s  rt=3.89x
+  seg  575  t= 2583.4s  elapsed= 673.2s  rt=3.84x
+  seg  600  t= 2641.9s  elapsed= 692.6s  rt=3.81x
+  seg  625  t= 2677.2s  elapsed= 704.0s  rt=3.80x
+  seg  650  t= 2739.7s  elapsed= 724.0s  rt=3.78x
+DONE 658 segments in 724s -> /mnt/projects/dev/ru-corpus/work/video/transcript.json
