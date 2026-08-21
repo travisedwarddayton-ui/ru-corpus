@@ -1,0 +1,13 @@
+1174 rows, 0 already tagged, 1174 to do
+  batch 10/118  rows 100  65s
+  batch 20/118  rows 200  114s
+  batch 30/118  rows 300  169s
+  batch 40/118  rows 400  226s
+  batch 50/118  rows 500  274s
+  batch 60/118  rows 597  329s
+  batch 70/118  rows 696  368s
+  batch 80/118  rows 796  408s
+  batch 90/118  rows 896  456s
+  batch 100/118  rows 996  497s
+  batch 110/118  rows 1096  542s
+tagged 1170 rows in 577s; table now 1170 rows

@@ -454,6 +454,151 @@
     }
    ],
    "basis": "screenshot"
+  },
+  {
+   "id": "F25",
+   "topic": "Evidence",
+   "claim": "Katerina describes the recording to Irene as about 40 minutes long with six excised sections, speculates the cuts are where Travis speaks, and in the same message advises Irene not to let him communicate with Mila until he pays the debts and signs all the houses over to her.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 554,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot. Note the file analysed for this dossier is 45 min 49 s and is itself a re-encode, so the file Katerina describes may not be the same file."
+  },
+  {
+   "id": "F26",
+   "topic": "Evidence",
+   "claim": "Katerina states she obtained the recording file, having worked out how to download it, and that it arrived with its original filename. She adds that it carries no proof Irene knew she was being recorded.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 384,
+     "thread": "Katerina Verguelis"
+    },
+    {
+     "type": "msg",
+     "seq": 562,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F27",
+   "topic": "Child removal",
+   "claim": "Katerina instructs Irene to say nothing to Travis until she has arrived in Oregon, and then to wait a further two or three days before making contact.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 740,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F28",
+   "topic": "Child removal",
+   "claim": "Katerina tells Irene to arrange things so that Travis cannot take her or Mila by force from the airport.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 523,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F29",
+   "topic": "Child removal",
+   "claim": "A later screenshot in the same thread reproduces a message from Travis stating that he does not know where his daughter is and that this makes it a legal matter.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 463,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot of a forwarded message, timestamps 9:22 and 9:33 visible on the card"
+  },
+  {
+   "id": "F30",
+   "topic": "Child removal",
+   "claim": "Irene writes to Katerina that with a case like this he really will take Mila from her.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 607,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F31",
+   "topic": "Police",
+   "claim": "Irene writes that her mother says they undressed her and examined her whole body, and separately that she remembers nothing at all.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 590,
+     "thread": "Katerina Verguelis"
+    },
+    {
+     "type": "msg",
+     "seq": 592,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F32",
+   "topic": "Police",
+   "claim": "Irene states her own theory of the police and medical call: that it was done to build a case that she is of unsound mind, for the divorce.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 623,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F33",
+   "topic": "Legal",
+   "claim": "Irene refers to having once been a witness in a court case defending Travis's reputation, and Katerina refers to Irene having given testimony so that he would be granted amnesty.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 642,
+     "thread": "Katerina Verguelis"
+    },
+    {
+     "type": "msg",
+     "seq": 768,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot. A prior proceeding is not in the existing divorce file."
+  },
+  {
+   "id": "F34",
+   "topic": "Evidence",
+   "claim": "Katerina suggests a third party check both phones for tracking software, saying he could find them by geolocation even with the phones switched off.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 565,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
   }
  ]
 }

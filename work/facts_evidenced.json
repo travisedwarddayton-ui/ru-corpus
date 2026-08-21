@@ -794,6 +794,307 @@
     }
    ],
    "basis": "screenshot"
+  },
+  {
+   "id": "F25",
+   "topic": "Evidence",
+   "claim": "Katerina describes the recording to Irene as about 40 minutes long with six excised sections, speculates the cuts are where Travis speaks, and in the same message advises Irene not to let him communicate with Mila until he pays the debts and signs all the houses over to her.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 554,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F25_0_IMG_8113.png",
+     "source_file": "IMG_8113.PNG",
+     "crop_box": [
+      0,
+      709,
+      1320,
+      1861
+     ],
+     "text": "Да, там где-то минут 40, с бю вырезанными кусками(очевидно где он говорит? Или что-то что выставит его как-то не так). Все или не все -в итоге решишь ты а не он, потому что он очень скоро приползет когда его наперсточek в который влазит эмоциональная капасити чуток освободится и он быстро поймёт что такое настоящая жизнь без тебя. Но захочешь ли ты вот такое , у меня даже слов нет - кусок человека? Я",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot. Note the file analysed for this dossier is 45 min 49 s and is itself a re-encode, so the file Katerina describes may not be the same file."
+  },
+  {
+   "id": "F26",
+   "topic": "Evidence",
+   "claim": "Katerina states she obtained the recording file, having worked out how to download it, and that it arrived with its original filename. She adds that it carries no proof Irene knew she was being recorded.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 384,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F26_0_IMG_8116.png",
+     "source_file": "IMG_8116.PNG",
+     "crop_box": [
+      0,
+      2130,
+      1320,
+      2600
+     ],
+     "text": "Ирочка, дорогая, никаких ему писем. Мне удалось порыться с чатом джпт и я нашла как скачать этот файл на который он тебя записал. Файл скачался мне с оригинальным названием, как он у него на компе был.",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    },
+    {
+     "type": "msg",
+     "seq": 562,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F26_1_IMG_8114.png",
+     "source_file": "IMG_8114.PNG",
+     "crop_box": [
+      0,
+      1016,
+      1320,
+      1904
+     ],
+     "text": "Говна кусок, он запрещает тебе увозить Милу?! Кстати насчет аудио -оно 6 раз edited, и на нем нет доказательств что ты знала что тебя записали, ты об этом ничего не знала!!!!",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F27",
+   "topic": "Child removal",
+   "claim": "Katerina instructs Irene to say nothing to Travis until she has arrived in Oregon, and then to wait a further two or three days before making contact.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 740,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F27_0_IMG_8135.png",
+     "source_file": "IMG_8135.PNG",
+     "crop_box": [
+      0,
+      1870,
+      1320,
+      2524
+     ],
+     "text": "Ни звука ему пока на приедешь в Орегон, и там тоже подождать хотя бы дня два три",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F28",
+   "topic": "Child removal",
+   "claim": "Katerina tells Irene to arrange things so that Travis cannot take her or Mila by force from the airport.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 523,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F28_0_IMG_8117.png",
+     "source_file": "IMG_8117.PNG",
+     "crop_box": [
+      0,
+      1016,
+      1320,
+      2168
+     ],
+     "text": "Ирочка придумай что нибудь что-бы он не мог увезти тебя или милу силой из аэропорта!!!!",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F29",
+   "topic": "Child removal",
+   "claim": "A later screenshot in the same thread reproduces a message from Travis stating that he does not know where his daughter is and that this makes it a legal matter.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 463,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F29_0_IMG_8133.png",
+     "source_file": "IMG_8133.PNG",
+     "crop_box": [
+      0,
+      777,
+      1320,
+      1724
+     ],
+     "text": "I need some information. The best source is you and the police. Because I don't know where my daughter is, it makes it a legal matter.",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot of a forwarded message, timestamps 9:22 and 9:33 visible on the card"
+  },
+  {
+   "id": "F30",
+   "topic": "Child removal",
+   "claim": "Irene writes to Katerina that with a case like this he really will take Mila from her.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 607,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F30_0_IMG_8171.png",
+     "source_file": "IMG_8171.PNG",
+     "crop_box": [
+      0,
+      1492,
+      1320,
+      1763
+     ],
+     "text": "Катя он реально у меня милу звберет с таким кейсом",
+     "side": "outgoing",
+     "side_basis": "bubble-colour map",
+     "speaker": "Ira (phone owner)"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F31",
+   "topic": "Police",
+   "claim": "Irene writes that her mother says they undressed her and examined her whole body, and separately that she remembers nothing at all.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 590,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F31_0_IMG_8169.png",
+     "source_file": "IMG_8169.PNG",
+     "crop_box": [
+      0,
+      426,
+      1320,
+      937
+     ],
+     "text": "Мама говорит они меня разделять и все тело моё рассматривали",
+     "side": "outgoing",
+     "side_basis": "bubble-colour map",
+     "speaker": "Ira (phone owner)"
+    },
+    {
+     "type": "msg",
+     "seq": 592,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F31_1_IMG_8169.png",
+     "source_file": "IMG_8169.PNG",
+     "crop_box": [
+      0,
+      426,
+      1320,
+      1342
+     ],
+     "text": "Катя! я не помню НИЧЕГО!",
+     "side": "outgoing",
+     "side_basis": "bubble-colour map",
+     "speaker": "Ira (phone owner)"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F32",
+   "topic": "Police",
+   "claim": "Irene states her own theory of the police and medical call: that it was done to build a case that she is of unsound mind, for the divorce.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 623,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F32_0_IMG_8173.png",
+     "source_file": "IMG_8173.PNG",
+     "crop_box": [
+      0,
+      345,
+      1320,
+      1471
+     ],
+     "text": "И он делал это со мной только по одной причине...собрать кейс про невскняесую меня для развода",
+     "side": "outgoing",
+     "side_basis": "bubble-colour map",
+     "speaker": "Ira (phone owner)"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F33",
+   "topic": "Legal",
+   "claim": "Irene refers to having once been a witness in a court case defending Travis's reputation, and Katerina refers to Irene having given testimony so that he would be granted amnesty.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 642,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F33_0_IMG_8175.png",
+     "source_file": "IMG_8175.PNG",
+     "crop_box": [
+      0,
+      345,
+      1320,
+      1471
+     ],
+     "text": "здоровье.Я только сейчас услышала твоё \"ты 50 летняя женщина\" Ты сказал это неделю назад Я услышала это сегодня. Но слава богу что услышала. Когда то я была свидетелем в счеловбеляя твою репутацию Я давала показания о том что ты порядочный человек неспособный на преступление что у тебя семья ты добрый и порядочный Я брала ответственность на себя за тебя. И я ни разу не изменила своему слову за 15 лет Я ни разу не предала и не оставила тебя. Тем более не подставила. Никогда из за обиды на тебя я не",
+     "side": "outgoing",
+     "side_basis": "bubble-colour map",
+     "speaker": "Ira (phone owner)"
+    },
+    {
+     "type": "msg",
+     "seq": 768,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F33_1_IMG_8163.png",
+     "source_file": "IMG_8163.PNG",
+     "crop_box": [
+      0,
+      955,
+      1320,
+      1765
+     ],
+     "text": "Боже я как подумаю что ты в суде стояла и давала показания что-б ему амнистию дали, а он тебя довел до того что у тебя бред начался и ты головой о стену билась а потом сознание потеряла? у меня аж глаз дергается.",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot. A prior proceeding is not in the existing divorce file."
+  },
+  {
+   "id": "F34",
+   "topic": "Evidence",
+   "claim": "Katerina suggests a third party check both phones for tracking software, saying he could find them by geolocation even with the phones switched off.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 565,
+     "thread": "Katerina Verguelis",
+     "image": "out/evidence/F34_0_IMG_8118.png",
+     "source_file": "IMG_8118.PNG",
+     "crop_box": [
+      0,
+      1016,
+      1320,
+      1831
+     ],
+     "text": "Пусть Влад проверит оба ваших телефона. Даже если их выключить он может найти вас по геолокации если там установлены такая программа!!",
+     "side": "incoming",
+     "side_basis": "bubble-colour map",
+     "speaker": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
   }
  ]
 }

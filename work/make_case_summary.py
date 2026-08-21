@@ -170,6 +170,8 @@ S.extend(box("Timing point for counsel to resolve", [
     "the same week and appear not to have been considered together.",
     "The existing file already carries its own warning of voidable transfer exposure on the "
     "property release, against Capital One arrears, WGU and ASB tuition.",
+    "The respondent was being advised, in writing, in the same period, not to let the client "
+    "communicate with the child until he pays the debts AND signs all the houses over to her. Exhibit F25. Counsel should read that alongside the 20 August release.",
 ]))
 
 A(P("3. The client's statement", H2))
@@ -248,6 +250,84 @@ S.extend(box("What follows from section 5", [
     "The client should be asked for his own account of this night as well, since the material only "
     "carries the other side's version of it.",
 ]))
+
+A(P("5b. The child appears to have been taken to Oregon, and it looks planned", H2))
+A(P("This is the most consequential thing in the material and it is not in the existing file "
+    "at all. The sequence below is in the respondent's own thread, in her friend's words, and "
+    "then in the client's own forwarded message.", BODY))
+A(Spacer(1, 2 * mm))
+A(table([
+    ["Order", "What is written", "Exhibit"],
+    ["Before departure", "Katerina: \"Irochka, think of something so that he cannot take you or "
+                         "Mila by force from the airport!!!!\"", "F28"],
+    ["Before departure", "Katerina: \"No contact with him, no letters, do you hear??\" and "
+                         "\"Do not buy internet so there is no temptation to write to him!\"", "F22"],
+    ["On the move", "Katerina: \"**Not a sound to him until you arrive in Oregon**, and there too "
+                    "wait at least two or three days.\"", "F27"],
+    ["Standing advice", "Katerina: \"In your place I would not let him communicate with Mila "
+                        "either, until he pays off the debts and signs all the houses over to you.\"",
+     "F25"],
+    ["After", "The client's own message, reproduced in her thread: \"I need some information. The "
+              "best source is you and the police. **Because I do not know where my daughter is, "
+              "it makes it a legal matter.**\"", "F29"],
+    ["Her own view", "Irene to Katerina: \"Katya, with a case like this he really will take Mila "
+                     "from me.\"", "F30"],
+], [30 * mm, 124 * mm, 16 * mm]))
+S.extend(box("What follows from section 5b", [
+    "Counsel should establish immediately where the child is, on what date she left Spain, on "
+    "what document, and whether the client consented in writing to the removal.",
+    "The child was habitually resident in Catalonia and the client holds parental responsibility. "
+    "Whether the removal was lawful is counsel's question, not ours, but the timing matters and it "
+    "is time sensitive.",
+    "The advice to stay silent until arrival, and then for a further two or three days, and the "
+    "concern about the airport, all pre-date the client's message saying he does not know where "
+    "his daughter is.",
+    "The same adviser links restoring contact to payment of debts and transfer of the houses. That "
+    "is exhibit F25 and it sits four days from the 20 August property release.",
+]))
+
+A(P("5c. The recording is already in the other side's hands and already under attack", H2))
+A(P("Counsel should not assume the recording is a surprise the client is holding. The respondent "
+    "and her friend have it, have listened to it, and have prepared a line of attack on it in "
+    "writing.", BODY))
+A(Spacer(1, 2 * mm))
+A(table([
+    ["What is written", "Exhibit"],
+    ["Katerina: \"I managed to dig through the ChatGPT chat and I found how to download this file "
+     "he recorded you on. The file downloaded with its original name, as it was.\"", "F26"],
+    ["Katerina: \"By the way about the audio, it was edited 6 times, and there is no proof on it "
+     "that you knew you were being recorded.\"", "F26"],
+    ["Katerina: \"Yes, it is about 40 minutes, with 6 cut out pieces, obviously where he speaks, "
+     "or something that would show him in a bad light.\"", "F25"],
+    ["Irene: \"He was recording all of this on his phone.\"", "F26"],
+    ["Katerina suggests a third party check both phones for tracking software, saying he could "
+     "find them by geolocation even switched off.", "F34"],
+], [154 * mm, 16 * mm], header_colour=WARN))
+S.extend(box("Integrity point the client must deal with now", [
+    "Two allegations are on the table: that the audio was edited, and that the respondent did not "
+    "know she was being recorded.",
+    "The file analysed for this summary is 45 minutes 49 seconds and its container carries a "
+    "re-encode stamp, not an original capture stamp. It was retrieved from a Google Photos shared "
+    "album. That is not the same thing as the original file off the device.",
+    "The client should locate and preserve the ORIGINAL file on the original device, untouched, "
+    "along with its file dates, and give counsel the whole thing rather than any export of it. If "
+    "any portion was ever trimmed or shared in trimmed form, counsel needs to know before the "
+    "other side says so.",
+    "On the second allegation, the respondent's own friend writes \"he will record everything\", "
+    "which goes to what the respondent knew and when. Exhibit F22.",
+]))
+
+A(P("5d. A prior court proceeding is referred to and is not in the file", H2))
+for b in bullets([
+    "Irene: \"Once I was a witness in a court case defending your reputation.\" F33.",
+    "Katerina: \"When I think that you stood in court and gave testimony so that he would be "
+    "granted amnesty, and he drove you to the point where you began having delirium and you hit "
+    "your head against...\" F33.",
+    "Neither the proceeding nor its outcome appears anywhere in the existing dissolution file. "
+    "Counsel should ask the client what this refers to before the other side raises it.",
+]):
+    A(b)
+A(Spacer(1, 3 * mm))
 
 A(P("6. Chronology", H2))
 A(P("The material carries no calendar dates except one the respondent typed herself. Everything "
@@ -400,8 +480,10 @@ A(table([
                       "confidence score", "corpus/MANIFEST.json"],
     ["Message corpus", "828 unique messages, deduplicated across overlapping screenshots, each "
                        "carrying every screenshot it appeared in", "corpus/MANIFEST.json"],
-    ["Dossier", "21 pages. Each claim printed beside the crop of the screenshot or the frame of the "
+    ["Dossier", "26 pages. Each claim printed beside the crop of the screenshot or the frame of the "
                 "recording it rests on", "out/Dossier_2026-08-21.pdf"],
+    ["Database", "LanceDB database IreneDivorce in the Deathstar-Lakehouse: the 129 screenshots with their bytes and hashes, 2 990 OCR lines with boxes and measured sides, 828 messages, 658 transcript segments, 519 speaker turns, 1 113 4096-dimensional embeddings and 1 170 derived tags",
+     "lance/IreneDivorce, per table row counts in corpus/MANIFEST.json"],
 ], [24 * mm, 78 * mm, 68 * mm]))
 A(Spacer(1, 3 * mm))
 A(P("Method, in case authenticity is challenged", H3))
@@ -419,6 +501,7 @@ for b in bullets([
     "the passage that matters.",
     "The original zip archive, the original video file and the unmodified screenshots are all "
     "retained and should not be deleted, re-saved or re-exported.",
+    "Findings were not gathered by reading for what supported a theory. Every message and every turn was passed once through a local model against a fixed list of categories, so a category with nothing in it means nothing was found, not that nobody looked. Those labels are an index only. Nothing in this summary rests on a label; every quoted line was read back off the screenshot.",
 ]):
     A(b)
 

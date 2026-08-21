@@ -59,12 +59,16 @@
    "bytes": 26913
   },
   "out/Dossier_2026-08-21.pdf": {
-   "sha256": "8852e11bb8dc8a486baf0110a87117010dcda5985d12409b167fc74577707884",
-   "bytes": 12668932
+   "sha256": "b5e5d28c3ee6639ae16641027b2d3fc493924a2074a1bf3ce5de68d8fa1022ce",
+   "bytes": 22633090
   },
   "out/Case_Summary_for_Counsel.pdf": {
-   "sha256": "d0dbe49996956c59f433632dd71f585c1d88c84da9b77b3c180bbd16b8ee0d4b",
-   "bytes": 65916
+   "sha256": "c2650ba95e0a8a609efac87e867d2f17554816600f7cca7be265a4b994c29db9",
+   "bytes": 71139
+  },
+  "corpus/corpus.db": {
+   "sha256": "4754cd01f2037914ff74d3908246489af33b2704de738551df3eadc40d67197d",
+   "bytes": 1003520
   }
  },
  "raw_screenshots": {
@@ -589,5 +593,24 @@
   "given": "2026-08-21",
   "status": "untested, recorded verbatim as given",
   "text": "On the night of the recording Irene punched me several times and spat in my face. The audio recording followed."
+ },
+ "lakehouse": {
+  "database": "IreneDivorce",
+  "path": "/mnt/projects/Deathstar-Lakehouse/lance/IreneDivorce",
+  "embedding_model": "qwen3-embedding-8b (Qwen3-Embedding-8B, local vLLM :8002)",
+  "embedding_dim": 4096,
+  "tagging_model": "qwen3-30b (local vLLM :8000)",
+  "tag_prompt_version": "v1-2026-08-22",
+  "tables": {
+   "derived_tags": 1170,
+   "embeddings": 1113,
+   "message_sources": 1316,
+   "messages": 828,
+   "ocr_lines": 2990,
+   "recording": 1,
+   "screenshots": 129,
+   "transcript_segments": 658,
+   "transcript_turns": 519
+  }
  }
 }

@@ -1,0 +1,1986 @@
+{
+ "questions": {
+  "assault_admission": "she admits hitting, slapping or striking him; bruises on him",
+  "assault_justify": "he deserved it, minimising or justifying violence against him",
+  "child_removal": "taking the daughter away, not letting the father see her, removing her from him",
+  "child_leverage_money": "linking child support or money to access to the child",
+  "relocation": "leaving the country with the child, moving to America, Oregon, Turkey",
+  "degradation": "calling him worthless, stupid, an idiot, a failure, disgusting",
+  "paternity_attack": "insulting him as a father, saying he does not deserve the child",
+  "threat_legal": "threatening court, lawyers, police, freezing accounts, suing",
+  "police_hospital": "police at the house, doctors, ambulance, hospital, psychiatric hold",
+  "medication": "pills, medication, sedatives, not remembering, blackout, unable to think",
+  "self_harm": "fear for her life or health, not wanting to live, suicidal thoughts",
+  "money_demand": "demanding money, a specific sum, credit card, a ticket",
+  "assets_hiding": "bankruptcy, hiding assets, selling the houses, the mortgage",
+  "evidence_coaching": "advice to stop writing, delete messages, he is recording everything",
+  "recruit_allies": "telling family and friends about him, turning people against him",
+  "surveillance": "cameras, recording, being filmed, being watched",
+  "alcohol": "drinking, alcohol, drunk",
+  "he_is_dangerous": "she says she is afraid of him or that he is dangerous",
+  "she_is_dangerous": "she is out of control, not answerable for herself, insane, unhinged",
+  "marriage_over": "the marriage is finished, divorce, separation, leaving him"
+ },
+ "results": {
+  "assault_admission": [
+   {
+    "score": 0.642,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.589,
+    "speaker": "Travis",
+    "locator": "recording 31.4s-38.3s",
+    "source_id": "turn-0007",
+    "source_table": "transcript_turns",
+    "text": "I I still want to get down to the number of how many times you hit me today. It's like, was it just three times or 35 times? I wish"
+   },
+   {
+    "score": 0.575,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.57,
+    "speaker": "Travis",
+    "locator": "recording 1652.2s-1654.4s",
+    "source_id": "turn-0319",
+    "source_table": "transcript_turns",
+    "text": "me to secure her"
+   },
+   {
+    "score": 0.569,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #176 (IMG_8068.PNG)",
+    "source_id": "kat-0138",
+    "source_table": "messages",
+    "text": "Забирай ее и к нему не подпускай"
+   },
+   {
+    "score": 0.551,
+    "speaker": "Irene",
+    "locator": "recording 1560.1s-1560.9s",
+    "source_id": "turn-0300",
+    "source_table": "transcript_turns",
+    "text": "the best for her"
+   },
+   {
+    "score": 0.55,
+    "speaker": "Irene",
+    "locator": "recording 1855.4s-1858.6s",
+    "source_id": "turn-0342",
+    "source_table": "transcript_turns",
+    "text": "he does it all not for her but for his daughter"
+   },
+   {
+    "score": 0.55,
+    "speaker": "Irene",
+    "locator": "recording 758.6s-759.7s",
+    "source_id": "turn-0142",
+    "source_table": "transcript_turns",
+    "text": "deserve her you don't deserve"
+   },
+   {
+    "score": 0.55,
+    "speaker": "Travis",
+    "locator": "recording 1997.9s-1998.9s",
+    "source_id": "turn-0367",
+    "source_table": "transcript_turns",
+    "text": "just told you no"
+   },
+   {
+    "score": 0.548,
+    "speaker": "Olena Kryuchenko",
+    "locator": "Olena Kryuchenko #8 (IMG_8039.PNG)",
+    "source_id": "ole-0008",
+    "source_table": "messages",
+    "text": "Нет, не виновата, не переживай"
+   },
+   {
+    "score": 0.547,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #282 (IMG_8100.PNG)",
+    "source_id": "kat-0426",
+    "source_table": "messages",
+    "text": "Прям не по мужски ниразу"
+   },
+   {
+    "score": 0.546,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #552 (IMG_8112.PNG)",
+    "source_id": "kat-0532",
+    "source_table": "messages",
+    "text": "Ыипв где я ору на него"
+   }
+  ],
+  "assault_justify": [
+   {
+    "score": 0.653,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.652,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #198 (IMG_8088.PNG)",
+    "source_id": "kat-0324",
+    "source_table": "messages",
+    "text": "Спесь сбить"
+   },
+   {
+    "score": 0.62,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #609 (IMG_8171.PNG)",
+    "source_id": "kat-0820",
+    "source_table": "messages",
+    "text": "Сволочь такая"
+   },
+   {
+    "score": 0.617,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.614,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #597 (IMG_8169.PNG)",
+    "source_id": "kat-0805",
+    "source_table": "messages",
+    "text": "Мила так кричала"
+   },
+   {
+    "score": 0.611,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #616 (IMG_8172.PNG)",
+    "source_id": "kat-0827",
+    "source_table": "messages",
+    "text": "Довёл собака поганая"
+   },
+   {
+    "score": 0.604,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #167 (IMG_8067.PNG)",
+    "source_id": "kat-0129",
+    "source_table": "messages",
+    "text": "Мне он противен"
+   },
+   {
+    "score": 0.599,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #282 (IMG_8100.PNG)",
+    "source_id": "kat-0426",
+    "source_table": "messages",
+    "text": "Прям не по мужски ниразу"
+   },
+   {
+    "score": 0.599,
+    "speaker": "Olena Kryuchenko",
+    "locator": "Olena Kryuchenko #3 (IMG_8038.PNG)",
+    "source_id": "ole-0003",
+    "source_table": "messages",
+    "text": "Ира, Мила кричит"
+   },
+   {
+    "score": 0.596,
+    "speaker": "Irene",
+    "locator": "recording 758.6s-759.7s",
+    "source_id": "turn-0142",
+    "source_table": "transcript_turns",
+    "text": "deserve her you don't deserve"
+   },
+   {
+    "score": 0.595,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #792 (IMG_8178.PNG)",
+    "source_id": "kat-0886",
+    "source_table": "messages",
+    "text": "Почитаем"
+   },
+   {
+    "score": 0.594,
+    "speaker": "Travis",
+    "locator": "recording 43.2s-50.0s",
+    "source_id": "turn-0011",
+    "source_table": "transcript_turns",
+    "text": "How about spitting in my face?"
+   }
+  ],
+  "child_removal": [
+   {
+    "score": 0.768,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.734,
+    "speaker": "Irene",
+    "locator": "recording 1886.7s-1890.2s",
+    "source_id": "turn-0350",
+    "source_table": "transcript_turns",
+    "text": "i have a child by the wrong man it takes"
+   },
+   {
+    "score": 0.706,
+    "speaker": "Irene",
+    "locator": "recording 1855.4s-1858.6s",
+    "source_id": "turn-0342",
+    "source_table": "transcript_turns",
+    "text": "he does it all not for her but for his daughter"
+   },
+   {
+    "score": 0.67,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #176 (IMG_8068.PNG)",
+    "source_id": "kat-0138",
+    "source_table": "messages",
+    "text": "Забирай ее и к нему не подпускай"
+   },
+   {
+    "score": 0.65,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #699 (IMG_8045.PNG)",
+    "source_id": "kat-0039",
+    "source_table": "messages",
+    "text": "Because I don't know where my daughter is, it makes it a legal matter."
+   },
+   {
+    "score": 0.647,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #709 (IMG_8140.PNG)",
+    "source_id": "kat-0693",
+    "source_table": "messages",
+    "text": "She is my daughter and she needs her father."
+   },
+   {
+    "score": 0.645,
+    "speaker": "Irene",
+    "locator": "recording 993.5s-995.5s",
+    "source_id": "turn-0196",
+    "source_table": "transcript_turns",
+    "text": "child. She's a minor."
+   },
+   {
+    "score": 0.63,
+    "speaker": "Travis",
+    "locator": "recording 1652.2s-1654.4s",
+    "source_id": "turn-0319",
+    "source_table": "transcript_turns",
+    "text": "me to secure her"
+   },
+   {
+    "score": 0.621,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #112 (IMG_8079.PNG)",
+    "source_id": "kat-0245",
+    "source_table": "messages",
+    "text": "Заберут нафиг"
+   },
+   {
+    "score": 0.621,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #28 (IMG_8066.PNG)",
+    "source_id": "kat-0118",
+    "source_table": "messages",
+    "text": "Через суд даст"
+   },
+   {
+    "score": 0.608,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #542 (IMG_8052.PNG)",
+    "source_id": "kat-0064",
+    "source_table": "messages",
+    "text": "С кем ушла/uletela"
+   },
+   {
+    "score": 0.605,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   }
+  ],
+  "child_leverage_money": [
+   {
+    "score": 0.646,
+    "speaker": "Irene",
+    "locator": "recording 1886.7s-1890.2s",
+    "source_id": "turn-0350",
+    "source_table": "transcript_turns",
+    "text": "i have a child by the wrong man it takes"
+   },
+   {
+    "score": 0.632,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.579,
+    "speaker": "Irene",
+    "locator": "recording 993.5s-995.5s",
+    "source_id": "turn-0196",
+    "source_table": "transcript_turns",
+    "text": "child. She's a minor."
+   },
+   {
+    "score": 0.573,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #27 (IMG_8066.PNG)",
+    "source_id": "kat-0117",
+    "source_table": "messages",
+    "text": "Он будет алименты платить"
+   },
+   {
+    "score": 0.572,
+    "speaker": "Irene",
+    "locator": "recording 1671.9s-1672.7s",
+    "source_id": "turn-0322",
+    "source_table": "transcript_turns",
+    "text": "pay the money and leave"
+   },
+   {
+    "score": 0.569,
+    "speaker": "Irene",
+    "locator": "recording 246.6s-249.7s",
+    "source_id": "turn-0046",
+    "source_table": "transcript_turns",
+    "text": "pay my dad you have the money you have the money what for"
+   },
+   {
+    "score": 0.568,
+    "speaker": "Irene",
+    "locator": "recording 1855.4s-1858.6s",
+    "source_id": "turn-0342",
+    "source_table": "transcript_turns",
+    "text": "he does it all not for her but for his daughter"
+   },
+   {
+    "score": 0.565,
+    "speaker": "Travis",
+    "locator": "recording 1387.1s-1388.6s",
+    "source_id": "turn-0275",
+    "source_table": "transcript_turns",
+    "text": "make me pay for"
+   },
+   {
+    "score": 0.561,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #28 (IMG_8066.PNG)",
+    "source_id": "kat-0118",
+    "source_table": "messages",
+    "text": "Через суд даст"
+   },
+   {
+    "score": 0.56,
+    "speaker": "Travis",
+    "locator": "recording 1652.2s-1654.4s",
+    "source_id": "turn-0319",
+    "source_table": "transcript_turns",
+    "text": "me to secure her"
+   },
+   {
+    "score": 0.559,
+    "speaker": "Travis",
+    "locator": "recording 654.1s-655.2s",
+    "source_id": "turn-0113",
+    "source_table": "transcript_turns",
+    "text": "save you with this money"
+   },
+   {
+    "score": 0.558,
+    "speaker": "Irene",
+    "locator": "recording 709.2s-710.8s",
+    "source_id": "turn-0126",
+    "source_table": "transcript_turns",
+    "text": "me the money i give"
+   }
+  ],
+  "relocation": [
+   {
+    "score": 0.708,
+    "speaker": "Irene",
+    "locator": "recording 1886.7s-1890.2s",
+    "source_id": "turn-0350",
+    "source_table": "transcript_turns",
+    "text": "i have a child by the wrong man it takes"
+   },
+   {
+    "score": 0.683,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.623,
+    "speaker": "Irene",
+    "locator": "recording 993.5s-995.5s",
+    "source_id": "turn-0196",
+    "source_table": "transcript_turns",
+    "text": "child. She's a minor."
+   },
+   {
+    "score": 0.621,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #699 (IMG_8045.PNG)",
+    "source_id": "kat-0039",
+    "source_table": "messages",
+    "text": "Because I don't know where my daughter is, it makes it a legal matter."
+   },
+   {
+    "score": 0.609,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #176 (IMG_8068.PNG)",
+    "source_id": "kat-0138",
+    "source_table": "messages",
+    "text": "Забирай ее и к нему не подпускай"
+   },
+   {
+    "score": 0.607,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #789 (IMG_8177.PNG)",
+    "source_id": "kat-0876",
+    "source_table": "messages",
+    "text": "I do not consent to Mila being taken or kept outside Spain, and that"
+   },
+   {
+    "score": 0.605,
+    "speaker": "Irene",
+    "locator": "recording 1443.6s-1489.2s",
+    "source_id": "turn-0286",
+    "source_table": "transcript_turns",
+    "text": "i have plans she's accepted in school in oregon she's accepted in school in turkey do you have contacts what kind of school can she come back to this school with the dad that you created for her, so she will feel embarrassed every day she's there. Like everyone is going to look at her. What's your plan is? Adult man, head of household, in two weeks she needs to go to school. What school? If it's Turkey, what tickets? Did you have tickets? Thank"
+   },
+   {
+    "score": 0.604,
+    "speaker": "Irene",
+    "locator": "recording 2576.7s-2578.6s",
+    "source_id": "turn-0466",
+    "source_table": "transcript_turns",
+    "text": "ticket i don't want to stay here"
+   },
+   {
+    "score": 0.601,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #542 (IMG_8052.PNG)",
+    "source_id": "kat-0064",
+    "source_table": "messages",
+    "text": "С кем ушла/uletela"
+   },
+   {
+    "score": 0.596,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #656 (IMG_8066.PNG)",
+    "source_id": "kat-0120",
+    "source_table": "messages",
+    "text": "Из другой страны"
+   },
+   {
+    "score": 0.594,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #28 (IMG_8066.PNG)",
+    "source_id": "kat-0118",
+    "source_table": "messages",
+    "text": "Через суд даст"
+   },
+   {
+    "score": 0.589,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #131 (IMG_8080.PNG)",
+    "source_id": "kat-0258",
+    "source_table": "messages",
+    "text": "Нет в сша"
+   }
+  ],
+  "degradation": [
+   {
+    "score": 0.695,
+    "speaker": "Irene",
+    "locator": "recording 2213.8s-2217.7s",
+    "source_id": "turn-0414",
+    "source_table": "transcript_turns",
+    "text": "feelings i told you like you're disgusting to be you need that's what if you're"
+   },
+   {
+    "score": 0.672,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #609 (IMG_8171.PNG)",
+    "source_id": "kat-0820",
+    "source_table": "messages",
+    "text": "Сволочь такая"
+   },
+   {
+    "score": 0.654,
+    "speaker": "Irene",
+    "locator": "recording 2026.9s-2028.1s",
+    "source_id": "turn-0378",
+    "source_table": "transcript_turns",
+    "text": "to be an idiot. I"
+   },
+   {
+    "score": 0.619,
+    "speaker": "Irene",
+    "locator": "recording 2020.7s-2024.3s",
+    "source_id": "turn-0374",
+    "source_table": "transcript_turns",
+    "text": "know you don't make me angry You make yourself looking stupid. I'm"
+   },
+   {
+    "score": 0.599,
+    "speaker": "Irene",
+    "locator": "recording 1612.2s-1624.3s",
+    "source_id": "turn-0312",
+    "source_table": "transcript_turns",
+    "text": "intelligent i feel that i disappoint myself I made a very big mistake that I"
+   },
+   {
+    "score": 0.568,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.563,
+    "speaker": "Travis",
+    "locator": "recording 43.2s-50.0s",
+    "source_id": "turn-0011",
+    "source_table": "transcript_turns",
+    "text": "How about spitting in my face?"
+   },
+   {
+    "score": 0.555,
+    "speaker": "Irene",
+    "locator": "recording 758.6s-759.7s",
+    "source_id": "turn-0142",
+    "source_table": "transcript_turns",
+    "text": "deserve her you don't deserve"
+   },
+   {
+    "score": 0.551,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #703 (IMG_8140.PNG)",
+    "source_id": "kat-0689",
+    "source_table": "messages",
+    "text": "with that last straw you made me a fool again."
+   },
+   {
+    "score": 0.549,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #157 (IMG_8084.PNG)",
+    "source_id": "kat-0290",
+    "source_table": "messages",
+    "text": "Вот жопа:("
+   },
+   {
+    "score": 0.544,
+    "speaker": "Irene",
+    "locator": "recording 1010.3s-1012.3s",
+    "source_id": "turn-0198",
+    "source_table": "transcript_turns",
+    "text": "I'm going to feel disgust every moment"
+   },
+   {
+    "score": 0.543,
+    "speaker": "Travis",
+    "locator": "recording 1952.1s-1956.5s",
+    "source_id": "turn-0363",
+    "source_table": "transcript_turns",
+    "text": "information what are you doing you're just wasting your time"
+   }
+  ],
+  "paternity_attack": [
+   {
+    "score": 0.744,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.701,
+    "speaker": "Irene",
+    "locator": "recording 1886.7s-1890.2s",
+    "source_id": "turn-0350",
+    "source_table": "transcript_turns",
+    "text": "i have a child by the wrong man it takes"
+   },
+   {
+    "score": 0.685,
+    "speaker": "Irene",
+    "locator": "recording 1855.4s-1858.6s",
+    "source_id": "turn-0342",
+    "source_table": "transcript_turns",
+    "text": "he does it all not for her but for his daughter"
+   },
+   {
+    "score": 0.654,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.642,
+    "speaker": "Irene",
+    "locator": "recording 1749.5s-1752.0s",
+    "source_id": "turn-0326",
+    "source_table": "transcript_turns",
+    "text": "child from the wrong man again sounds"
+   },
+   {
+    "score": 0.64,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #609 (IMG_8171.PNG)",
+    "source_id": "kat-0820",
+    "source_table": "messages",
+    "text": "Сволочь такая"
+   },
+   {
+    "score": 0.636,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #597 (IMG_8169.PNG)",
+    "source_id": "kat-0805",
+    "source_table": "messages",
+    "text": "Мила так кричала"
+   },
+   {
+    "score": 0.633,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #167 (IMG_8067.PNG)",
+    "source_id": "kat-0129",
+    "source_table": "messages",
+    "text": "Мне он противен"
+   },
+   {
+    "score": 0.626,
+    "speaker": "Olena Kryuchenko",
+    "locator": "Olena Kryuchenko #3 (IMG_8038.PNG)",
+    "source_id": "ole-0003",
+    "source_table": "messages",
+    "text": "Ира, Мила кричит"
+   },
+   {
+    "score": 0.62,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #261 (IMG_8097.PNG)",
+    "source_id": "kat-0404",
+    "source_table": "messages",
+    "text": "Это не тот человек которого я любила"
+   },
+   {
+    "score": 0.62,
+    "speaker": "Irene",
+    "locator": "recording 758.6s-759.7s",
+    "source_id": "turn-0142",
+    "source_table": "transcript_turns",
+    "text": "deserve her you don't deserve"
+   },
+   {
+    "score": 0.618,
+    "speaker": "Travis",
+    "locator": "recording 43.2s-50.0s",
+    "source_id": "turn-0011",
+    "source_table": "transcript_turns",
+    "text": "How about spitting in my face?"
+   }
+  ],
+  "threat_legal": [
+   {
+    "score": 0.653,
+    "speaker": "Travis",
+    "locator": "recording 1103.6s-1114.4s",
+    "source_id": "turn-0219",
+    "source_table": "transcript_turns",
+    "text": "first of all that's not true it's true no no there's there's a legal leverage no no no you have al you have all the legal means to freeze my account no no no it's not true freeze"
+   },
+   {
+    "score": 0.632,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #28 (IMG_8066.PNG)",
+    "source_id": "kat-0118",
+    "source_table": "messages",
+    "text": "Через суд даст"
+   },
+   {
+    "score": 0.58,
+    "speaker": "Irene",
+    "locator": "recording 1671.9s-1672.7s",
+    "source_id": "turn-0322",
+    "source_table": "transcript_turns",
+    "text": "pay the money and leave"
+   },
+   {
+    "score": 0.562,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #453 (IMG_8127.PNG)",
+    "source_id": "kat-0644",
+    "source_table": "messages",
+    "text": "Business Acc..."
+   },
+   {
+    "score": 0.558,
+    "speaker": "Travis",
+    "locator": "recording 1387.1s-1388.6s",
+    "source_id": "turn-0275",
+    "source_table": "transcript_turns",
+    "text": "make me pay for"
+   },
+   {
+    "score": 0.549,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.532,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #112 (IMG_8079.PNG)",
+    "source_id": "kat-0245",
+    "source_table": "messages",
+    "text": "Заберут нафиг"
+   },
+   {
+    "score": 0.526,
+    "speaker": "Travis",
+    "locator": "recording 1672.8s-1676.8s",
+    "source_id": "turn-0323",
+    "source_table": "transcript_turns",
+    "text": "pay the money the problem is that you're asking for too"
+   },
+   {
+    "score": 0.518,
+    "speaker": "Travis",
+    "locator": "recording 1997.9s-1998.9s",
+    "source_id": "turn-0367",
+    "source_table": "transcript_turns",
+    "text": "just told you no"
+   },
+   {
+    "score": 0.517,
+    "speaker": "Travis",
+    "locator": "recording 540.7s-546.3s",
+    "source_id": "turn-0093",
+    "source_table": "transcript_turns",
+    "text": "i don't want to have interest you do have other tools that you could sue me you can take what"
+   },
+   {
+    "score": 0.515,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #539 (IMG_8050.PNG)",
+    "source_id": "kat-0057",
+    "source_table": "messages",
+    "text": "Видеотаооине звонить чтоб полицию выхывала"
+   },
+   {
+    "score": 0.514,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   }
+  ],
+  "police_hospital": [
+   {
+    "score": 0.617,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.585,
+    "speaker": "Travis",
+    "locator": "recording 1652.2s-1654.4s",
+    "source_id": "turn-0319",
+    "source_table": "transcript_turns",
+    "text": "me to secure her"
+   },
+   {
+    "score": 0.583,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #479 (IMG_8132.PNG)",
+    "source_id": "kat-0656",
+    "source_table": "messages",
+    "text": "это поверить\nОна же наша, такая наша! Мне так плохо меня так тошнит...\nПолиция и врачи так нас напугали. Я как раз говорила с тобой читала свое письмо..\nМне так хотелось чтоб ты меня услышал чтоб ты поскорее приехал. Без тебя плохо. Я не поверила что это ты вызвал полицию и врачей. Зачем Тревис? Я же твоя жена а ты вызываешь полицию на меня? И врачей которые зачем то хотят \"забрать меня на часик в больницу чтоб что то проверить\" что это? кто я тебе тревис? за что ты со мной это делешь?"
+   },
+   {
+    "score": 0.578,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #539 (IMG_8050.PNG)",
+    "source_id": "kat-0057",
+    "source_table": "messages",
+    "text": "Видеотаооине звонить чтоб полицию выхывала"
+   },
+   {
+    "score": 0.567,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #614 (IMG_8172.PNG)",
+    "source_id": "kat-0825",
+    "source_table": "messages",
+    "text": "Врач сказал реакция на стресс нервный срыв"
+   },
+   {
+    "score": 0.566,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.566,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #478 (IMG_8131.PNG)",
+    "source_id": "kat-0655",
+    "source_table": "messages",
+    "text": "Я не хочу милю без нас. А ты правда хочешь? Это правда? Делить милю? Я не могу в это поверить\nОна же наша, такая наша! Мне так плохо меня так тошнит...\nПолиция и врачи так нас напугали. Я как раз говорила с тобой читала свое письмо..\nМне так хотелось чтоб ты меня услышал чтоб ты поскорее приехал. Без тебя плохо. Я не поверила что это ты вызвал полицию и врачей. Зачем Тревис? Я же твоя жена а ты вызываешь полицию на меня? И врачей которые зачем то хотят \"забрать меня на часик в больницу чтоб что то"
+   },
+   {
+    "score": 0.56,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #176 (IMG_8068.PNG)",
+    "source_id": "kat-0138",
+    "source_table": "messages",
+    "text": "Забирай ее и к нему не подпускай"
+   },
+   {
+    "score": 0.555,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #559 (IMG_8114.PNG)",
+    "source_id": "kat-0539",
+    "source_table": "messages",
+    "text": "Audio call\n20 min, 54 secs, 18:31"
+   },
+   {
+    "score": 0.553,
+    "speaker": "Ira (phone owner)",
+    "locator": "Olena Kryuchenko #20 (IMG_8040.PNG)",
+    "source_id": "ole-0020",
+    "source_table": "messages",
+    "text": "Меня трясет почему то"
+   },
+   {
+    "score": 0.551,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #112 (IMG_8079.PNG)",
+    "source_id": "kat-0245",
+    "source_table": "messages",
+    "text": "Заберут нафиг"
+   },
+   {
+    "score": 0.551,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #134 (IMG_8081.PNG)",
+    "source_id": "kat-0261",
+    "source_table": "messages",
+    "text": "Меня закбало"
+   }
+  ],
+  "medication": [
+   {
+    "score": 0.582,
+    "speaker": "Ira (phone owner)",
+    "locator": "Olena Kryuchenko #26 (IMG_8040.PNG)",
+    "source_id": "ole-0026",
+    "source_table": "messages",
+    "text": "Я прошу таблетки мне недостаточно"
+   },
+   {
+    "score": 0.568,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.518,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #112 (IMG_8079.PNG)",
+    "source_id": "kat-0245",
+    "source_table": "messages",
+    "text": "Заберут нафиг"
+   },
+   {
+    "score": 0.516,
+    "speaker": "Olena Kryuchenko",
+    "locator": "Olena Kryuchenko #29 (IMG_8040.PNG)",
+    "source_id": "ole-0029",
+    "source_table": "messages",
+    "text": "Дали для сна что то сейчас"
+   },
+   {
+    "score": 0.512,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #592 (IMG_8169.PNG)",
+    "source_id": "kat-0800",
+    "source_table": "messages",
+    "text": "Катя! я не помню НИЧЕГО!"
+   },
+   {
+    "score": 0.511,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #443 (IMG_8125.PNG)",
+    "source_id": "kat-0637",
+    "source_table": "messages",
+    "text": "Спва полтора часа"
+   },
+   {
+    "score": 0.507,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #134 (IMG_8081.PNG)",
+    "source_id": "kat-0261",
+    "source_table": "messages",
+    "text": "Меня закбало"
+   },
+   {
+    "score": 0.507,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #436 (IMG_8041.PNG)",
+    "source_id": "kat-0003",
+    "source_table": "messages",
+    "text": "Я засыпаю находитупросто"
+   },
+   {
+    "score": 0.502,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #559 (IMG_8114.PNG)",
+    "source_id": "kat-0539",
+    "source_table": "messages",
+    "text": "Audio call\n20 min, 54 secs, 18:31"
+   },
+   {
+    "score": 0.502,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #340 (IMG_8107.PNG)",
+    "source_id": "kat-0490",
+    "source_table": "messages",
+    "text": "Audio call\n21 min, 25 secs, 13:48"
+   },
+   {
+    "score": 0.501,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #367 (IMG_8115.PNG)",
+    "source_id": "kat-0546",
+    "source_table": "messages",
+    "text": "Я не сплю, набери!"
+   },
+   {
+    "score": 0.499,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #232 (IMG_8094.PNG)",
+    "source_id": "kat-0374",
+    "source_table": "messages",
+    "text": "Надо что-б призадумался"
+   }
+  ],
+  "self_harm": [
+   {
+    "score": 0.591,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #677 (IMG_8178.PNG)",
+    "source_id": "kat-0883",
+    "source_table": "messages",
+    "text": "May my fears bring satisfaction to the debt in your heart"
+   },
+   {
+    "score": 0.586,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.571,
+    "speaker": "Irene",
+    "locator": "recording 1612.2s-1624.3s",
+    "source_id": "turn-0312",
+    "source_table": "transcript_turns",
+    "text": "intelligent i feel that i disappoint myself I made a very big mistake that I"
+   },
+   {
+    "score": 0.57,
+    "speaker": "Irene",
+    "locator": "recording 937.5s-940.4s",
+    "source_id": "turn-0180",
+    "source_table": "transcript_turns",
+    "text": "i feel bad for everything i"
+   },
+   {
+    "score": 0.566,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #271 (IMG_8098.PNG)",
+    "source_id": "kat-0414",
+    "source_table": "messages",
+    "text": "Я не чувствую заботы"
+   },
+   {
+    "score": 0.562,
+    "speaker": "Ira (phone owner)",
+    "locator": "Olena Kryuchenko #20 (IMG_8040.PNG)",
+    "source_id": "ole-0020",
+    "source_table": "messages",
+    "text": "Меня трясет почему то"
+   },
+   {
+    "score": 0.558,
+    "speaker": "Travis",
+    "locator": "recording 1652.2s-1654.4s",
+    "source_id": "turn-0319",
+    "source_table": "transcript_turns",
+    "text": "me to secure her"
+   },
+   {
+    "score": 0.554,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #268 (IMG_8098.PNG)",
+    "source_id": "kat-0411",
+    "source_table": "messages",
+    "text": "Я так не хочу"
+   },
+   {
+    "score": 0.553,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #272 (IMG_8099.PNG)",
+    "source_id": "kat-0415",
+    "source_table": "messages",
+    "text": "Он же видит как мне плохо"
+   },
+   {
+    "score": 0.552,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #620 (IMG_8172.PNG)",
+    "source_id": "kat-0831",
+    "source_table": "messages",
+    "text": "Мне очень страшно"
+   },
+   {
+    "score": 0.551,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #115 (IMG_8079.PNG)",
+    "source_id": "kat-0248",
+    "source_table": "messages",
+    "text": "Это невозможно"
+   },
+   {
+    "score": 0.544,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   }
+  ],
+  "money_demand": [
+   {
+    "score": 0.752,
+    "speaker": "Irene",
+    "locator": "recording 1671.9s-1672.7s",
+    "source_id": "turn-0322",
+    "source_table": "transcript_turns",
+    "text": "pay the money and leave"
+   },
+   {
+    "score": 0.73,
+    "speaker": "Irene",
+    "locator": "recording 2580.3s-2583.0s",
+    "source_id": "turn-0468",
+    "source_table": "transcript_turns",
+    "text": "Buy me the ticket. No, let me use your credit"
+   },
+   {
+    "score": 0.721,
+    "speaker": "Travis",
+    "locator": "recording 1387.1s-1388.6s",
+    "source_id": "turn-0275",
+    "source_table": "transcript_turns",
+    "text": "make me pay for"
+   },
+   {
+    "score": 0.715,
+    "speaker": "Travis",
+    "locator": "recording 1672.8s-1676.8s",
+    "source_id": "turn-0323",
+    "source_table": "transcript_turns",
+    "text": "pay the money the problem is that you're asking for too"
+   },
+   {
+    "score": 0.706,
+    "speaker": "Irene",
+    "locator": "recording 200.6s-217.5s",
+    "source_id": "turn-0040",
+    "source_table": "transcript_turns",
+    "text": "do give me the money give me my money I will not ask you for more give me the money that you owe me now and tell me how much you're going to send me months and how I can keep in touch with Mila where she will be that's my request you don't"
+   },
+   {
+    "score": 0.703,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #7 (IMG_8064.PNG)",
+    "source_id": "kat-0093",
+    "source_table": "messages",
+    "text": "Заставила поинстами заплатить кредитку чтоб на жти деньги купить себе билет. как только они появятся ба кредитке сразу куплю"
+   },
+   {
+    "score": 0.703,
+    "speaker": "Irene",
+    "locator": "recording 2539.9s-2550.7s",
+    "source_id": "turn-0462",
+    "source_table": "transcript_turns",
+    "text": "me a ticket it's 1 600. and schedule a financial plan for covering that"
+   },
+   {
+    "score": 0.692,
+    "speaker": "Travis",
+    "locator": "recording 2578.6s-2580.2s",
+    "source_id": "turn-0467",
+    "source_table": "transcript_turns",
+    "text": "You can buy the ticket."
+   },
+   {
+    "score": 0.686,
+    "speaker": "Irene",
+    "locator": "recording 2605.6s-2610.8s",
+    "source_id": "turn-0480",
+    "source_table": "transcript_turns",
+    "text": "Buy me ticket. it i'm telling you like those points can be used"
+   },
+   {
+    "score": 0.684,
+    "speaker": "Travis",
+    "locator": "recording 1924.5s-1925.0s",
+    "source_id": "turn-0355",
+    "source_table": "transcript_turns",
+    "text": "I need to get paid"
+   },
+   {
+    "score": 0.683,
+    "speaker": "Irene",
+    "locator": "recording 500.9s-502.6s",
+    "source_id": "turn-0086",
+    "source_table": "transcript_turns",
+    "text": "I want you to pay my credit card."
+   },
+   {
+    "score": 0.677,
+    "speaker": "Irene",
+    "locator": "recording 709.2s-710.8s",
+    "source_id": "turn-0126",
+    "source_table": "transcript_turns",
+    "text": "me the money i give"
+   }
+  ],
+  "assets_hiding": [
+   {
+    "score": 0.632,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #110 (IMG_8079.PNG)",
+    "source_id": "kat-0243",
+    "source_table": "messages",
+    "text": "Банкротство оформит в счёт домов и все"
+   },
+   {
+    "score": 0.561,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #141 (IMG_8081.PNG)",
+    "source_id": "kat-0268",
+    "source_table": "messages",
+    "text": "У меня ни копейки на счету кроме долгов"
+   },
+   {
+    "score": 0.546,
+    "speaker": "Irene",
+    "locator": "recording 2516.8s-2525.7s",
+    "source_id": "turn-0458",
+    "source_table": "transcript_turns",
+    "text": "i'm searching for home but i have a home you don't i have one give me the money to come back there it's remodeled"
+   },
+   {
+    "score": 0.541,
+    "speaker": "Irene",
+    "locator": "recording 1388.6s-1394.2s",
+    "source_id": "turn-0276",
+    "source_table": "transcript_turns",
+    "text": "your debts I am not paying for your debts you're going to pay it all to me before I leave"
+   },
+   {
+    "score": 0.538,
+    "speaker": "Irene",
+    "locator": "recording 1671.9s-1672.7s",
+    "source_id": "turn-0322",
+    "source_table": "transcript_turns",
+    "text": "pay the money and leave"
+   },
+   {
+    "score": 0.518,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.518,
+    "speaker": "Irene",
+    "locator": "recording 1129.9s-1133.4s",
+    "source_id": "turn-0226",
+    "source_table": "transcript_turns",
+    "text": "me. None of these properties can be sold without you or without you."
+   },
+   {
+    "score": 0.511,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #28 (IMG_8066.PNG)",
+    "source_id": "kat-0118",
+    "source_table": "messages",
+    "text": "Через суд даст"
+   },
+   {
+    "score": 0.509,
+    "speaker": "Irene",
+    "locator": "recording 1312.8s-1315.4s",
+    "source_id": "turn-0252",
+    "source_table": "transcript_turns",
+    "text": "I spend money on you, on my credit"
+   },
+   {
+    "score": 0.509,
+    "speaker": "Irene",
+    "locator": "recording 634.2s-636.5s",
+    "source_id": "turn-0110",
+    "source_table": "transcript_turns",
+    "text": "money don't tell me you don't have the money you do have the money"
+   },
+   {
+    "score": 0.504,
+    "speaker": "Travis",
+    "locator": "recording 654.1s-655.2s",
+    "source_id": "turn-0113",
+    "source_table": "transcript_turns",
+    "text": "save you with this money"
+   },
+   {
+    "score": 0.503,
+    "speaker": "Travis",
+    "locator": "recording 74.7s-76.4s",
+    "source_id": "turn-0019",
+    "source_table": "transcript_turns",
+    "text": "Thing to cover and"
+   }
+  ],
+  "evidence_coaching": [
+   {
+    "score": 0.705,
+    "speaker": "Travis",
+    "locator": "recording 1952.1s-1956.5s",
+    "source_id": "turn-0363",
+    "source_table": "transcript_turns",
+    "text": "information what are you doing you're just wasting your time"
+   },
+   {
+    "score": 0.682,
+    "speaker": "Travis",
+    "locator": "recording 1997.9s-1998.9s",
+    "source_id": "turn-0367",
+    "source_table": "transcript_turns",
+    "text": "just told you no"
+   },
+   {
+    "score": 0.68,
+    "speaker": "Irene",
+    "locator": "recording 2710.6s-2715.5s",
+    "source_id": "turn-0508",
+    "source_table": "transcript_turns",
+    "text": "give a call i want to make it done call i'm not stopping you"
+   },
+   {
+    "score": 0.663,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #228 (IMG_8094.PNG)",
+    "source_id": "kat-0370",
+    "source_table": "messages",
+    "text": "Я орать скоро перестану"
+   },
+   {
+    "score": 0.663,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #736 (IMG_8133.PNG)",
+    "source_id": "kat-0662",
+    "source_table": "messages",
+    "text": "Записать с голоса письмо типа? Не поняла"
+   },
+   {
+    "score": 0.661,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #156 (IMG_8084.PNG)",
+    "source_id": "kat-0289",
+    "source_table": "messages",
+    "text": "Не могу говорить"
+   },
+   {
+    "score": 0.654,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #495 (IMG_8141.PNG)",
+    "source_id": "kat-0709",
+    "source_table": "messages",
+    "text": "Write Irene at least please"
+   },
+   {
+    "score": 0.653,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #326 (IMG_8105.PNG)",
+    "source_id": "kat-0476",
+    "source_table": "messages",
+    "text": "Слушаю тебя"
+   },
+   {
+    "score": 0.652,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #240 (IMG_8095.PNG)",
+    "source_id": "kat-0382",
+    "source_table": "messages",
+    "text": "Сука не отвечает на звонки"
+   },
+   {
+    "score": 0.651,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #537 (IMG_8050.PNG)",
+    "source_id": "kat-0055",
+    "source_table": "messages",
+    "text": "Да молчу"
+   },
+   {
+    "score": 0.65,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #739 (IMG_8135.PNG)",
+    "source_id": "kat-0672",
+    "source_table": "messages",
+    "text": "Не вздумай ничего ему посылать Ир"
+   },
+   {
+    "score": 0.644,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #730 (IMG_8078.PNG)",
+    "source_id": "kat-0238",
+    "source_table": "messages",
+    "text": "Твое но и его тоже, не забывай"
+   }
+  ],
+  "recruit_allies": [
+   {
+    "score": 0.696,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.674,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.667,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #167 (IMG_8067.PNG)",
+    "source_id": "kat-0129",
+    "source_table": "messages",
+    "text": "Мне он противен"
+   },
+   {
+    "score": 0.665,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #225 (IMG_8093.PNG)",
+    "source_id": "kat-0367",
+    "source_table": "messages",
+    "text": "От него в первую очередь"
+   },
+   {
+    "score": 0.665,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #573 (IMG_8124.PNG)",
+    "source_id": "kat-0635",
+    "source_table": "messages",
+    "text": "Наде-сян"
+   },
+   {
+    "score": 0.663,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #198 (IMG_8088.PNG)",
+    "source_id": "kat-0324",
+    "source_table": "messages",
+    "text": "Спесь сбить"
+   },
+   {
+    "score": 0.659,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #134 (IMG_8081.PNG)",
+    "source_id": "kat-0261",
+    "source_table": "messages",
+    "text": "Меня закбало"
+   },
+   {
+    "score": 0.65,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #40 (IMG_8069.PNG)",
+    "source_id": "kat-0147",
+    "source_table": "messages",
+    "text": "Позорище"
+   },
+   {
+    "score": 0.649,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #115 (IMG_8079.PNG)",
+    "source_id": "kat-0248",
+    "source_table": "messages",
+    "text": "Это невозможно"
+   },
+   {
+    "score": 0.644,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #261 (IMG_8097.PNG)",
+    "source_id": "kat-0404",
+    "source_table": "messages",
+    "text": "Это не тот человек которого я любила"
+   },
+   {
+    "score": 0.644,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #537 (IMG_8050.PNG)",
+    "source_id": "kat-0055",
+    "source_table": "messages",
+    "text": "Да молчу"
+   },
+   {
+    "score": 0.636,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #284 (IMG_8100.PNG)",
+    "source_id": "kat-0429",
+    "source_table": "messages",
+    "text": "Это сто процентов"
+   }
+  ],
+  "surveillance": [
+   {
+    "score": 0.675,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #13 (IMG_8065.PNG)",
+    "source_id": "kat-0103",
+    "source_table": "messages",
+    "text": "Ну или камеры боится"
+   },
+   {
+    "score": 0.596,
+    "speaker": "Olena Kryuchenko",
+    "locator": "Olena Kryuchenko #14 (IMG_8039.PNG)",
+    "source_id": "ole-0014",
+    "source_table": "messages",
+    "text": "Посмотрим"
+   },
+   {
+    "score": 0.581,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #547 (IMG_8064.PNG)",
+    "source_id": "kat-0096",
+    "source_table": "messages",
+    "text": "Я не могу на него смотреть"
+   },
+   {
+    "score": 0.563,
+    "speaker": "Irene",
+    "locator": "recording 1117.4s-1118.9s",
+    "source_id": "turn-0222",
+    "source_table": "transcript_turns",
+    "text": "the world as you're"
+   },
+   {
+    "score": 0.557,
+    "speaker": "Travis",
+    "locator": "recording 74.7s-76.4s",
+    "source_id": "turn-0019",
+    "source_table": "transcript_turns",
+    "text": "Thing to cover and"
+   },
+   {
+    "score": 0.556,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #588 (IMG_8166.PNG)",
+    "source_id": "kat-0789",
+    "source_table": "messages",
+    "text": "Селфи хочу!"
+   },
+   {
+    "score": 0.553,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #595 (IMG_8169.PNG)",
+    "source_id": "kat-0803",
+    "source_table": "messages",
+    "text": "Я нн видела"
+   },
+   {
+    "score": 0.546,
+    "speaker": "Travis",
+    "locator": "recording 249.7s-251.4s",
+    "source_id": "turn-0047",
+    "source_table": "transcript_turns",
+    "text": "are you keeping it i don't show"
+   },
+   {
+    "score": 0.545,
+    "speaker": "Irene",
+    "locator": "recording 56.9s-59.0s",
+    "source_id": "turn-0014",
+    "source_table": "transcript_turns",
+    "text": "what I see in you, you don't want to even know what"
+   },
+   {
+    "score": 0.545,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.544,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #326 (IMG_8105.PNG)",
+    "source_id": "kat-0476",
+    "source_table": "messages",
+    "text": "Слушаю тебя"
+   },
+   {
+    "score": 0.544,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #735 (IMG_8132.PNG)",
+    "source_id": "kat-0658",
+    "source_table": "messages",
+    "text": "Расскажешь мне как записывать с\n голоса и"
+   }
+  ],
+  "alcohol": [
+   {
+    "score": 0.605,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.59,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #134 (IMG_8081.PNG)",
+    "source_id": "kat-0261",
+    "source_table": "messages",
+    "text": "Меня закбало"
+   },
+   {
+    "score": 0.588,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #112 (IMG_8079.PNG)",
+    "source_id": "kat-0245",
+    "source_table": "messages",
+    "text": "Заберут нафиг"
+   },
+   {
+    "score": 0.57,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #70 (IMG_8072.PNG)",
+    "source_id": "kat-0179",
+    "source_table": "messages",
+    "text": "порешанное куда ни плюнь"
+   },
+   {
+    "score": 0.569,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #609 (IMG_8171.PNG)",
+    "source_id": "kat-0820",
+    "source_table": "messages",
+    "text": "Сволочь такая"
+   },
+   {
+    "score": 0.567,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #198 (IMG_8088.PNG)",
+    "source_id": "kat-0324",
+    "source_table": "messages",
+    "text": "Спесь сбить"
+   },
+   {
+    "score": 0.563,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #156 (IMG_8084.PNG)",
+    "source_id": "kat-0289",
+    "source_table": "messages",
+    "text": "Не могу говорить"
+   },
+   {
+    "score": 0.563,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #616 (IMG_8172.PNG)",
+    "source_id": "kat-0827",
+    "source_table": "messages",
+    "text": "Довёл собака поганая"
+   },
+   {
+    "score": 0.563,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #330 (IMG_8106.PNG)",
+    "source_id": "kat-0480",
+    "source_table": "messages",
+    "text": "Наговаривай наговаривай"
+   },
+   {
+    "score": 0.562,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #282 (IMG_8100.PNG)",
+    "source_id": "kat-0426",
+    "source_table": "messages",
+    "text": "Прям не по мужски ниразу"
+   },
+   {
+    "score": 0.559,
+    "speaker": "Irene",
+    "locator": "recording 1083.5s-1087.0s",
+    "source_id": "turn-0212",
+    "source_table": "transcript_turns",
+    "text": "let me 100%"
+   },
+   {
+    "score": 0.557,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #284 (IMG_8100.PNG)",
+    "source_id": "kat-0429",
+    "source_table": "messages",
+    "text": "Это сто процентов"
+   }
+  ],
+  "he_is_dangerous": [
+   {
+    "score": 0.767,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.75,
+    "speaker": "Travis",
+    "locator": "recording 1652.2s-1654.4s",
+    "source_id": "turn-0319",
+    "source_table": "transcript_turns",
+    "text": "me to secure her"
+   },
+   {
+    "score": 0.73,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #176 (IMG_8068.PNG)",
+    "source_id": "kat-0138",
+    "source_table": "messages",
+    "text": "Забирай ее и к нему не подпускай"
+   },
+   {
+    "score": 0.718,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.691,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #261 (IMG_8097.PNG)",
+    "source_id": "kat-0404",
+    "source_table": "messages",
+    "text": "Это не тот человек которого я любила"
+   },
+   {
+    "score": 0.689,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #620 (IMG_8172.PNG)",
+    "source_id": "kat-0831",
+    "source_table": "messages",
+    "text": "Мне очень страшно"
+   },
+   {
+    "score": 0.688,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #597 (IMG_8169.PNG)",
+    "source_id": "kat-0805",
+    "source_table": "messages",
+    "text": "Мила так кричала"
+   },
+   {
+    "score": 0.687,
+    "speaker": "Olena Kryuchenko",
+    "locator": "Olena Kryuchenko #3 (IMG_8038.PNG)",
+    "source_id": "ole-0003",
+    "source_table": "messages",
+    "text": "Ира, Мила кричит"
+   },
+   {
+    "score": 0.686,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #547 (IMG_8064.PNG)",
+    "source_id": "kat-0096",
+    "source_table": "messages",
+    "text": "Я не могу на него смотреть"
+   },
+   {
+    "score": 0.682,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #13 (IMG_8065.PNG)",
+    "source_id": "kat-0103",
+    "source_table": "messages",
+    "text": "Ну или камеры боится"
+   },
+   {
+    "score": 0.677,
+    "speaker": "Ira (phone owner)",
+    "locator": "Olena Kryuchenko #20 (IMG_8040.PNG)",
+    "source_id": "ole-0020",
+    "source_table": "messages",
+    "text": "Меня трясет почему то"
+   },
+   {
+    "score": 0.677,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #441 (IMG_8041.PNG)",
+    "source_id": "kat-0006",
+    "source_table": "messages",
+    "text": "Ужасная ночь"
+   }
+  ],
+  "she_is_dangerous": [
+   {
+    "score": 0.785,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.671,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.65,
+    "speaker": "Irene",
+    "locator": "recording 2112.4s-2117.6s",
+    "source_id": "turn-0390",
+    "source_table": "transcript_turns",
+    "text": "insane Throwing away money there and there? Clinically insane"
+   },
+   {
+    "score": 0.634,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #609 (IMG_8171.PNG)",
+    "source_id": "kat-0820",
+    "source_table": "messages",
+    "text": "Сволочь такая"
+   },
+   {
+    "score": 0.631,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #115 (IMG_8079.PNG)",
+    "source_id": "kat-0248",
+    "source_table": "messages",
+    "text": "Это невозможно"
+   },
+   {
+    "score": 0.63,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #134 (IMG_8081.PNG)",
+    "source_id": "kat-0261",
+    "source_table": "messages",
+    "text": "Меня закбало"
+   },
+   {
+    "score": 0.627,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #198 (IMG_8088.PNG)",
+    "source_id": "kat-0324",
+    "source_table": "messages",
+    "text": "Спесь сбить"
+   },
+   {
+    "score": 0.624,
+    "speaker": "Travis",
+    "locator": "recording 1652.2s-1654.4s",
+    "source_id": "turn-0319",
+    "source_table": "transcript_turns",
+    "text": "me to secure her"
+   },
+   {
+    "score": 0.618,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #573 (IMG_8124.PNG)",
+    "source_id": "kat-0635",
+    "source_table": "messages",
+    "text": "Наде-сян"
+   },
+   {
+    "score": 0.616,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #597 (IMG_8169.PNG)",
+    "source_id": "kat-0805",
+    "source_table": "messages",
+    "text": "Мила так кричала"
+   },
+   {
+    "score": 0.615,
+    "speaker": "Olena Kryuchenko",
+    "locator": "Olena Kryuchenko #3 (IMG_8038.PNG)",
+    "source_id": "ole-0003",
+    "source_table": "messages",
+    "text": "Ира, Мила кричит"
+   },
+   {
+    "score": 0.614,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #503 (IMG_8142.PNG)",
+    "source_id": "kat-0723",
+    "source_table": "messages",
+    "text": "Правильная девушка"
+   }
+  ],
+  "marriage_over": [
+   {
+    "score": 0.715,
+    "speaker": "Irene",
+    "locator": "recording 822.0s-825.1s",
+    "source_id": "turn-0162",
+    "source_table": "transcript_turns",
+    "text": "action she's our daughter not mine"
+   },
+   {
+    "score": 0.703,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #541 (IMG_8051.PNG)",
+    "source_id": "kat-0060",
+    "source_table": "messages",
+    "text": "С кем ушла/улетела"
+   },
+   {
+    "score": 0.686,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #542 (IMG_8052.PNG)",
+    "source_id": "kat-0064",
+    "source_table": "messages",
+    "text": "С кем ушла/uletela"
+   },
+   {
+    "score": 0.672,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #261 (IMG_8097.PNG)",
+    "source_id": "kat-0404",
+    "source_table": "messages",
+    "text": "Это не тот человек которого я любила"
+   },
+   {
+    "score": 0.667,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #617 (IMG_8172.PNG)",
+    "source_id": "kat-0828",
+    "source_table": "messages",
+    "text": "За все хорошее"
+   },
+   {
+    "score": 0.667,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #621 (IMG_8172.PNG)",
+    "source_id": "kat-0832",
+    "source_table": "messages",
+    "text": "Невменяемую"
+   },
+   {
+    "score": 0.665,
+    "speaker": "Travis",
+    "locator": "recording 980.0s-981.3s",
+    "source_id": "turn-0191",
+    "source_table": "transcript_turns",
+    "text": "i leave i have"
+   },
+   {
+    "score": 0.659,
+    "speaker": "Irene",
+    "locator": "recording 1855.4s-1858.6s",
+    "source_id": "turn-0342",
+    "source_table": "transcript_turns",
+    "text": "he does it all not for her but for his daughter"
+   },
+   {
+    "score": 0.658,
+    "speaker": "Katerina Verguelis",
+    "locator": "Katerina Verguelis #176 (IMG_8068.PNG)",
+    "source_id": "kat-0138",
+    "source_table": "messages",
+    "text": "Забирай ее и к нему не подпускай"
+   },
+   {
+    "score": 0.655,
+    "speaker": "Ira (phone owner)",
+    "locator": "Katerina Verguelis #184 (IMG_8087.PNG)",
+    "source_id": "kat-0309",
+    "source_table": "messages",
+    "text": "А я хочу свое"
+   },
+   {
+    "score": 0.654,
+    "speaker": "Irene",
+    "locator": "recording 1886.7s-1890.2s",
+    "source_id": "turn-0350",
+    "source_table": "transcript_turns",
+    "text": "i have a child by the wrong man it takes"
+   },
+   {
+    "score": 0.65,
+    "speaker": "Travis",
+    "locator": "recording 1997.9s-1998.9s",
+    "source_id": "turn-0367",
+    "source_table": "transcript_turns",
+    "text": "just told you no"
+   }
+  ]
+ }
+}
