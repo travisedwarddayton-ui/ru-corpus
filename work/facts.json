@@ -387,6 +387,73 @@
     }
    ],
    "basis": "screenshot showing the forwarded message card"
+  },
+  {
+   "id": "F21",
+   "topic": "Police",
+   "claim": "Irene writes that Travis called the police and doctors to the house; that the police forced the doors, that medical staff wanted to take her to hospital 'for an hour to check something', and that they were at the house for two and a half hours. She writes that she remembers nothing of it.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 479,
+     "thread": "Katerina Verguelis"
+    },
+    {
+     "type": "msg",
+     "seq": 593,
+     "thread": "Katerina Verguelis"
+    },
+    {
+     "type": "msg",
+     "seq": 502,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "Irene's own outgoing messages, side measured from bubble colour"
+  },
+  {
+   "id": "F22",
+   "topic": "Police",
+   "claim": "Katerina characterises the same event as an attempt to have Irene committed, and instructs her to stop putting anything in writing because it will be recorded and used against her.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 391,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
+  },
+  {
+   "id": "F23",
+   "topic": "Police",
+   "claim": "Irene's own written account of the same night: cops and doctors in the house, Mila frightened, and pills that fog her brain so that she barely understands who or where she is. The message is headed by her with the date 16 August and the line that she is not answerable for herself.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 382,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "Irene's own outgoing message, side measured from bubble colour. The date is written inside the message body by her, not a Messenger separator."
+  },
+  {
+   "id": "F24",
+   "topic": "Child",
+   "claim": "Irene writes that she is afraid to leave Mila with him. Katerina agrees, and says her own fear is that he would not give the child back, even out of revenge.",
+   "evidence": [
+    {
+     "type": "msg",
+     "seq": 158,
+     "thread": "Katerina Verguelis"
+    },
+    {
+     "type": "msg",
+     "seq": 160,
+     "thread": "Katerina Verguelis"
+    }
+   ],
+   "basis": "screenshot"
   }
  ]
 }

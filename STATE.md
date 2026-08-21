@@ -51,3 +51,46 @@
 - The $4,000 figure rests on the audio transcription alone. Confirm by listening to
   70.5 s and 795.9 s.
 - The line at 38.4 s is unattributed. Confirm by listening to 38.3 s to 38.7 s.
+
+## 2026-08-21, later: client statement added and counsel summary produced
+
+The client gave a first person statement: on the night of the recording Irene punched him
+several times and spat in his face, and the recording followed. It is held in
+`corpus/MANIFEST.json` under `client_statement` and is treated everywhere as untested
+testimony, never merged into the extracted findings.
+
+Two things came out of searching the corpus against that statement.
+
+- **Independent written support exists.** Two days later Katerina Verguelis writes to Irene
+  "Чето я не вижу на нем синяков, что ты там ему залепила?", which treats a strike as already
+  established between them. It is in Irene's own thread, unprompted, from a third party. That
+  is a stronger item than anything in the recording, where the only speaker asserting the
+  assault is the client himself.
+- **A second incident was in the material and was not in the divorce file.** Police forced
+  the doors of the home and attended with medical staff for two and a half hours; Irene writes
+  that she remembers nothing, that the pills fog her brain, that Mila was frightened, and that
+  it was Travis who called them. Katerina calls it an attempt to have Irene committed. Facts
+  F21 to F23. There is very likely a Mossos atestado and possibly a parte de lesiones that
+  nobody has requested.
+
+## Deliverables
+
+- `out/Dossier_2026-08-21.pdf`, 26 pages, 27 facts, each printed beside its source image.
+- `out/Case_Summary_for_Counsel.pdf`, 7 pages. Factual only, no legal advice, no legal
+  conclusion. Keeps CLIENT STATEMENT, SHOWN BY THE MATERIAL and INFERRED strictly apart.
+
+## Flagged to the client, needs a decision
+
+The dissolution file at `~/divorce-spain` is drafted as **mutuo acuerdo**, and its property
+transfer agreement was revised on **20 August 2026** to release his interest in both US houses
+to Irene. This material landed on 21 August. Whether the uncontested route and the property
+release survive an assault allegation is counsel's call, but the two workstreams were running
+in the same week and do not appear to have been considered together. The divorce file already
+carries its own voidable transfer warning against Capital One, WGU and ASB tuition.
+
+## Dates are reconstructed, not established
+
+The only calendar date in 129 screenshots is "16 Августа", and Irene typed it herself inside a
+message body; it is not a Messenger separator. Everything else is weekday plus clock. The
+chronology in section 6 of the counsel summary is derived from message order plus that one
+anchor and must be confirmed by the client before anyone relies on it.

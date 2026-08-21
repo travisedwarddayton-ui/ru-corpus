@@ -90,6 +90,18 @@ def rule(w=170 * mm, c=RULE):
 
 
 facts = json.load(open(f"{ROOT}/work/facts_evidenced.json"))
+
+
+def best_tr(q):
+    """Quotes get trimmed and re-joined upstream, so match translations by prefix."""
+    from difflib import SequenceMatcher
+    k = (q or "")[:110]
+    best, score = None, 0.0
+    for src, en in tr.items():
+        r = SequenceMatcher(None, k, src[:110]).ratio()
+        if r > score:
+            best, score = en, r
+    return best if score > 0.72 else None
 tr = json.load(open(f"{ROOT}/work/translations.json"))
 rows = [json.loads(l) for l in open(f"{ROOT}/corpus/messenger_messages.jsonl")]
 turns = json.load(open(f"{ROOT}/work/video/turns.json"))
@@ -238,13 +250,14 @@ A(Paragraph("Each finding is followed by the image it rests on. Nothing is asser
             "that is not visible in one of these images.", SMALL))
 A(Spacer(1, 3 * mm))
 
-order = ["Violence", "Money", "Property", "Child", "Legal", "Departure",
+order = ["Violence", "Police", "Money", "Property", "Child", "Legal", "Departure",
          "Forwarding", "Parties", "Phone ownership"]
 by_topic = {}
 for f in facts["facts"]:
     by_topic.setdefault(f["topic"], []).append(f)
 
-for topic in order:
+# never silently drop a topic that was added to facts.json but not to `order`
+for topic in order + [t for t in by_topic if t not in order]:
     for f in by_topic.get(topic, []):
         blk = [Paragraph(f"{f['id']} &nbsp;&nbsp;{esc(f['claim'])}", CLAIM),
                Spacer(1, 1.6 * mm)]
@@ -271,7 +284,7 @@ for topic in order:
                         Spacer(1, 3 * mm)]
                 continue
             blk.append(Paragraph(f"&ldquo;{esc(q)}&rdquo;", RU))
-            en = tr.get(q)
+            en = tr.get(q) or best_tr(q)
             if en:
                 blk.append(Paragraph(esc(en), EN))
             blk.append(Spacer(1, 1.4 * mm))

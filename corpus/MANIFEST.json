@@ -55,12 +55,16 @@
    "bytes": 79682
   },
   "work/facts_evidenced.json": {
-   "sha256": "3b88f040d3a9f76b6160b510966612be1da7f1ade6bcbcc70efc8b3f530df493",
-   "bytes": 19261
+   "sha256": "adf37d9592598a2fa9e11574311cbdb6ed2ca80354e8d77187cc98f606e3dead",
+   "bytes": 26913
   },
   "out/Dossier_2026-08-21.pdf": {
-   "sha256": "83d667b7714582b3bef3d376ca518c858c0c1d44f0adc117faea4b94f0d7f448",
-   "bytes": 10006378
+   "sha256": "8852e11bb8dc8a486baf0110a87117010dcda5985d12409b167fc74577707884",
+   "bytes": 12668932
+  },
+  "out/Case_Summary_for_Counsel.pdf": {
+   "sha256": "d0dbe49996956c59f433632dd71f585c1d88c84da9b77b3c180bbd16b8ee0d4b",
+   "bytes": 65916
   }
  },
  "raw_screenshots": {
@@ -580,5 +584,10 @@
    "sha256": "6528509124bf5436888d189b4ed6c4c5e76d13e2f4e33ac98b03a88cc28da363",
    "bytes": 2270825
   }
+ },
+ "client_statement": {
+  "given": "2026-08-21",
+  "status": "untested, recorded verbatim as given",
+  "text": "On the night of the recording Irene punched me several times and spat in my face. The audio recording followed."
  }
 }
